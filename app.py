@@ -94,11 +94,11 @@ def get_categories():
 
 def auth_page():
 
-    st.title("💰 SPENDORA")
+    st.title("💜 SPENDORA")
     st.subheader("Smart Expense Tracker")
 
     st.write(
-        "Manage your expenses, budgets, and savings in one place."
+        "Manage your expenses, budgets and savings in one place."
     )
 
     login_tab, register_tab = st.tabs(
