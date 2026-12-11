@@ -1,0 +1,2401 @@
+transaction_id,user_id,description,category,amount_inr,date,payment_method
+TXN000001,U0013,milk purchase,Groceries,3512.99,2025-11-04,Credit Card
+TXN000002,U0108,food delivery,Food,901.19,2026-11-14,Credit Card
+TXN000003,U0028,snacks,Food,1362.49,2025-11-12,Net Banking
+TXN000004,U0068,mobile recharge,Utilities,3071.38,2026-07-30,Cash
+TXN000005,U0042,college supplies,Education,9970.19,2025-02-14,Credit Card
+TXN000006,U0067,milk purchase,Groceries,4500.0,2025-09-06,Net Banking
+TXN000007,U0075,daily essentials,Groceries,3115.81,2025-05-17,UPI
+TXN000008,U0055,lunch cafe,Food,1600.0,2026-04-24,Net Banking
+TXN000009,U0120,auto rickshaw,Transportation,855.98,2025-09-17,UPI
+TXN000010,U0085,lunch cafe,Food,533.76,2025-11-29,Credit Card
+TXN000011,U0015,pharmacy medicine,Healthcare,1339.02,2026-08-06,Cash
+TXN000012,U0135,hostel rent,Rent,15994.22,2026-07-18,Cash
+TXN000013,U0121,milk purchase,Groceries,3377.46,2025-04-08,UPI
+TXN000014,U0042,apartment rent,Rent,6730.26,2026-04-11,Credit Card
+TXN000015,U0037,clinic visit,Healthcare,2191.89,2026-02-03,UPI
+TXN000016,U0012,milk purchase,Groceries,921.4,2025-11-26,Credit Card
+TXN000017,U0120,internet bill,Utilities,3511.95,2026-01-23,Cash
+TXN000018,U0042,pizza order,Food,1346.53,2025-11-02,Debit Card
+TXN000019,U0129,train ticket,Travel,9347.8,2025-06-13,Cash
+TXN000020,U0076,cab ride,Transportation,482.25,2026-04-09,Credit Card
+TXN000021,U0049,vegetable market,Groceries,2989.02,2025-10-12,UPI
+TXN000022,U0105,restaurant meal,Food,435.15,2025-03-05,Debit Card
+TXN000023,U0075,fashion accessories,Shopping,4722.15,2025-12-17,Credit Card
+TXN000024,U0103,pharmacy medicine,Healthcare,2020.37,2025-09-24,Credit Card
+TXN000025,U0051,gaming purchase,Entertainment,628.06,2025-03-03,Net Banking
+TXN000026,U0115,personal expense,Other,1258.93,2026-05-05,Net Banking
+TXN000027,U0111,vegetable market,Groceries,1391.29,2026-05-17,Cash
+TXN000028,U0106,pizza order,Food,1333.51,2026-09-24,Cash
+TXN000029,U0070,auto rickshaw,Transportation,439.96,2026-02-10,Net Banking
+TXN000030,U0047,vegetable market,Groceries,2642.41,2026-05-19,Credit Card
+TXN000031,U0114,electricity bill,Utilities,1352.66,2026-03-31,Debit Card
+TXN000032,U0100,coffee shop,Food,1329.71,2025-12-12,UPI
+TXN000033,U0045,coffee shop,Food,590.84,2026-02-16,Net Banking
+TXN000034,U0045,mobile recharge,Utilities,3368.04,2025-08-31,UPI
+TXN000035,U0010,personal expense,Other,1841.7,2025-12-04,UPI
+TXN000036,U0025,clinic visit,Healthcare,3202.78,2025-12-10,Debit Card
+TXN000037,U0082,health checkup,Healthcare,1630.65,2025-07-06,Debit Card
+TXN000038,U0002,doctor consultation,Healthcare,4583.13,2025-01-16,Net Banking
+TXN000039,U0100,coffee shop,Food,334.4,2026-01-23,Credit Card
+TXN000040,U0141,bus fare,Transportation,1200.0,2026-04-07,Credit Card
+TXN000041,U0036,food delivery,Food,437.77,2026-10-04,UPI
+TXN000042,U0070,online class,Education,3914.51,2025-09-17,Net Banking
+TXN000043,U0094,bus fare,Transportation,753.84,2026-10-30,Debit Card
+TXN000044,U0080,fashion accessories,Shopping,4632.95,2026-10-18,UPI
+TXN000045,U0014,health checkup,Healthcare,2803.92,2026-11-26,Credit Card
+TXN000046,U0071,train ticket,Travel,18138.64,2026-09-18,Cash
+TXN000047,U0133,vegetable market,Groceries,4272.41,2026-04-09,UPI
+TXN000048,U0143,vegetable market,Groceries,1185.62,2025-07-03,Cash
+TXN000049,U0113,restaurant meal,Food,761.03,2026-08-05,UPI
+TXN000050,U0043,internet bill,Utilities,4500.0,2026-09-05,Cash
+TXN000051,U0066,vegetable market,Groceries,2318.46,2026-11-12,UPI
+TXN000052,U0003,coffee shop,Food,882.91,2025-06-10,Credit Card
+TXN000053,U0115,coffee shop,Food,528.28,2025-12-21,Debit Card
+TXN000054,U0013,fashion accessories,Shopping,5999.05,2026-07-17,Credit Card
+TXN000055,U0013,pizza order,Food,1098.92,2025-03-28,Cash
+TXN000056,U0048,metro ticket,Transportation,820.1,2025-12-09,Net Banking
+TXN000057,U0090,auto rickshaw,Transportation,539.33,2026-10-10,Debit Card
+TXN000058,U0113,water bill,Utilities,2496.19,2025-03-16,Debit Card
+TXN000059,U0111,miscellaneous payment,Other,969.45,2026-02-22,Net Banking
+TXN000060,U0100,clinic visit,Healthcare,3033.38,2026-07-04,UPI
+TXN000061,U0051,monthly house rent,Rent,5000.0,2026-07-12,Debit Card
+TXN000062,U0044,water bill,Utilities,4500.0,2026-08-31,Debit Card
+TXN000063,U0145,gaming purchase,Entertainment,1234.32,2025-10-26,Net Banking
+TXN000064,U0150,clinic visit,Healthcare,1256.1,2025-06-23,Credit Card
+TXN000065,U0072,apartment rent,Rent,7874.96,2025-03-15,Debit Card
+TXN000066,U0139,coffee shop,Food,488.15,2026-08-01,UPI
+TXN000067,U0087,personal expense,Other,1260.32,2025-04-26,UPI
+TXN000068,U0030,food delivery,Food,725.52,2025-01-15,UPI
+TXN000069,U0121,pizza order,Food,1466.15,2026-02-18,Cash
+TXN000070,U0119,auto rickshaw,Transportation,610.03,2025-12-20,Net Banking
+TXN000071,U0035,pizza order,Food,1600.0,2025-05-08,Cash
+TXN000072,U0002,water bill,Utilities,1560.98,2025-10-19,Cash
+TXN000073,U0017,college supplies,Education,11841.15,2025-03-13,UPI
+TXN000074,U0121,service payment,Other,2581.44,2025-03-11,Net Banking
+TXN000075,U0095,miscellaneous payment,Other,1791.94,2026-07-16,Credit Card
+TXN000076,U0049,milk purchase,Groceries,2024.11,2025-04-05,Debit Card
+TXN000077,U0103,tour package,Travel,13606.84,2025-11-20,Credit Card
+TXN000078,U0025,metro ticket,Transportation,232.12,2025-04-08,Debit Card
+TXN000079,U0111,online shopping,Shopping,5829.67,2025-09-15,Cash
+TXN000080,U0119,movie ticket,Entertainment,1081.57,2026-04-26,Net Banking
+TXN000081,U0070,service payment,Other,2961.9,2025-12-03,Debit Card
+TXN000082,U0083,hostel rent,Rent,23651.91,2026-04-02,Debit Card
+TXN000083,U0006,electricity bill,Utilities,4092.96,2025-07-21,Cash
+TXN000084,U0143,milk purchase,Groceries,2416.79,2026-08-26,Credit Card
+TXN000085,U0079,food delivery,Food,1255.55,2026-05-24,Net Banking
+TXN000086,U0062,snacks,Food,631.66,2026-11-03,Debit Card
+TXN000087,U0014,apartment rent,Rent,8589.2,2026-07-11,Cash
+TXN000088,U0020,electricity bill,Utilities,2819.62,2025-03-08,Debit Card
+TXN000089,U0110,mobile recharge,Utilities,2807.79,2025-11-23,Credit Card
+TXN000090,U0021,hostel rent,Rent,5000.0,2025-12-11,Net Banking
+TXN000091,U0074,lunch cafe,Food,1600.0,2025-03-23,Credit Card
+TXN000092,U0110,gaming purchase,Entertainment,2033.86,2026-06-27,Cash
+TXN000093,U0120,tour package,Travel,17984.83,2026-06-18,Cash
+TXN000094,U0013,bus fare,Transportation,753.2,2025-04-21,Net Banking
+TXN000095,U0027,clinic visit,Healthcare,5000.0,2025-09-26,Debit Card
+TXN000096,U0021,personal expense,Other,2466.17,2026-07-01,Cash
+TXN000097,U0064,miscellaneous payment,Other,2462.69,2026-05-18,UPI
+TXN000098,U0072,tour package,Travel,5149.52,2026-03-22,Debit Card
+TXN000099,U0109,milk purchase,Groceries,4500.0,2025-01-09,Net Banking
+TXN000100,U0002,auto rickshaw,Transportation,394.13,2025-11-17,Cash
+TXN000101,U0059,service payment,Other,712.65,2026-07-01,Net Banking
+TXN000102,U0007,flight ticket,Travel,19955.45,2025-07-18,UPI
+TXN000103,U0094,miscellaneous payment,Other,1672.45,2026-04-11,UPI
+TXN000104,U0068,tour package,Travel,10519.91,2025-01-21,UPI
+TXN000105,U0044,daily essentials,Groceries,1872.29,2025-05-19,Credit Card
+TXN000106,U0123,restaurant meal,Food,1325.62,2025-01-04,Credit Card
+TXN000107,U0037,apartment rent,Rent,5000.0,2025-06-16,UPI
+TXN000108,U0127,apartment rent,Rent,16723.83,2026-10-12,Credit Card
+TXN000109,U0018,hostel rent,Rent,9824.21,2025-01-29,UPI
+TXN000110,U0013,online class,Education,6469.65,2026-06-06,Net Banking
+TXN000111,U0003,lunch cafe,Food,515.39,2026-05-30,Cash
+TXN000112,U0077,milk purchase,Groceries,1087.11,2026-11-18,UPI
+TXN000113,U0069,electricity bill,Utilities,2209.8,2025-01-30,Credit Card
+TXN000114,U0057,online shopping,Shopping,2702.59,2025-03-06,Net Banking
+TXN000115,U0131,clinic visit,Healthcare,2297.93,2026-07-03,Debit Card
+TXN000116,U0063,coffee shop,Food,695.67,2026-10-25,Debit Card
+TXN000117,U0024,vegetable market,Groceries,4291.97,2026-03-31,UPI
+TXN000118,U0020,online class,Education,12000.0,2025-10-10,UPI
+TXN000119,U0093,snacks,Food,1518.28,2025-07-14,Debit Card
+TXN000120,U0024,mobile recharge,Utilities,2822.57,2026-03-21,Debit Card
+TXN000121,U0139,fashion accessories,Shopping,1960.68,2026-02-16,UPI
+TXN000122,U0015,streaming subscription,Entertainment,2388.49,2025-11-28,Debit Card
+TXN000123,U0089,internet bill,Utilities,2031.14,2026-05-07,Credit Card
+TXN000124,U0030,bus fare,Transportation,1095.07,2026-07-06,Debit Card
+TXN000125,U0122,internet bill,Utilities,2685.03,2025-09-10,Credit Card
+TXN000126,U0111,train ticket,Travel,15023.4,2026-10-07,Debit Card
+TXN000127,U0058,monthly house rent,Rent,9390.56,2025-08-09,Debit Card
+TXN000128,U0124,restaurant meal,Food,1525.85,2025-02-20,UPI
+TXN000129,U0110,cab ride,Transportation,514.75,2025-08-22,Cash
+TXN000130,U0106,daily essentials,Groceries,777.85,2025-01-11,Net Banking
+TXN000131,U0101,concert ticket,Entertainment,875.16,2025-04-18,UPI
+TXN000132,U0068,concert ticket,Entertainment,2500.0,2026-11-02,Credit Card
+TXN000133,U0113,fuel payment,Transportation,258.51,2026-04-27,Cash
+TXN000134,U0114,mobile recharge,Utilities,3669.08,2025-01-08,Debit Card
+TXN000135,U0139,electronics store,Shopping,5939.67,2025-04-27,Net Banking
+TXN000136,U0098,course fee,Education,12000.0,2026-08-11,UPI
+TXN000137,U0126,health checkup,Healthcare,5000.0,2025-10-02,Credit Card
+TXN000138,U0046,doctor consultation,Healthcare,2089.91,2025-11-25,UPI
+TXN000139,U0029,service payment,Other,655.14,2025-02-01,Cash
+TXN000140,U0003,college supplies,Education,1648.08,2026-02-15,UPI
+TXN000141,U0084,fashion accessories,Shopping,4154.0,2026-08-14,Credit Card
+TXN000142,U0109,daily essentials,Groceries,2600.19,2026-06-19,Cash
+TXN000143,U0050,college supplies,Education,7600.57,2025-08-25,Debit Card
+TXN000144,U0065,milk purchase,Groceries,2216.25,2026-08-20,Net Banking
+TXN000145,U0088,electricity bill,Utilities,1197.86,2026-08-19,Debit Card
+TXN000146,U0150,online class,Education,5915.51,2025-03-15,Net Banking
+TXN000147,U0048,mobile recharge,Utilities,3896.58,2025-05-05,UPI
+TXN000148,U0064,food delivery,Food,1135.74,2026-10-12,Cash
+TXN000149,U0026,internet bill,Utilities,2743.18,2025-01-06,Credit Card
+TXN000150,U0132,internet bill,Utilities,4500.0,2026-11-19,Debit Card
+TXN000151,U0043,milk purchase,Groceries,617.71,2026-09-25,Net Banking
+TXN000152,U0077,hostel rent,Rent,22219.46,2026-08-30,Credit Card
+TXN000153,U0063,clinic visit,Healthcare,2902.55,2026-01-23,Net Banking
+TXN000154,U0146,miscellaneous payment,Other,3000.0,2025-07-21,Credit Card
+TXN000155,U0077,metro ticket,Transportation,301.53,2025-03-28,Credit Card
+TXN000156,U0049,health checkup,Healthcare,2912.48,2026-11-21,Net Banking
+TXN000157,U0034,movie ticket,Entertainment,2500.0,2026-07-10,Debit Card
+TXN000158,U0036,monthly house rent,Rent,22820.51,2026-10-10,UPI
+TXN000159,U0140,gaming purchase,Entertainment,736.01,2025-02-04,Credit Card
+TXN000160,U0111,milk purchase,Groceries,1491.96,2026-06-26,Credit Card
+TXN000161,U0016,hostel rent,Rent,10701.28,2025-02-04,Credit Card
+TXN000162,U0040,hotel booking,Travel,17970.7,2025-01-04,Credit Card
+TXN000163,U0092,lunch cafe,Food,669.81,2025-10-08,Credit Card
+TXN000164,U0117,shoes purchase,Shopping,7000.0,2026-08-20,Net Banking
+TXN000165,U0018,fuel payment,Transportation,514.24,2026-02-18,Cash
+TXN000166,U0102,tour package,Travel,21319.0,2025-05-12,Cash
+TXN000167,U0096,vegetable market,Groceries,4500.0,2026-07-20,Cash
+TXN000168,U0029,concert ticket,Entertainment,1823.5,2025-04-06,Net Banking
+TXN000169,U0075,milk purchase,Groceries,2545.01,2026-02-21,Net Banking
+TXN000170,U0013,textbook purchase,Education,12000.0,2025-04-05,UPI
+TXN000171,U0145,shoes purchase,Shopping,2247.63,2025-01-13,Credit Card
+TXN000172,U0145,cab ride,Transportation,240.54,2025-10-22,Credit Card
+TXN000173,U0058,college supplies,Education,5880.13,2025-07-19,Cash
+TXN000174,U0148,auto rickshaw,Transportation,457.59,2026-09-29,Credit Card
+TXN000175,U0129,internet bill,Utilities,1603.78,2026-04-03,Cash
+TXN000176,U0010,metro ticket,Transportation,1200.0,2025-04-19,Debit Card
+TXN000177,U0130,hostel rent,Rent,23506.5,2026-07-03,Debit Card
+TXN000178,U0071,personal expense,Other,1219.91,2026-04-18,UPI
+TXN000179,U0048,mobile recharge,Utilities,1845.29,2025-03-13,Net Banking
+TXN000180,U0141,college supplies,Education,10382.08,2025-10-31,Net Banking
+TXN000181,U0086,coffee shop,Food,234.44,2025-01-29,UPI
+TXN000182,U0008,doctor consultation,Healthcare,4703.11,2025-12-28,UPI
+TXN000183,U0135,food delivery,Food,1495.85,2025-09-27,Credit Card
+TXN000184,U0035,fashion accessories,Shopping,3209.16,2025-07-31,Debit Card
+TXN000185,U0025,coffee shop,Food,475.38,2025-03-20,UPI
+TXN000186,U0062,textbook purchase,Education,2602.67,2025-12-09,Debit Card
+TXN000187,U0035,hostel rent,Rent,14227.15,2026-08-12,Cash
+TXN000188,U0051,fashion accessories,Shopping,2182.05,2025-12-02,Cash
+TXN000189,U0075,bus fare,Transportation,325.83,2026-10-14,Debit Card
+TXN000190,U0048,supermarket groceries,Groceries,3144.1,2025-04-16,UPI
+TXN000191,U0123,miscellaneous payment,Other,2377.45,2025-01-07,UPI
+TXN000192,U0014,lunch cafe,Food,1457.33,2026-03-11,Debit Card
+TXN000193,U0043,internet bill,Utilities,2507.95,2026-08-18,Net Banking
+TXN000194,U0150,mobile recharge,Utilities,1935.86,2025-04-24,Net Banking
+TXN000195,U0146,online shopping,Shopping,2074.18,2026-10-06,Credit Card
+TXN000196,U0023,miscellaneous payment,Other,934.06,2025-09-11,Cash
+TXN000197,U0078,monthly house rent,Rent,25000.0,2026-02-25,Debit Card
+TXN000198,U0111,auto rickshaw,Transportation,735.75,2025-02-24,Cash
+TXN000199,U0127,lunch cafe,Food,415.5,2025-04-26,Credit Card
+TXN000200,U0023,daily essentials,Groceries,2675.37,2025-08-11,Debit Card
+TXN000201,U0010,lunch cafe,Food,460.35,2025-04-11,UPI
+TXN000202,U0139,course fee,Education,5979.24,2026-11-26,UPI
+TXN000203,U0086,personal expense,Other,1559.79,2026-02-14,Net Banking
+TXN000204,U0028,hotel booking,Travel,8546.36,2026-01-11,Cash
+TXN000205,U0052,pizza order,Food,1112.73,2026-02-21,Credit Card
+TXN000206,U0024,monthly house rent,Rent,25000.0,2025-01-13,Cash
+TXN000207,U0028,tour package,Travel,9738.29,2025-06-27,Debit Card
+TXN000208,U0115,gaming purchase,Entertainment,2500.0,2026-04-20,Debit Card
+TXN000209,U0139,milk purchase,Groceries,1950.75,2026-11-20,Debit Card
+TXN000210,U0065,restaurant meal,Food,965.35,2026-07-12,Debit Card
+TXN000211,U0025,lunch cafe,Food,673.38,2026-09-15,Credit Card
+TXN000212,U0103,pizza order,Food,644.66,2026-11-05,UPI
+TXN000213,U0052,tour package,Travel,8180.03,2026-10-01,Debit Card
+TXN000214,U0062,milk purchase,Groceries,2364.87,2026-09-07,Debit Card
+TXN000215,U0143,milk purchase,Groceries,2890.66,2026-05-27,Debit Card
+TXN000216,U0130,lunch cafe,Food,555.19,2026-09-25,Credit Card
+TXN000217,U0069,restaurant meal,Food,1600.0,2025-05-24,UPI
+TXN000218,U0140,service payment,Other,3000.0,2025-09-22,Net Banking
+TXN000219,U0086,concert ticket,Entertainment,2500.0,2025-08-12,Debit Card
+TXN000220,U0076,movie ticket,Entertainment,1065.41,2026-02-26,Debit Card
+TXN000221,U0116,online shopping,Shopping,4225.22,2025-09-22,UPI
+TXN000222,U0004,online shopping,Shopping,1249.22,2026-04-25,Net Banking
+TXN000223,U0088,clothing store,Shopping,3510.39,2025-03-11,Net Banking
+TXN000224,U0072,cab ride,Transportation,291.56,2025-05-22,Debit Card
+TXN000225,U0002,doctor consultation,Healthcare,2972.69,2025-07-01,Debit Card
+TXN000226,U0133,miscellaneous payment,Other,547.54,2026-04-02,UPI
+TXN000227,U0046,clothing store,Shopping,3424.56,2025-07-26,Net Banking
+TXN000228,U0054,miscellaneous payment,Other,841.26,2026-11-21,Net Banking
+TXN000229,U0034,pizza order,Food,1600.0,2025-04-07,Debit Card
+TXN000230,U0061,lunch cafe,Food,531.25,2026-08-16,Debit Card
+TXN000231,U0017,clothing store,Shopping,3053.82,2025-06-27,Net Banking
+TXN000232,U0128,internet bill,Utilities,3090.64,2026-05-30,Cash
+TXN000233,U0007,movie ticket,Entertainment,1198.74,2026-06-17,Cash
+TXN000234,U0110,personal expense,Other,1369.26,2025-03-26,UPI
+TXN000235,U0098,metro ticket,Transportation,403.43,2026-08-16,Debit Card
+TXN000236,U0021,pharmacy medicine,Healthcare,4389.28,2025-06-21,Net Banking
+TXN000237,U0108,flight ticket,Travel,20739.03,2025-08-26,Cash
+TXN000238,U0012,online shopping,Shopping,2250.16,2025-04-23,Net Banking
+TXN000239,U0068,vegetable market,Groceries,4500.0,2025-12-29,Debit Card
+TXN000240,U0054,college supplies,Education,6411.51,2025-11-01,UPI
+TXN000241,U0023,miscellaneous payment,Other,3000.0,2025-12-04,UPI
+TXN000242,U0132,college supplies,Education,5859.83,2025-05-26,UPI
+TXN000243,U0138,restaurant meal,Food,1367.74,2026-10-04,Credit Card
+TXN000244,U0100,health checkup,Healthcare,2096.9,2025-10-08,UPI
+TXN000245,U0056,miscellaneous payment,Other,208.38,2026-07-27,Debit Card
+TXN000246,U0084,lunch cafe,Food,443.22,2026-10-07,UPI
+TXN000247,U0009,metro ticket,Transportation,1200.0,2026-07-11,Credit Card
+TXN000248,U0080,apartment rent,Rent,16120.88,2025-05-29,Debit Card
+TXN000249,U0043,water bill,Utilities,1121.19,2025-01-02,Cash
+TXN000250,U0066,pizza order,Food,856.14,2025-11-17,UPI
+TXN000251,U0098,mobile recharge,Utilities,3334.24,2025-10-03,Cash
+TXN000252,U0099,milk purchase,Groceries,1853.24,2025-11-19,Debit Card
+TXN000253,U0084,clinic visit,Healthcare,1098.78,2026-10-28,UPI
+TXN000254,U0149,daily essentials,Groceries,3291.39,2026-08-16,Debit Card
+TXN000255,U0068,flight ticket,Travel,21611.2,2026-06-09,Debit Card
+TXN000256,U0108,supermarket groceries,Groceries,4500.0,2025-07-31,Cash
+TXN000257,U0023,vegetable market,Groceries,2822.76,2025-10-10,Credit Card
+TXN000258,U0029,online class,Education,9674.72,2026-09-27,Credit Card
+TXN000259,U0039,fuel payment,Transportation,864.46,2025-10-13,UPI
+TXN000260,U0110,coffee shop,Food,683.51,2026-04-13,Credit Card
+TXN000261,U0025,snacks,Food,1600.0,2025-08-17,Credit Card
+TXN000262,U0026,tour package,Travel,8839.81,2025-06-22,UPI
+TXN000263,U0043,fuel payment,Transportation,857.73,2025-04-08,Credit Card
+TXN000264,U0082,service payment,Other,2175.22,2025-05-22,Credit Card
+TXN000265,U0047,personal expense,Other,1581.05,2026-03-04,Credit Card
+TXN000266,U0067,fuel payment,Transportation,681.97,2026-11-15,Credit Card
+TXN000267,U0145,food delivery,Food,839.36,2025-10-08,Credit Card
+TXN000268,U0050,pharmacy medicine,Healthcare,3701.23,2026-10-18,Cash
+TXN000269,U0122,online class,Education,6504.61,2025-12-09,Cash
+TXN000270,U0048,shoes purchase,Shopping,4885.55,2026-10-01,Net Banking
+TXN000271,U0035,miscellaneous payment,Other,1385.44,2026-06-06,Credit Card
+TXN000272,U0091,clinic visit,Healthcare,5000.0,2025-11-16,Credit Card
+TXN000273,U0055,bus fare,Transportation,779.04,2025-06-30,Debit Card
+TXN000274,U0086,electronics store,Shopping,6757.03,2026-07-26,UPI
+TXN000275,U0021,restaurant meal,Food,1078.87,2025-08-24,Net Banking
+TXN000276,U0018,lunch cafe,Food,455.03,2026-06-27,Cash
+TXN000277,U0004,miscellaneous payment,Other,1755.91,2025-05-15,Debit Card
+TXN000278,U0095,water bill,Utilities,4500.0,2026-10-16,UPI
+TXN000279,U0072,food delivery,Food,869.1,2026-07-08,Net Banking
+TXN000280,U0087,vegetable market,Groceries,994.74,2025-03-20,UPI
+TXN000281,U0045,concert ticket,Entertainment,1306.1,2026-01-22,Credit Card
+TXN000282,U0016,supermarket groceries,Groceries,4500.0,2026-11-26,UPI
+TXN000283,U0045,supermarket groceries,Groceries,4500.0,2026-11-15,Debit Card
+TXN000284,U0115,movie ticket,Entertainment,1730.1,2025-02-05,Cash
+TXN000285,U0141,apartment rent,Rent,9689.28,2026-08-06,Debit Card
+TXN000286,U0026,bus fare,Transportation,525.34,2026-06-09,Debit Card
+TXN000287,U0138,hotel booking,Travel,16188.22,2025-04-11,UPI
+TXN000288,U0077,coffee shop,Food,487.68,2026-01-09,UPI
+TXN000289,U0015,restaurant meal,Food,737.82,2025-11-02,UPI
+TXN000290,U0004,milk purchase,Groceries,2202.46,2026-07-31,UPI
+TXN000291,U0069,hotel booking,Travel,13412.0,2026-07-31,Net Banking
+TXN000292,U0089,pizza order,Food,1600.0,2025-10-04,Cash
+TXN000293,U0108,supermarket groceries,Groceries,2329.86,2025-12-19,Debit Card
+TXN000294,U0098,streaming subscription,Entertainment,964.27,2025-06-03,Credit Card
+TXN000295,U0025,lunch cafe,Food,679.98,2025-03-02,UPI
+TXN000296,U0129,monthly house rent,Rent,25000.0,2025-10-06,UPI
+TXN000297,U0028,supermarket groceries,Groceries,2470.84,2025-11-11,Net Banking
+TXN000298,U0093,service payment,Other,710.72,2026-09-04,Cash
+TXN000299,U0001,daily essentials,Groceries,1014.8,2025-07-22,Debit Card
+TXN000300,U0070,textbook purchase,Education,12000.0,2026-08-03,UPI
+TXN000301,U0093,snacks,Food,294.1,2026-02-26,Cash
+TXN000302,U0053,streaming subscription,Entertainment,539.16,2026-06-15,Debit Card
+TXN000303,U0025,gaming purchase,Entertainment,1635.54,2025-07-09,Cash
+TXN000304,U0055,internet bill,Utilities,3363.79,2026-04-19,UPI
+TXN000305,U0117,shoes purchase,Shopping,4431.79,2026-09-19,UPI
+TXN000306,U0127,train ticket,Travel,26976.63,2025-11-25,Net Banking
+TXN000307,U0070,pizza order,Food,1600.0,2025-05-31,UPI
+TXN000308,U0063,supermarket groceries,Groceries,1299.09,2025-05-30,Cash
+TXN000309,U0098,concert ticket,Entertainment,1228.81,2025-05-04,Net Banking
+TXN000310,U0079,bus fare,Transportation,376.05,2025-09-10,Cash
+TXN000311,U0121,auto rickshaw,Transportation,466.13,2026-03-04,Net Banking
+TXN000312,U0008,service payment,Other,726.4,2025-03-11,UPI
+TXN000313,U0145,mobile recharge,Utilities,4500.0,2025-03-27,Credit Card
+TXN000314,U0067,apartment rent,Rent,23068.26,2026-01-04,UPI
+TXN000315,U0013,movie ticket,Entertainment,946.68,2025-08-15,Debit Card
+TXN000316,U0049,apartment rent,Rent,8089.18,2025-04-30,Debit Card
+TXN000317,U0121,textbook purchase,Education,6449.68,2026-11-11,Cash
+TXN000318,U0033,mobile recharge,Utilities,3250.45,2025-03-31,UPI
+TXN000319,U0087,lunch cafe,Food,484.29,2026-08-30,Cash
+TXN000320,U0057,streaming subscription,Entertainment,1349.53,2025-10-30,Net Banking
+TXN000321,U0041,service payment,Other,657.44,2025-10-02,Debit Card
+TXN000322,U0053,mobile recharge,Utilities,2804.1,2025-11-20,Debit Card
+TXN000323,U0080,auto rickshaw,Transportation,597.21,2025-08-31,UPI
+TXN000324,U0130,shoes purchase,Shopping,3824.52,2026-05-22,Cash
+TXN000325,U0079,water bill,Utilities,2228.82,2026-06-13,Net Banking
+TXN000326,U0149,miscellaneous payment,Other,2148.37,2026-02-23,UPI
+TXN000327,U0139,service payment,Other,1903.0,2025-10-02,Debit Card
+TXN000328,U0138,food delivery,Food,1600.0,2025-01-27,Debit Card
+TXN000329,U0036,pizza order,Food,254.57,2026-06-05,Debit Card
+TXN000330,U0141,doctor consultation,Healthcare,2926.59,2025-01-04,Cash
+TXN000331,U0009,tour package,Travel,24389.43,2025-09-19,Cash
+TXN000332,U0033,shoes purchase,Shopping,1123.89,2026-06-27,Debit Card
+TXN000333,U0128,miscellaneous payment,Other,1077.32,2026-11-06,UPI
+TXN000334,U0059,water bill,Utilities,754.71,2026-09-07,Net Banking
+TXN000335,U0110,pharmacy medicine,Healthcare,651.62,2026-01-31,Credit Card
+TXN000336,U0020,gaming purchase,Entertainment,1073.82,2025-09-16,UPI
+TXN000337,U0106,monthly house rent,Rent,18731.84,2026-08-10,Cash
+TXN000338,U0076,train ticket,Travel,19061.38,2025-01-17,Debit Card
+TXN000339,U0018,milk purchase,Groceries,1707.97,2025-04-25,Cash
+TXN000340,U0145,electricity bill,Utilities,4043.47,2025-01-29,Debit Card
+TXN000341,U0074,shoes purchase,Shopping,5451.93,2025-04-08,Cash
+TXN000342,U0034,food delivery,Food,974.53,2026-10-26,Net Banking
+TXN000343,U0149,miscellaneous payment,Other,2225.75,2025-02-26,Net Banking
+TXN000344,U0055,mobile recharge,Utilities,3005.02,2025-10-28,UPI
+TXN000345,U0100,textbook purchase,Education,12000.0,2026-11-27,UPI
+TXN000346,U0059,milk purchase,Groceries,2189.54,2025-07-31,UPI
+TXN000347,U0001,service payment,Other,1881.75,2026-08-10,Net Banking
+TXN000348,U0131,lunch cafe,Food,635.55,2026-01-10,Debit Card
+TXN000349,U0026,gaming purchase,Entertainment,2151.87,2025-11-08,Net Banking
+TXN000350,U0030,fuel payment,Transportation,750.53,2025-05-13,Net Banking
+TXN000351,U0082,lunch cafe,Food,1423.93,2026-08-31,Net Banking
+TXN000352,U0094,personal expense,Other,641.05,2026-08-13,UPI
+TXN000353,U0145,monthly house rent,Rent,16536.07,2026-01-17,Net Banking
+TXN000354,U0069,personal expense,Other,320.26,2026-05-09,Debit Card
+TXN000355,U0018,streaming subscription,Entertainment,1369.12,2025-09-11,UPI
+TXN000356,U0030,food delivery,Food,507.6,2026-06-30,Net Banking
+TXN000357,U0130,electricity bill,Utilities,3062.45,2025-01-25,Cash
+TXN000358,U0100,service payment,Other,1401.97,2025-06-03,Net Banking
+TXN000359,U0054,miscellaneous payment,Other,1297.01,2025-06-15,UPI
+TXN000360,U0055,restaurant meal,Food,1230.86,2025-05-17,Net Banking
+TXN000361,U0077,online class,Education,8155.66,2026-03-15,Net Banking
+TXN000362,U0020,internet bill,Utilities,4500.0,2026-08-28,Cash
+TXN000363,U0094,pizza order,Food,1452.33,2025-06-08,Net Banking
+TXN000364,U0064,streaming subscription,Entertainment,1158.57,2026-06-24,UPI
+TXN000365,U0025,metro ticket,Transportation,369.51,2026-04-03,Debit Card
+TXN000366,U0108,electronics store,Shopping,5462.35,2026-05-21,Net Banking
+TXN000367,U0080,fashion accessories,Shopping,1474.55,2025-03-17,Debit Card
+TXN000368,U0015,college supplies,Education,1210.29,2025-11-02,Debit Card
+TXN000369,U0111,health checkup,Healthcare,3109.37,2025-10-23,Debit Card
+TXN000370,U0090,electronics store,Shopping,4251.94,2026-03-23,Net Banking
+TXN000371,U0108,doctor consultation,Healthcare,1840.1,2026-09-20,UPI
+TXN000372,U0136,apartment rent,Rent,12069.31,2026-03-30,Debit Card
+TXN000373,U0046,electricity bill,Utilities,2496.54,2026-08-23,Cash
+TXN000374,U0106,daily essentials,Groceries,1560.78,2026-04-16,Cash
+TXN000375,U0007,concert ticket,Entertainment,1329.1,2026-07-23,Credit Card
+TXN000376,U0053,clinic visit,Healthcare,964.54,2025-05-31,UPI
+TXN000377,U0034,online shopping,Shopping,1045.64,2026-03-15,Net Banking
+TXN000378,U0121,cab ride,Transportation,273.7,2025-03-19,UPI
+TXN000379,U0029,online shopping,Shopping,4941.54,2025-07-23,Net Banking
+TXN000380,U0113,supermarket groceries,Groceries,1489.59,2026-05-11,Cash
+TXN000381,U0038,health checkup,Healthcare,2813.42,2025-04-14,Cash
+TXN000382,U0023,lunch cafe,Food,465.9,2026-01-21,UPI
+TXN000383,U0017,pharmacy medicine,Healthcare,1354.65,2026-07-02,Net Banking
+TXN000384,U0051,doctor consultation,Healthcare,1808.62,2026-07-29,Cash
+TXN000385,U0108,online shopping,Shopping,4769.06,2025-11-24,Cash
+TXN000386,U0055,supermarket groceries,Groceries,2500.55,2025-08-08,UPI
+TXN000387,U0136,clinic visit,Healthcare,850.0,2025-08-01,Cash
+TXN000388,U0095,supermarket groceries,Groceries,4500.0,2026-10-14,Credit Card
+TXN000389,U0067,flight ticket,Travel,3416.16,2026-12-01,Net Banking
+TXN000390,U0115,personal expense,Other,2805.66,2026-07-09,UPI
+TXN000391,U0074,food delivery,Food,1179.57,2025-12-01,Debit Card
+TXN000392,U0149,water bill,Utilities,1251.5,2026-01-22,UPI
+TXN000393,U0116,clothing store,Shopping,1433.06,2026-07-10,Net Banking
+TXN000394,U0020,train ticket,Travel,24601.25,2026-09-15,Debit Card
+TXN000395,U0065,auto rickshaw,Transportation,535.55,2026-03-01,Cash
+TXN000396,U0034,online class,Education,7644.47,2025-07-27,UPI
+TXN000397,U0009,food delivery,Food,687.04,2026-10-27,Net Banking
+TXN000398,U0034,milk purchase,Groceries,3553.96,2025-05-15,Net Banking
+TXN000399,U0045,auto rickshaw,Transportation,658.8,2026-10-02,Credit Card
+TXN000400,U0052,hostel rent,Rent,10579.34,2025-06-14,Net Banking
+TXN000401,U0105,metro ticket,Transportation,254.82,2025-10-28,Cash
+TXN000402,U0111,milk purchase,Groceries,2308.51,2026-06-25,Net Banking
+TXN000403,U0055,electronics store,Shopping,6383.29,2025-01-04,Net Banking
+TXN000404,U0110,coffee shop,Food,772.2,2025-05-26,Net Banking
+TXN000405,U0024,restaurant meal,Food,344.43,2025-10-04,Cash
+TXN000406,U0066,clothing store,Shopping,2821.63,2025-05-17,Debit Card
+TXN000407,U0021,flight ticket,Travel,10376.8,2026-03-26,Net Banking
+TXN000408,U0011,concert ticket,Entertainment,1482.3,2025-10-10,Cash
+TXN000409,U0063,supermarket groceries,Groceries,4334.9,2026-06-13,Debit Card
+TXN000410,U0036,clothing store,Shopping,7000.0,2025-05-10,Cash
+TXN000411,U0096,monthly house rent,Rent,12145.51,2026-09-28,Cash
+TXN000412,U0004,metro ticket,Transportation,636.95,2025-06-28,Net Banking
+TXN000413,U0095,gaming purchase,Entertainment,489.2,2025-06-07,Cash
+TXN000414,U0066,restaurant meal,Food,861.79,2025-04-24,Credit Card
+TXN000415,U0038,online shopping,Shopping,6756.35,2026-10-05,Net Banking
+TXN000416,U0082,shoes purchase,Shopping,6557.88,2025-02-05,Cash
+TXN000417,U0019,internet bill,Utilities,2352.85,2026-06-16,Credit Card
+TXN000418,U0009,miscellaneous payment,Other,2648.13,2026-05-25,Net Banking
+TXN000419,U0025,college supplies,Education,8110.25,2026-06-06,Credit Card
+TXN000420,U0047,cab ride,Transportation,268.49,2025-03-24,Debit Card
+TXN000421,U0125,online class,Education,5574.44,2026-02-12,Credit Card
+TXN000422,U0044,service payment,Other,2081.77,2025-06-22,Credit Card
+TXN000423,U0069,college supplies,Education,7614.95,2025-05-12,Net Banking
+TXN000424,U0059,daily essentials,Groceries,4500.0,2026-10-05,Cash
+TXN000425,U0034,internet bill,Utilities,4500.0,2025-11-28,UPI
+TXN000426,U0078,concert ticket,Entertainment,1518.07,2026-09-05,Credit Card
+TXN000427,U0117,concert ticket,Entertainment,1400.29,2026-11-17,Cash
+TXN000428,U0045,supermarket groceries,Groceries,4004.48,2025-08-24,Credit Card
+TXN000429,U0138,apartment rent,Rent,6571.11,2025-01-18,Credit Card
+TXN000430,U0068,internet bill,Utilities,1670.75,2025-12-13,Cash
+TXN000431,U0063,tour package,Travel,14340.28,2025-01-22,Net Banking
+TXN000432,U0079,pizza order,Food,771.25,2026-06-09,Net Banking
+TXN000433,U0083,milk purchase,Groceries,1169.69,2026-09-12,Debit Card
+TXN000434,U0062,daily essentials,Groceries,894.02,2025-06-21,UPI
+TXN000435,U0056,personal expense,Other,1675.37,2026-05-13,Credit Card
+TXN000436,U0010,course fee,Education,4792.54,2025-11-30,Credit Card
+TXN000437,U0009,clothing store,Shopping,2633.53,2026-09-14,Cash
+TXN000438,U0026,electricity bill,Utilities,1360.73,2025-04-09,Net Banking
+TXN000439,U0044,service payment,Other,2163.47,2025-08-21,Cash
+TXN000440,U0010,coffee shop,Food,583.43,2025-03-26,Net Banking
+TXN000441,U0111,restaurant meal,Food,500.75,2025-04-03,Debit Card
+TXN000442,U0047,supermarket groceries,Groceries,2211.65,2026-03-18,Credit Card
+TXN000443,U0106,college supplies,Education,4629.14,2026-05-14,Cash
+TXN000444,U0118,pharmacy medicine,Healthcare,1624.55,2025-04-29,Cash
+TXN000445,U0104,lunch cafe,Food,1109.9,2025-06-22,Cash
+TXN000446,U0133,milk purchase,Groceries,1692.78,2026-08-23,Credit Card
+TXN000447,U0098,fuel payment,Transportation,398.41,2025-06-01,Net Banking
+TXN000448,U0051,auto rickshaw,Transportation,1116.57,2026-02-03,Debit Card
+TXN000449,U0139,mobile recharge,Utilities,1347.3,2026-03-04,UPI
+TXN000450,U0092,milk purchase,Groceries,1644.07,2026-04-18,UPI
+TXN000451,U0150,pharmacy medicine,Healthcare,1305.91,2025-10-14,Cash
+TXN000452,U0006,health checkup,Healthcare,1989.4,2026-06-05,Credit Card
+TXN000453,U0109,clinic visit,Healthcare,4720.05,2025-12-16,Net Banking
+TXN000454,U0150,college supplies,Education,3319.0,2026-01-06,Credit Card
+TXN000455,U0078,pizza order,Food,219.95,2025-12-27,Net Banking
+TXN000456,U0077,online class,Education,11319.14,2025-11-24,Debit Card
+TXN000457,U0089,shoes purchase,Shopping,1456.11,2025-06-01,UPI
+TXN000458,U0107,doctor consultation,Healthcare,920.72,2026-06-23,UPI
+TXN000459,U0146,water bill,Utilities,1742.09,2025-04-18,UPI
+TXN000460,U0047,electricity bill,Utilities,2008.85,2025-08-17,Debit Card
+TXN000461,U0142,supermarket groceries,Groceries,3022.52,2025-06-11,Debit Card
+TXN000462,U0122,vegetable market,Groceries,794.27,2026-08-18,Cash
+TXN000463,U0096,bus fare,Transportation,669.85,2025-06-25,Debit Card
+TXN000464,U0052,miscellaneous payment,Other,2022.72,2026-11-25,Credit Card
+TXN000465,U0057,hotel booking,Travel,30000.0,2026-10-16,Debit Card
+TXN000466,U0037,monthly house rent,Rent,24079.03,2025-08-01,Net Banking
+TXN000467,U0145,service payment,Other,2337.9,2026-09-27,Cash
+TXN000468,U0027,fuel payment,Transportation,838.59,2026-01-19,Debit Card
+TXN000469,U0122,mobile recharge,Utilities,4500.0,2025-10-13,Cash
+TXN000470,U0080,cab ride,Transportation,989.19,2025-03-31,Net Banking
+TXN000471,U0148,pharmacy medicine,Healthcare,2596.27,2025-06-09,Debit Card
+TXN000472,U0039,snacks,Food,590.25,2025-08-10,Credit Card
+TXN000473,U0139,fuel payment,Transportation,792.17,2025-02-15,Debit Card
+TXN000474,U0078,restaurant meal,Food,1042.9,2026-08-18,Credit Card
+TXN000475,U0068,clinic visit,Healthcare,5000.0,2025-11-06,Net Banking
+TXN000476,U0090,train ticket,Travel,13816.62,2025-01-08,Net Banking
+TXN000477,U0122,online class,Education,9934.52,2025-04-16,Credit Card
+TXN000478,U0131,supermarket groceries,Groceries,1294.68,2026-02-24,Debit Card
+TXN000479,U0112,auto rickshaw,Transportation,1200.0,2025-12-01,Cash
+TXN000480,U0054,restaurant meal,Food,653.38,2025-09-04,UPI
+TXN000481,U0095,clinic visit,Healthcare,1420.68,2026-03-27,Credit Card
+TXN000482,U0130,monthly house rent,Rent,25000.0,2026-05-14,Debit Card
+TXN000483,U0130,internet bill,Utilities,2051.29,2025-06-21,Cash
+TXN000484,U0021,pharmacy medicine,Healthcare,1990.95,2025-10-17,Net Banking
+TXN000485,U0080,personal expense,Other,2159.49,2025-05-21,UPI
+TXN000486,U0131,personal expense,Other,1577.84,2026-10-29,Credit Card
+TXN000487,U0029,miscellaneous payment,Other,1009.06,2026-09-27,Debit Card
+TXN000488,U0141,restaurant meal,Food,1600.0,2026-08-18,Credit Card
+TXN000489,U0100,concert ticket,Entertainment,1091.83,2026-02-05,Credit Card
+TXN000490,U0079,lunch cafe,Food,291.95,2026-05-26,Debit Card
+TXN000491,U0020,online class,Education,4462.63,2025-08-07,Credit Card
+TXN000492,U0110,gaming purchase,Entertainment,505.01,2025-05-03,Debit Card
+TXN000493,U0143,personal expense,Other,737.64,2026-05-29,Net Banking
+TXN000494,U0089,movie ticket,Entertainment,895.71,2026-08-20,Credit Card
+TXN000495,U0097,miscellaneous payment,Other,788.91,2025-06-30,Net Banking
+TXN000496,U0129,pizza order,Food,555.41,2025-03-03,Cash
+TXN000497,U0022,pizza order,Food,866.47,2025-11-29,Cash
+TXN000498,U0048,metro ticket,Transportation,686.68,2026-08-15,Net Banking
+TXN000499,U0029,health checkup,Healthcare,2178.4,2026-10-30,UPI
+TXN000500,U0041,flight ticket,Travel,13354.43,2025-12-09,UPI
+TXN000501,U0069,supermarket groceries,Groceries,2650.73,2025-02-03,UPI
+TXN000502,U0041,clinic visit,Healthcare,2239.8,2025-10-18,Cash
+TXN000503,U0050,lunch cafe,Food,401.9,2026-03-07,Credit Card
+TXN000504,U0051,pizza order,Food,1600.0,2025-01-10,Debit Card
+TXN000505,U0128,gaming purchase,Entertainment,1322.39,2026-07-22,Debit Card
+TXN000506,U0114,electricity bill,Utilities,2648.8,2025-01-16,Cash
+TXN000507,U0126,concert ticket,Entertainment,1611.66,2025-03-12,Net Banking
+TXN000508,U0136,snacks,Food,881.59,2026-02-25,Cash
+TXN000509,U0148,hostel rent,Rent,11202.07,2026-03-19,Net Banking
+TXN000510,U0081,pizza order,Food,1066.47,2025-11-08,UPI
+TXN000511,U0012,metro ticket,Transportation,579.2,2026-11-23,Debit Card
+TXN000512,U0023,hostel rent,Rent,7482.39,2025-08-15,Net Banking
+TXN000513,U0119,pharmacy medicine,Healthcare,2783.49,2025-04-02,Debit Card
+TXN000514,U0110,food delivery,Food,1091.75,2025-10-24,Debit Card
+TXN000515,U0109,service payment,Other,1491.62,2025-07-01,Net Banking
+TXN000516,U0130,pharmacy medicine,Healthcare,609.6,2025-07-15,Cash
+TXN000517,U0107,college supplies,Education,4688.18,2026-11-15,Cash
+TXN000518,U0108,pizza order,Food,1259.74,2025-10-02,Credit Card
+TXN000519,U0076,shoes purchase,Shopping,4262.6,2026-04-18,Cash
+TXN000520,U0098,bus fare,Transportation,400.84,2026-05-17,Cash
+TXN000521,U0007,train ticket,Travel,20382.93,2026-02-05,Net Banking
+TXN000522,U0084,fuel payment,Transportation,311.02,2025-01-28,UPI
+TXN000523,U0045,electronics store,Shopping,3733.84,2026-06-07,Net Banking
+TXN000524,U0063,miscellaneous payment,Other,1112.67,2026-03-01,Credit Card
+TXN000525,U0017,personal expense,Other,1800.98,2025-08-28,Debit Card
+TXN000526,U0053,college supplies,Education,10453.69,2025-05-05,UPI
+TXN000527,U0142,personal expense,Other,1284.12,2025-07-05,UPI
+TXN000528,U0041,online shopping,Shopping,3739.41,2025-07-11,UPI
+TXN000529,U0052,streaming subscription,Entertainment,397.15,2025-09-27,Cash
+TXN000530,U0044,food delivery,Food,445.36,2025-01-18,Credit Card
+TXN000531,U0120,personal expense,Other,1470.86,2026-10-12,Debit Card
+TXN000532,U0111,metro ticket,Transportation,679.1,2026-06-26,Net Banking
+TXN000533,U0108,train ticket,Travel,16327.75,2025-11-01,Net Banking
+TXN000534,U0140,metro ticket,Transportation,225.65,2026-10-13,Net Banking
+TXN000535,U0021,supermarket groceries,Groceries,1570.07,2025-03-07,UPI
+TXN000536,U0078,milk purchase,Groceries,4500.0,2026-07-14,Net Banking
+TXN000537,U0128,lunch cafe,Food,1041.22,2025-07-13,UPI
+TXN000538,U0128,doctor consultation,Healthcare,3337.61,2025-07-05,Debit Card
+TXN000539,U0138,train ticket,Travel,17446.59,2025-07-09,Debit Card
+TXN000540,U0071,fuel payment,Transportation,390.9,2025-12-18,Cash
+TXN000541,U0092,course fee,Education,12000.0,2025-04-17,Debit Card
+TXN000542,U0101,streaming subscription,Entertainment,1371.99,2026-07-31,Net Banking
+TXN000543,U0025,hostel rent,Rent,9666.89,2026-11-09,UPI
+TXN000544,U0046,online class,Education,7329.84,2025-04-29,Debit Card
+TXN000545,U0053,metro ticket,Transportation,1200.0,2026-10-13,Debit Card
+TXN000546,U0028,vegetable market,Groceries,1384.37,2025-02-11,Net Banking
+TXN000547,U0011,food delivery,Food,811.17,2025-12-25,Credit Card
+TXN000548,U0039,pizza order,Food,950.29,2026-10-18,UPI
+TXN000549,U0074,metro ticket,Transportation,885.43,2026-02-16,Debit Card
+TXN000550,U0039,lunch cafe,Food,1600.0,2025-03-14,Debit Card
+TXN000551,U0088,service payment,Other,3000.0,2025-03-03,Net Banking
+TXN000552,U0103,personal expense,Other,970.74,2025-08-09,Debit Card
+TXN000553,U0129,streaming subscription,Entertainment,1563.05,2025-05-14,Cash
+TXN000554,U0018,milk purchase,Groceries,3239.35,2025-02-17,Credit Card
+TXN000555,U0120,cab ride,Transportation,219.0,2026-04-04,Net Banking
+TXN000556,U0128,vegetable market,Groceries,2174.34,2026-09-06,Cash
+TXN000557,U0126,gaming purchase,Entertainment,1938.12,2026-01-12,UPI
+TXN000558,U0029,concert ticket,Entertainment,1429.78,2025-06-28,UPI
+TXN000559,U0037,bus fare,Transportation,541.92,2026-03-15,Cash
+TXN000560,U0044,college supplies,Education,6464.93,2026-06-25,Debit Card
+TXN000561,U0137,miscellaneous payment,Other,1206.07,2026-01-01,Credit Card
+TXN000562,U0081,lunch cafe,Food,1297.4,2025-10-28,Net Banking
+TXN000563,U0005,pharmacy medicine,Healthcare,1583.38,2025-03-06,UPI
+TXN000564,U0126,supermarket groceries,Groceries,1626.82,2025-12-22,Net Banking
+TXN000565,U0089,water bill,Utilities,2490.03,2026-03-05,Net Banking
+TXN000566,U0107,train ticket,Travel,16841.51,2025-01-26,Cash
+TXN000567,U0004,tour package,Travel,20239.48,2026-03-30,UPI
+TXN000568,U0104,fuel payment,Transportation,367.07,2026-05-08,UPI
+TXN000569,U0042,flight ticket,Travel,9435.33,2026-06-19,Cash
+TXN000570,U0033,miscellaneous payment,Other,720.17,2026-05-11,Cash
+TXN000571,U0093,fuel payment,Transportation,255.51,2025-01-28,UPI
+TXN000572,U0047,snacks,Food,474.98,2026-05-26,Credit Card
+TXN000573,U0014,pharmacy medicine,Healthcare,4502.69,2025-12-07,Cash
+TXN000574,U0095,online class,Education,11167.13,2025-10-29,Net Banking
+TXN000575,U0001,service payment,Other,1672.41,2025-02-25,UPI
+TXN000576,U0016,metro ticket,Transportation,852.44,2025-07-21,Credit Card
+TXN000577,U0143,online class,Education,7732.67,2026-10-06,UPI
+TXN000578,U0060,concert ticket,Entertainment,1393.95,2025-02-26,Net Banking
+TXN000579,U0064,clothing store,Shopping,2683.87,2025-05-19,Debit Card
+TXN000580,U0047,electricity bill,Utilities,4361.06,2025-09-21,UPI
+TXN000581,U0125,movie ticket,Entertainment,1907.86,2026-04-28,Cash
+TXN000582,U0105,internet bill,Utilities,3036.37,2025-02-18,UPI
+TXN000583,U0001,daily essentials,Groceries,4412.49,2025-07-21,UPI
+TXN000584,U0046,flight ticket,Travel,11725.54,2026-08-08,UPI
+TXN000585,U0071,food delivery,Food,183.82,2026-08-21,Debit Card
+TXN000586,U0005,streaming subscription,Entertainment,2500.0,2026-07-11,Debit Card
+TXN000587,U0142,personal expense,Other,2441.91,2025-04-16,UPI
+TXN000588,U0138,pharmacy medicine,Healthcare,3350.0,2026-09-13,Credit Card
+TXN000589,U0053,auto rickshaw,Transportation,1200.0,2025-10-21,Debit Card
+TXN000590,U0115,doctor consultation,Healthcare,4774.23,2025-08-17,Cash
+TXN000591,U0032,movie ticket,Entertainment,383.53,2025-04-15,Credit Card
+TXN000592,U0015,pizza order,Food,511.45,2026-05-01,Cash
+TXN000593,U0045,food delivery,Food,641.02,2025-01-07,Credit Card
+TXN000594,U0016,miscellaneous payment,Other,2760.69,2025-02-01,UPI
+TXN000595,U0085,mobile recharge,Utilities,767.11,2026-06-14,UPI
+TXN000596,U0060,electricity bill,Utilities,2155.44,2026-11-25,UPI
+TXN000597,U0034,pizza order,Food,1202.01,2026-01-24,Credit Card
+TXN000598,U0031,vegetable market,Groceries,1211.51,2026-09-17,Cash
+TXN000599,U0081,online class,Education,11959.76,2025-07-28,Net Banking
+TXN000600,U0030,daily essentials,Groceries,1915.49,2026-11-14,Debit Card
+TXN000601,U0147,doctor consultation,Healthcare,4719.78,2025-03-17,Debit Card
+TXN000602,U0015,snacks,Food,458.54,2026-10-15,UPI
+TXN000603,U0140,daily essentials,Groceries,1912.93,2025-03-09,Credit Card
+TXN000604,U0040,restaurant meal,Food,859.93,2026-04-30,Credit Card
+TXN000605,U0071,apartment rent,Rent,6455.77,2026-05-18,Cash
+TXN000606,U0029,supermarket groceries,Groceries,959.71,2026-11-01,Credit Card
+TXN000607,U0075,clinic visit,Healthcare,867.3,2026-06-14,UPI
+TXN000608,U0126,electronics store,Shopping,2224.98,2026-01-13,Debit Card
+TXN000609,U0114,pizza order,Food,589.39,2025-10-10,Debit Card
+TXN000610,U0043,milk purchase,Groceries,2713.84,2026-05-20,Credit Card
+TXN000611,U0117,water bill,Utilities,1475.11,2026-01-12,UPI
+TXN000612,U0084,auto rickshaw,Transportation,165.46,2026-01-05,Credit Card
+TXN000613,U0003,pizza order,Food,329.27,2026-02-19,Credit Card
+TXN000614,U0045,hostel rent,Rent,9957.34,2026-02-20,Cash
+TXN000615,U0056,health checkup,Healthcare,916.16,2026-08-28,Debit Card
+TXN000616,U0057,streaming subscription,Entertainment,1374.21,2025-02-05,UPI
+TXN000617,U0148,gaming purchase,Entertainment,1288.02,2026-10-23,Cash
+TXN000618,U0129,coffee shop,Food,479.78,2025-08-25,Cash
+TXN000619,U0029,daily essentials,Groceries,1353.93,2026-07-16,Debit Card
+TXN000620,U0098,snacks,Food,873.02,2026-10-09,Debit Card
+TXN000621,U0102,online class,Education,9651.28,2025-05-29,Debit Card
+TXN000622,U0075,food delivery,Food,1282.2,2026-04-24,Net Banking
+TXN000623,U0099,auto rickshaw,Transportation,821.46,2025-02-07,Net Banking
+TXN000624,U0103,college supplies,Education,10635.72,2026-03-26,Debit Card
+TXN000625,U0048,coffee shop,Food,420.2,2025-03-09,Net Banking
+TXN000626,U0150,restaurant meal,Food,570.71,2025-06-08,Cash
+TXN000627,U0116,online shopping,Shopping,5217.02,2026-01-30,Credit Card
+TXN000628,U0008,personal expense,Other,1856.17,2025-04-16,Net Banking
+TXN000629,U0093,monthly house rent,Rent,5000.0,2026-03-18,Credit Card
+TXN000630,U0137,milk purchase,Groceries,4500.0,2025-01-12,Debit Card
+TXN000631,U0122,monthly house rent,Rent,14194.95,2025-09-22,Debit Card
+TXN000632,U0125,course fee,Education,12000.0,2025-11-02,Cash
+TXN000633,U0067,college supplies,Education,9629.93,2025-09-20,UPI
+TXN000634,U0037,auto rickshaw,Transportation,1111.34,2025-07-25,Debit Card
+TXN000635,U0083,water bill,Utilities,1756.91,2026-10-28,Credit Card
+TXN000636,U0131,coffee shop,Food,1462.89,2025-07-03,UPI
+TXN000637,U0038,internet bill,Utilities,4500.0,2026-04-20,Debit Card
+TXN000638,U0109,mobile recharge,Utilities,1706.07,2025-10-05,UPI
+TXN000639,U0099,supermarket groceries,Groceries,2488.74,2026-11-28,Debit Card
+TXN000640,U0024,vegetable market,Groceries,3155.36,2026-08-02,Credit Card
+TXN000641,U0044,daily essentials,Groceries,2067.07,2026-08-25,Net Banking
+TXN000642,U0091,lunch cafe,Food,808.27,2025-05-17,Debit Card
+TXN000643,U0014,bus fare,Transportation,1147.11,2025-04-27,Debit Card
+TXN000644,U0130,milk purchase,Groceries,2111.69,2026-09-18,UPI
+TXN000645,U0056,fuel payment,Transportation,249.98,2026-10-02,Debit Card
+TXN000646,U0126,personal expense,Other,1939.65,2026-10-28,Credit Card
+TXN000647,U0016,clinic visit,Healthcare,1950.69,2026-06-12,UPI
+TXN000648,U0008,water bill,Utilities,3126.4,2025-06-12,Cash
+TXN000649,U0047,tour package,Travel,4923.77,2026-07-28,Credit Card
+TXN000650,U0057,metro ticket,Transportation,967.99,2025-12-12,Net Banking
+TXN000651,U0137,apartment rent,Rent,15384.83,2026-09-24,Net Banking
+TXN000652,U0023,shoes purchase,Shopping,2159.78,2026-10-15,Debit Card
+TXN000653,U0101,mobile recharge,Utilities,3074.51,2025-08-28,Cash
+TXN000654,U0082,food delivery,Food,928.9,2025-12-14,Credit Card
+TXN000655,U0093,course fee,Education,3619.64,2025-10-28,Cash
+TXN000656,U0124,hostel rent,Rent,25000.0,2025-05-19,Credit Card
+TXN000657,U0125,mobile recharge,Utilities,4103.7,2026-08-28,Net Banking
+TXN000658,U0026,daily essentials,Groceries,3277.3,2026-07-14,Net Banking
+TXN000659,U0060,miscellaneous payment,Other,2294.24,2025-10-22,Credit Card
+TXN000660,U0062,health checkup,Healthcare,2985.85,2026-10-11,Debit Card
+TXN000661,U0104,lunch cafe,Food,1600.0,2025-06-08,Cash
+TXN000662,U0085,concert ticket,Entertainment,793.54,2025-06-22,Net Banking
+TXN000663,U0059,flight ticket,Travel,7454.8,2025-02-19,Debit Card
+TXN000664,U0075,internet bill,Utilities,1914.15,2025-11-10,Debit Card
+TXN000665,U0118,electricity bill,Utilities,3961.83,2025-12-17,Net Banking
+TXN000666,U0088,supermarket groceries,Groceries,1596.83,2025-08-27,Net Banking
+TXN000667,U0118,restaurant meal,Food,771.3,2026-02-12,Credit Card
+TXN000668,U0073,electronics store,Shopping,3541.38,2026-04-15,Debit Card
+TXN000669,U0036,personal expense,Other,1554.54,2025-09-24,Net Banking
+TXN000670,U0082,train ticket,Travel,30000.0,2025-04-27,UPI
+TXN000671,U0101,gaming purchase,Entertainment,942.25,2026-09-02,Debit Card
+TXN000672,U0004,concert ticket,Entertainment,768.05,2026-07-23,Debit Card
+TXN000673,U0084,hotel booking,Travel,11685.4,2025-06-10,Credit Card
+TXN000674,U0005,miscellaneous payment,Other,545.78,2025-06-23,Net Banking
+TXN000675,U0061,online shopping,Shopping,2626.36,2025-12-19,UPI
+TXN000676,U0038,online class,Education,7876.24,2025-12-25,Cash
+TXN000677,U0127,streaming subscription,Entertainment,592.45,2025-04-28,Credit Card
+TXN000678,U0135,restaurant meal,Food,723.53,2025-10-03,UPI
+TXN000679,U0083,metro ticket,Transportation,1200.0,2026-01-24,Cash
+TXN000680,U0039,health checkup,Healthcare,3117.75,2025-05-08,Credit Card
+TXN000681,U0081,water bill,Utilities,3048.64,2025-03-07,UPI
+TXN000682,U0027,daily essentials,Groceries,1590.67,2025-09-10,Cash
+TXN000683,U0142,electronics store,Shopping,3177.14,2025-12-14,Cash
+TXN000684,U0086,milk purchase,Groceries,1317.98,2026-08-10,Net Banking
+TXN000685,U0079,apartment rent,Rent,25000.0,2026-09-01,Credit Card
+TXN000686,U0092,textbook purchase,Education,3828.07,2026-04-02,UPI
+TXN000687,U0076,metro ticket,Transportation,1171.26,2025-02-20,Debit Card
+TXN000688,U0043,supermarket groceries,Groceries,481.85,2026-08-12,UPI
+TXN000689,U0033,monthly house rent,Rent,22123.56,2026-09-14,Credit Card
+TXN000690,U0016,fuel payment,Transportation,633.09,2026-03-31,Cash
+TXN000691,U0014,pizza order,Food,462.24,2025-03-23,Credit Card
+TXN000692,U0036,bus fare,Transportation,673.35,2025-06-01,Credit Card
+TXN000693,U0081,online class,Education,5602.42,2026-10-17,Net Banking
+TXN000694,U0122,pizza order,Food,410.48,2026-06-02,Net Banking
+TXN000695,U0081,internet bill,Utilities,1903.07,2026-03-15,Credit Card
+TXN000696,U0092,vegetable market,Groceries,4500.0,2026-11-30,UPI
+TXN000697,U0096,internet bill,Utilities,894.04,2025-03-25,Cash
+TXN000698,U0004,daily essentials,Groceries,1795.52,2025-05-09,UPI
+TXN000699,U0067,train ticket,Travel,19224.06,2026-05-01,UPI
+TXN000700,U0039,online class,Education,11132.93,2025-07-17,Debit Card
+TXN000701,U0092,service payment,Other,2341.6,2025-07-21,UPI
+TXN000702,U0009,service payment,Other,1155.83,2026-11-18,Debit Card
+TXN000703,U0020,fashion accessories,Shopping,1331.24,2026-07-23,Cash
+TXN000704,U0114,clinic visit,Healthcare,4342.03,2025-11-20,Credit Card
+TXN000705,U0079,water bill,Utilities,1877.3,2026-03-31,Cash
+TXN000706,U0082,coffee shop,Food,1085.1,2026-07-05,Debit Card
+TXN000707,U0133,electronics store,Shopping,4775.27,2025-05-27,Cash
+TXN000708,U0094,restaurant meal,Food,845.01,2026-06-22,Cash
+TXN000709,U0081,doctor consultation,Healthcare,5000.0,2026-07-25,Credit Card
+TXN000710,U0030,personal expense,Other,2839.02,2026-04-08,Credit Card
+TXN000711,U0033,health checkup,Healthcare,2213.24,2025-10-18,Cash
+TXN000712,U0127,pizza order,Food,1431.95,2025-10-18,Debit Card
+TXN000713,U0113,textbook purchase,Education,6528.9,2026-10-14,Credit Card
+TXN000714,U0133,pharmacy medicine,Healthcare,1196.34,2025-01-15,Cash
+TXN000715,U0081,metro ticket,Transportation,454.81,2025-10-08,UPI
+TXN000716,U0047,clothing store,Shopping,5566.59,2025-03-07,Cash
+TXN000717,U0074,textbook purchase,Education,7248.95,2025-06-05,Net Banking
+TXN000718,U0133,lunch cafe,Food,787.97,2025-03-30,Net Banking
+TXN000719,U0110,internet bill,Utilities,4500.0,2026-03-04,UPI
+TXN000720,U0085,personal expense,Other,896.39,2025-05-23,Debit Card
+TXN000721,U0065,streaming subscription,Entertainment,1475.85,2026-10-14,Net Banking
+TXN000722,U0089,concert ticket,Entertainment,2375.48,2026-03-31,UPI
+TXN000723,U0131,personal expense,Other,872.28,2026-02-02,UPI
+TXN000724,U0050,course fee,Education,10519.63,2026-04-17,UPI
+TXN000725,U0042,online shopping,Shopping,4144.26,2026-08-22,Credit Card
+TXN000726,U0019,personal expense,Other,1661.38,2025-01-06,Credit Card
+TXN000727,U0062,coffee shop,Food,1189.73,2026-02-17,Debit Card
+TXN000728,U0087,streaming subscription,Entertainment,651.03,2026-05-04,Cash
+TXN000729,U0119,internet bill,Utilities,3253.5,2026-09-10,Debit Card
+TXN000730,U0099,fuel payment,Transportation,215.12,2025-03-02,UPI
+TXN000731,U0149,service payment,Other,1153.5,2025-06-05,UPI
+TXN000732,U0081,fuel payment,Transportation,997.3,2025-10-20,Credit Card
+TXN000733,U0015,personal expense,Other,1831.55,2026-09-05,Credit Card
+TXN000734,U0030,pizza order,Food,699.63,2026-10-02,Cash
+TXN000735,U0099,food delivery,Food,583.27,2025-01-09,Net Banking
+TXN000736,U0140,lunch cafe,Food,877.12,2026-02-19,Debit Card
+TXN000737,U0149,auto rickshaw,Transportation,281.43,2025-07-18,UPI
+TXN000738,U0040,pharmacy medicine,Healthcare,2608.41,2026-04-01,Net Banking
+TXN000739,U0103,textbook purchase,Education,8294.43,2026-07-28,Credit Card
+TXN000740,U0125,milk purchase,Groceries,680.08,2026-09-05,Cash
+TXN000741,U0112,lunch cafe,Food,1600.0,2026-03-01,Cash
+TXN000742,U0031,snacks,Food,950.28,2026-01-20,Credit Card
+TXN000743,U0138,apartment rent,Rent,24587.93,2026-07-30,Debit Card
+TXN000744,U0020,electricity bill,Utilities,2000.9,2025-11-28,Cash
+TXN000745,U0097,service payment,Other,2771.16,2025-03-10,Debit Card
+TXN000746,U0060,online shopping,Shopping,7000.0,2026-06-06,Credit Card
+TXN000747,U0114,internet bill,Utilities,4500.0,2025-03-19,Credit Card
+TXN000748,U0068,bus fare,Transportation,691.18,2026-09-15,Credit Card
+TXN000749,U0038,auto rickshaw,Transportation,1160.44,2026-05-12,UPI
+TXN000750,U0053,cab ride,Transportation,509.28,2025-06-14,Credit Card
+TXN000751,U0063,pharmacy medicine,Healthcare,3415.3,2026-02-04,UPI
+TXN000752,U0097,auto rickshaw,Transportation,303.52,2026-08-25,Cash
+TXN000753,U0058,hostel rent,Rent,15235.53,2025-02-15,Cash
+TXN000754,U0137,miscellaneous payment,Other,3000.0,2026-05-10,UPI
+TXN000755,U0036,shoes purchase,Shopping,3564.22,2026-03-21,Net Banking
+TXN000756,U0048,vegetable market,Groceries,1510.41,2025-11-10,Credit Card
+TXN000757,U0074,service payment,Other,1475.36,2025-06-24,UPI
+TXN000758,U0130,electricity bill,Utilities,1148.26,2026-07-02,Debit Card
+TXN000759,U0076,electricity bill,Utilities,4500.0,2025-04-17,Cash
+TXN000760,U0025,water bill,Utilities,4500.0,2025-11-06,Net Banking
+TXN000761,U0098,movie ticket,Entertainment,852.83,2025-11-09,UPI
+TXN000762,U0080,supermarket groceries,Groceries,1934.7,2025-11-10,Net Banking
+TXN000763,U0002,hostel rent,Rent,6402.84,2026-05-22,Net Banking
+TXN000764,U0116,metro ticket,Transportation,1092.95,2026-03-04,Cash
+TXN000765,U0046,online shopping,Shopping,2984.91,2025-03-21,Credit Card
+TXN000766,U0070,milk purchase,Groceries,1702.38,2025-08-10,Debit Card
+TXN000767,U0059,college supplies,Education,1997.41,2026-10-06,Net Banking
+TXN000768,U0049,health checkup,Healthcare,1676.8,2025-02-03,Cash
+TXN000769,U0034,clothing store,Shopping,5433.09,2025-04-29,UPI
+TXN000770,U0009,service payment,Other,1467.19,2026-06-17,Credit Card
+TXN000771,U0004,fuel payment,Transportation,1111.9,2026-03-29,Net Banking
+TXN000772,U0090,fuel payment,Transportation,385.4,2025-06-28,Credit Card
+TXN000773,U0115,doctor consultation,Healthcare,1563.15,2026-03-19,Credit Card
+TXN000774,U0138,auto rickshaw,Transportation,796.62,2025-07-10,Cash
+TXN000775,U0103,fuel payment,Transportation,1054.88,2025-11-14,UPI
+TXN000776,U0110,textbook purchase,Education,4798.51,2025-04-01,Net Banking
+TXN000777,U0104,movie ticket,Entertainment,898.39,2026-09-23,UPI
+TXN000778,U0085,milk purchase,Groceries,4500.0,2026-06-17,UPI
+TXN000779,U0090,supermarket groceries,Groceries,2677.25,2025-09-21,UPI
+TXN000780,U0061,miscellaneous payment,Other,2486.14,2025-02-14,Credit Card
+TXN000781,U0045,supermarket groceries,Groceries,4500.0,2026-05-14,UPI
+TXN000782,U0122,restaurant meal,Food,420.34,2026-02-23,UPI
+TXN000783,U0128,shoes purchase,Shopping,4112.61,2025-08-21,UPI
+TXN000784,U0019,personal expense,Other,818.16,2025-08-07,Net Banking
+TXN000785,U0010,restaurant meal,Food,1600.0,2026-05-16,Credit Card
+TXN000786,U0121,restaurant meal,Food,1600.0,2025-05-12,Credit Card
+TXN000787,U0084,personal expense,Other,3000.0,2026-04-16,Net Banking
+TXN000788,U0111,vegetable market,Groceries,3572.87,2025-01-29,Cash
+TXN000789,U0114,restaurant meal,Food,1274.74,2025-12-22,Cash
+TXN000790,U0149,college supplies,Education,6999.01,2025-05-02,UPI
+TXN000791,U0087,supermarket groceries,Groceries,2722.99,2026-08-28,Cash
+TXN000792,U0073,electronics store,Shopping,2303.85,2025-01-19,Credit Card
+TXN000793,U0087,water bill,Utilities,3466.71,2025-09-29,UPI
+TXN000794,U0047,food delivery,Food,820.51,2026-10-15,Net Banking
+TXN000795,U0128,service payment,Other,2238.68,2026-03-31,Debit Card
+TXN000796,U0148,coffee shop,Food,628.81,2025-02-13,UPI
+TXN000797,U0147,metro ticket,Transportation,819.79,2026-05-06,Debit Card
+TXN000798,U0092,snacks,Food,543.27,2026-06-08,UPI
+TXN000799,U0081,metro ticket,Transportation,748.62,2025-08-20,Net Banking
+TXN000800,U0119,vegetable market,Groceries,2651.84,2026-05-02,Net Banking
+TXN000801,U0052,vegetable market,Groceries,2159.78,2025-05-17,Debit Card
+TXN000802,U0055,pharmacy medicine,Healthcare,2206.0,2025-03-20,UPI
+TXN000803,U0037,clothing store,Shopping,4896.5,2025-04-03,Cash
+TXN000804,U0142,fuel payment,Transportation,735.61,2025-08-14,Debit Card
+TXN000805,U0133,service payment,Other,806.25,2025-07-29,Debit Card
+TXN000806,U0046,bus fare,Transportation,623.33,2026-07-16,Debit Card
+TXN000807,U0143,personal expense,Other,1708.59,2026-01-23,Debit Card
+TXN000808,U0122,coffee shop,Food,368.51,2026-07-17,Cash
+TXN000809,U0024,electricity bill,Utilities,1119.22,2025-01-31,Credit Card
+TXN000810,U0010,restaurant meal,Food,397.13,2025-11-30,Cash
+TXN000811,U0049,fashion accessories,Shopping,1893.69,2026-06-19,UPI
+TXN000812,U0104,miscellaneous payment,Other,1383.63,2026-02-21,Credit Card
+TXN000813,U0063,milk purchase,Groceries,4408.98,2026-07-28,Debit Card
+TXN000814,U0072,auto rickshaw,Transportation,505.17,2025-03-15,UPI
+TXN000815,U0126,metro ticket,Transportation,451.18,2025-03-07,Credit Card
+TXN000816,U0020,electricity bill,Utilities,1351.41,2025-10-22,Debit Card
+TXN000817,U0082,fuel payment,Transportation,1185.6,2026-05-20,Debit Card
+TXN000818,U0144,pharmacy medicine,Healthcare,2672.59,2026-11-08,Debit Card
+TXN000819,U0072,pharmacy medicine,Healthcare,1841.36,2025-01-19,Cash
+TXN000820,U0051,fashion accessories,Shopping,1775.26,2026-12-01,UPI
+TXN000821,U0049,coffee shop,Food,1600.0,2025-01-18,UPI
+TXN000822,U0118,service payment,Other,2092.67,2026-10-18,Credit Card
+TXN000823,U0131,cab ride,Transportation,323.79,2025-02-14,UPI
+TXN000824,U0146,lunch cafe,Food,968.2,2025-08-06,Debit Card
+TXN000825,U0031,supermarket groceries,Groceries,1106.6,2026-07-15,Net Banking
+TXN000826,U0087,movie ticket,Entertainment,1268.41,2026-08-18,Cash
+TXN000827,U0012,personal expense,Other,1870.78,2025-07-12,Cash
+TXN000828,U0085,movie ticket,Entertainment,1079.8,2025-09-03,Net Banking
+TXN000829,U0112,auto rickshaw,Transportation,1200.0,2025-12-31,Net Banking
+TXN000830,U0068,coffee shop,Food,822.21,2025-03-14,Credit Card
+TXN000831,U0050,monthly house rent,Rent,12536.15,2026-02-17,Cash
+TXN000832,U0004,food delivery,Food,450.7,2025-03-23,Cash
+TXN000833,U0141,textbook purchase,Education,4936.25,2025-09-07,Debit Card
+TXN000834,U0027,supermarket groceries,Groceries,4500.0,2026-04-12,Cash
+TXN000835,U0104,water bill,Utilities,4285.72,2026-02-22,Cash
+TXN000836,U0056,vegetable market,Groceries,2708.13,2026-03-30,Debit Card
+TXN000837,U0002,flight ticket,Travel,21802.94,2025-01-26,UPI
+TXN000838,U0099,online class,Education,6684.55,2025-10-25,Net Banking
+TXN000839,U0021,doctor consultation,Healthcare,4361.81,2026-10-30,Net Banking
+TXN000840,U0085,personal expense,Other,2282.94,2026-01-25,Credit Card
+TXN000841,U0022,college supplies,Education,8781.43,2026-10-24,Cash
+TXN000842,U0098,pizza order,Food,1350.37,2026-05-05,UPI
+TXN000843,U0110,daily essentials,Groceries,3558.58,2026-10-11,UPI
+TXN000844,U0080,vegetable market,Groceries,3568.25,2026-03-30,Net Banking
+TXN000845,U0123,textbook purchase,Education,6370.81,2026-09-28,Net Banking
+TXN000846,U0109,textbook purchase,Education,6033.81,2025-06-26,UPI
+TXN000847,U0081,daily essentials,Groceries,1991.66,2025-04-04,UPI
+TXN000848,U0010,fuel payment,Transportation,249.15,2025-06-12,Credit Card
+TXN000849,U0075,restaurant meal,Food,1291.52,2026-08-19,Cash
+TXN000850,U0053,supermarket groceries,Groceries,2563.56,2025-10-09,Debit Card
+TXN000851,U0065,snacks,Food,1058.47,2026-09-07,Net Banking
+TXN000852,U0068,electricity bill,Utilities,536.81,2026-01-26,Cash
+TXN000853,U0067,restaurant meal,Food,479.45,2026-01-29,Cash
+TXN000854,U0115,food delivery,Food,945.71,2026-02-22,UPI
+TXN000855,U0023,snacks,Food,853.98,2025-09-13,Cash
+TXN000856,U0141,milk purchase,Groceries,2020.57,2026-06-14,Net Banking
+TXN000857,U0005,daily essentials,Groceries,2314.44,2026-01-27,UPI
+TXN000858,U0030,personal expense,Other,911.65,2026-07-02,Net Banking
+TXN000859,U0071,restaurant meal,Food,1600.0,2026-07-09,Credit Card
+TXN000860,U0014,pizza order,Food,829.25,2025-07-21,Credit Card
+TXN000861,U0120,mobile recharge,Utilities,1315.82,2025-07-30,Net Banking
+TXN000862,U0071,clinic visit,Healthcare,3515.48,2025-11-09,Debit Card
+TXN000863,U0065,online class,Education,2213.15,2025-10-30,Net Banking
+TXN000864,U0052,miscellaneous payment,Other,1047.16,2026-01-31,Credit Card
+TXN000865,U0030,apartment rent,Rent,22161.67,2026-01-30,Credit Card
+TXN000866,U0093,vegetable market,Groceries,3049.9,2026-06-07,Debit Card
+TXN000867,U0080,water bill,Utilities,710.1,2025-01-02,Credit Card
+TXN000868,U0113,food delivery,Food,457.23,2026-07-26,Credit Card
+TXN000869,U0146,streaming subscription,Entertainment,1401.43,2026-08-21,Debit Card
+TXN000870,U0005,food delivery,Food,1508.35,2026-03-28,Debit Card
+TXN000871,U0070,textbook purchase,Education,7582.99,2026-07-21,Cash
+TXN000872,U0037,personal expense,Other,641.13,2026-05-11,Net Banking
+TXN000873,U0128,service payment,Other,766.95,2026-06-13,UPI
+TXN000874,U0092,college supplies,Education,5260.35,2026-06-20,Net Banking
+TXN000875,U0149,food delivery,Food,870.08,2025-09-24,Debit Card
+TXN000876,U0146,snacks,Food,666.25,2025-04-18,Debit Card
+TXN000877,U0001,snacks,Food,352.02,2025-01-12,UPI
+TXN000878,U0107,vegetable market,Groceries,4500.0,2026-07-11,Debit Card
+TXN000879,U0110,coffee shop,Food,741.1,2025-08-01,Debit Card
+TXN000880,U0098,hotel booking,Travel,7520.06,2025-06-07,Debit Card
+TXN000881,U0037,health checkup,Healthcare,5000.0,2026-11-30,Net Banking
+TXN000882,U0023,flight ticket,Travel,6625.49,2026-01-23,Debit Card
+TXN000883,U0081,metro ticket,Transportation,296.92,2026-07-14,Net Banking
+TXN000884,U0091,mobile recharge,Utilities,4440.97,2025-12-27,Debit Card
+TXN000885,U0049,service payment,Other,2649.49,2025-05-10,Net Banking
+TXN000886,U0034,train ticket,Travel,23195.07,2025-12-05,Cash
+TXN000887,U0134,daily essentials,Groceries,1193.53,2025-04-09,Debit Card
+TXN000888,U0064,cab ride,Transportation,1200.0,2025-09-28,Cash
+TXN000889,U0094,supermarket groceries,Groceries,2047.1,2025-02-21,Credit Card
+TXN000890,U0135,concert ticket,Entertainment,1844.26,2026-05-21,Net Banking
+TXN000891,U0059,movie ticket,Entertainment,1176.67,2025-12-05,Cash
+TXN000892,U0071,monthly house rent,Rent,19864.61,2025-08-18,UPI
+TXN000893,U0036,pizza order,Food,1022.1,2026-11-30,Debit Card
+TXN000894,U0149,bus fare,Transportation,614.23,2025-04-02,Cash
+TXN000895,U0038,service payment,Other,1305.4,2025-01-03,Cash
+TXN000896,U0060,online shopping,Shopping,4479.23,2025-06-08,Cash
+TXN000897,U0087,electricity bill,Utilities,4500.0,2026-09-16,Credit Card
+TXN000898,U0043,streaming subscription,Entertainment,1684.64,2025-04-22,Net Banking
+TXN000899,U0023,electricity bill,Utilities,3817.89,2025-07-14,Net Banking
+TXN000900,U0032,vegetable market,Groceries,2136.14,2026-01-28,Credit Card
+TXN000901,U0114,electricity bill,Utilities,4500.0,2025-05-13,Net Banking
+TXN000902,U0046,water bill,Utilities,1578.58,2025-10-18,UPI
+TXN000903,U0076,monthly house rent,Rent,24973.64,2025-06-01,Debit Card
+TXN000904,U0099,fuel payment,Transportation,839.76,2025-01-22,UPI
+TXN000905,U0036,lunch cafe,Food,420.97,2026-06-14,Cash
+TXN000906,U0142,shoes purchase,Shopping,5378.43,2026-08-25,Cash
+TXN000907,U0131,cab ride,Transportation,909.23,2025-05-23,UPI
+TXN000908,U0081,snacks,Food,819.46,2025-10-19,UPI
+TXN000909,U0037,fashion accessories,Shopping,4015.59,2026-09-28,Credit Card
+TXN000910,U0051,online shopping,Shopping,7000.0,2025-10-21,UPI
+TXN000911,U0127,movie ticket,Entertainment,2500.0,2026-02-08,Credit Card
+TXN000912,U0118,metro ticket,Transportation,451.51,2025-08-31,Net Banking
+TXN000913,U0132,auto rickshaw,Transportation,780.5,2026-02-05,UPI
+TXN000914,U0110,supermarket groceries,Groceries,1698.24,2025-04-30,Debit Card
+TXN000915,U0056,electronics store,Shopping,7000.0,2025-03-08,Net Banking
+TXN000916,U0036,mobile recharge,Utilities,3700.07,2025-09-24,Credit Card
+TXN000917,U0149,lunch cafe,Food,822.21,2026-01-15,Debit Card
+TXN000918,U0006,cab ride,Transportation,472.75,2025-02-03,Debit Card
+TXN000919,U0149,train ticket,Travel,24898.49,2025-06-20,Credit Card
+TXN000920,U0037,restaurant meal,Food,725.86,2025-04-18,Credit Card
+TXN000921,U0028,health checkup,Healthcare,4548.21,2026-05-29,Credit Card
+TXN000922,U0135,personal expense,Other,931.38,2026-06-13,Net Banking
+TXN000923,U0089,vegetable market,Groceries,4475.2,2026-07-16,Debit Card
+TXN000924,U0023,internet bill,Utilities,1167.76,2025-12-27,Debit Card
+TXN000925,U0092,apartment rent,Rent,7154.32,2026-07-14,Cash
+TXN000926,U0032,supermarket groceries,Groceries,1628.48,2026-06-14,Net Banking
+TXN000927,U0110,internet bill,Utilities,1913.28,2026-02-10,Net Banking
+TXN000928,U0120,shoes purchase,Shopping,4174.67,2026-05-23,Debit Card
+TXN000929,U0121,shoes purchase,Shopping,4389.51,2025-05-13,Debit Card
+TXN000930,U0130,restaurant meal,Food,841.99,2026-05-17,Net Banking
+TXN000931,U0112,cab ride,Transportation,725.29,2025-05-21,Debit Card
+TXN000932,U0056,pharmacy medicine,Healthcare,1392.06,2026-06-10,Cash
+TXN000933,U0036,bus fare,Transportation,814.96,2025-07-14,UPI
+TXN000934,U0048,personal expense,Other,3000.0,2025-08-17,Cash
+TXN000935,U0034,pizza order,Food,877.63,2026-07-08,Cash
+TXN000936,U0056,vegetable market,Groceries,1816.95,2026-03-18,Net Banking
+TXN000937,U0054,milk purchase,Groceries,2941.25,2026-07-27,Debit Card
+TXN000938,U0016,milk purchase,Groceries,2218.07,2025-02-24,Net Banking
+TXN000939,U0063,pizza order,Food,544.05,2026-08-09,Cash
+TXN000940,U0080,online class,Education,3132.18,2026-10-12,UPI
+TXN000941,U0103,fuel payment,Transportation,396.95,2026-05-04,Cash
+TXN000942,U0018,lunch cafe,Food,1166.45,2025-04-18,Credit Card
+TXN000943,U0003,mobile recharge,Utilities,3429.81,2026-06-29,Cash
+TXN000944,U0076,coffee shop,Food,523.23,2025-05-25,UPI
+TXN000945,U0119,restaurant meal,Food,980.31,2025-04-21,Credit Card
+TXN000946,U0127,miscellaneous payment,Other,2558.52,2026-07-13,UPI
+TXN000947,U0047,electricity bill,Utilities,3362.9,2025-02-13,Cash
+TXN000948,U0121,movie ticket,Entertainment,1911.92,2025-07-15,Net Banking
+TXN000949,U0084,vegetable market,Groceries,1819.04,2026-03-16,UPI
+TXN000950,U0020,vegetable market,Groceries,1791.36,2026-01-17,Cash
+TXN000951,U0064,personal expense,Other,2194.05,2026-03-14,Credit Card
+TXN000952,U0012,concert ticket,Entertainment,2132.65,2025-11-26,Debit Card
+TXN000953,U0066,daily essentials,Groceries,1642.5,2025-01-28,Cash
+TXN000954,U0011,daily essentials,Groceries,1769.19,2026-03-26,Credit Card
+TXN000955,U0096,service payment,Other,770.08,2025-12-22,Credit Card
+TXN000956,U0076,clothing store,Shopping,5504.23,2025-07-18,Cash
+TXN000957,U0040,gaming purchase,Entertainment,2473.72,2025-10-01,Cash
+TXN000958,U0066,monthly house rent,Rent,22664.12,2025-11-03,UPI
+TXN000959,U0002,health checkup,Healthcare,3443.34,2025-01-20,Cash
+TXN000960,U0001,personal expense,Other,1996.11,2025-08-15,Cash
+TXN000961,U0127,internet bill,Utilities,857.41,2025-11-23,Cash
+TXN000962,U0097,lunch cafe,Food,430.43,2025-03-25,Debit Card
+TXN000963,U0123,restaurant meal,Food,640.55,2026-10-30,Debit Card
+TXN000964,U0132,milk purchase,Groceries,3458.83,2026-10-03,Debit Card
+TXN000965,U0013,miscellaneous payment,Other,622.18,2025-01-28,Net Banking
+TXN000966,U0127,personal expense,Other,1300.5,2025-06-28,Credit Card
+TXN000967,U0143,online class,Education,10559.82,2026-01-02,Credit Card
+TXN000968,U0082,metro ticket,Transportation,577.72,2025-10-08,UPI
+TXN000969,U0036,lunch cafe,Food,628.69,2026-07-22,Debit Card
+TXN000970,U0069,concert ticket,Entertainment,869.15,2026-04-13,Net Banking
+TXN000971,U0005,online class,Education,5213.66,2026-07-28,Debit Card
+TXN000972,U0027,hotel booking,Travel,13803.81,2025-09-28,Cash
+TXN000973,U0116,college supplies,Education,6983.2,2026-01-17,Debit Card
+TXN000974,U0041,fashion accessories,Shopping,7000.0,2026-08-30,Net Banking
+TXN000975,U0113,online shopping,Shopping,4232.74,2026-01-28,Net Banking
+TXN000976,U0119,restaurant meal,Food,765.19,2026-09-29,Debit Card
+TXN000977,U0011,online class,Education,12000.0,2025-01-26,Cash
+TXN000978,U0120,bus fare,Transportation,1200.0,2026-03-31,UPI
+TXN000979,U0049,snacks,Food,558.52,2025-05-10,Credit Card
+TXN000980,U0112,online shopping,Shopping,1294.56,2026-09-10,UPI
+TXN000981,U0051,tour package,Travel,19259.15,2025-07-26,Net Banking
+TXN000982,U0007,service payment,Other,3000.0,2026-05-16,Debit Card
+TXN000983,U0009,miscellaneous payment,Other,3000.0,2026-10-25,Cash
+TXN000984,U0149,cab ride,Transportation,346.87,2025-04-01,Cash
+TXN000985,U0029,bus fare,Transportation,760.84,2025-03-05,Debit Card
+TXN000986,U0149,food delivery,Food,988.72,2026-10-30,Debit Card
+TXN000987,U0137,shoes purchase,Shopping,7000.0,2025-02-23,UPI
+TXN000988,U0056,lunch cafe,Food,669.09,2025-12-12,UPI
+TXN000989,U0002,pharmacy medicine,Healthcare,1171.94,2026-02-11,Cash
+TXN000990,U0010,pizza order,Food,348.71,2025-06-04,Net Banking
+TXN000991,U0108,service payment,Other,1849.34,2026-11-17,UPI
+TXN000992,U0101,metro ticket,Transportation,537.2,2025-06-16,UPI
+TXN000993,U0097,clinic visit,Healthcare,1433.02,2025-08-26,Credit Card
+TXN000994,U0046,auto rickshaw,Transportation,1200.0,2026-08-20,Debit Card
+TXN000995,U0062,clothing store,Shopping,3169.57,2025-12-13,UPI
+TXN000996,U0029,mobile recharge,Utilities,2951.59,2025-07-04,Net Banking
+TXN000997,U0098,pizza order,Food,1211.49,2026-01-31,Cash
+TXN000998,U0135,health checkup,Healthcare,1166.64,2025-03-03,Cash
+TXN000999,U0110,shoes purchase,Shopping,5491.73,2025-08-09,Credit Card
+TXN001000,U0091,personal expense,Other,1738.48,2026-04-02,Debit Card
+TXN001001,U0116,personal expense,Other,3000.0,2025-12-24,Credit Card
+TXN001002,U0099,college supplies,Education,6856.55,2025-03-28,Cash
+TXN001003,U0135,hostel rent,Rent,25000.0,2025-09-23,Debit Card
+TXN001004,U0113,milk purchase,Groceries,1558.73,2025-04-05,Debit Card
+TXN001005,U0013,electronics store,Shopping,3677.13,2025-06-19,Credit Card
+TXN001006,U0074,miscellaneous payment,Other,1096.73,2026-04-14,Debit Card
+TXN001007,U0047,monthly house rent,Rent,19933.36,2026-08-18,Net Banking
+TXN001008,U0112,streaming subscription,Entertainment,752.19,2026-07-15,Credit Card
+TXN001009,U0021,shoes purchase,Shopping,1533.9,2026-02-15,Credit Card
+TXN001010,U0133,fuel payment,Transportation,422.37,2026-05-02,UPI
+TXN001011,U0150,streaming subscription,Entertainment,1957.66,2026-03-29,UPI
+TXN001012,U0066,lunch cafe,Food,690.05,2025-10-12,Debit Card
+TXN001013,U0051,snacks,Food,452.69,2025-11-12,Cash
+TXN001014,U0133,supermarket groceries,Groceries,2717.23,2025-08-05,Net Banking
+TXN001015,U0101,course fee,Education,8563.38,2026-03-08,UPI
+TXN001016,U0066,lunch cafe,Food,587.64,2026-06-20,UPI
+TXN001017,U0023,online shopping,Shopping,4213.03,2025-08-15,Credit Card
+TXN001018,U0089,milk purchase,Groceries,1951.9,2026-09-26,Credit Card
+TXN001019,U0102,textbook purchase,Education,7503.22,2025-08-03,UPI
+TXN001020,U0074,supermarket groceries,Groceries,2554.22,2026-05-25,Debit Card
+TXN001021,U0092,fuel payment,Transportation,511.28,2026-08-03,Debit Card
+TXN001022,U0054,vegetable market,Groceries,1102.51,2025-07-07,Net Banking
+TXN001023,U0083,cab ride,Transportation,428.1,2025-12-05,Credit Card
+TXN001024,U0092,hotel booking,Travel,7904.82,2025-09-27,UPI
+TXN001025,U0078,college supplies,Education,4128.59,2025-12-02,Net Banking
+TXN001026,U0022,daily essentials,Groceries,1587.99,2026-03-15,Debit Card
+TXN001027,U0012,textbook purchase,Education,6044.85,2025-01-15,Net Banking
+TXN001028,U0001,supermarket groceries,Groceries,2122.98,2026-07-11,Debit Card
+TXN001029,U0064,restaurant meal,Food,1370.02,2025-09-26,Cash
+TXN001030,U0012,restaurant meal,Food,1150.62,2026-04-29,Debit Card
+TXN001031,U0071,shoes purchase,Shopping,5836.05,2026-01-12,Debit Card
+TXN001032,U0006,electricity bill,Utilities,2717.5,2025-01-05,UPI
+TXN001033,U0096,pharmacy medicine,Healthcare,2817.59,2025-05-26,Cash
+TXN001034,U0005,hotel booking,Travel,14719.02,2025-10-05,Cash
+TXN001035,U0096,snacks,Food,769.12,2025-10-10,Debit Card
+TXN001036,U0038,miscellaneous payment,Other,368.45,2026-05-10,Cash
+TXN001037,U0084,monthly house rent,Rent,25000.0,2026-01-24,Net Banking
+TXN001038,U0116,milk purchase,Groceries,4088.28,2026-09-22,UPI
+TXN001039,U0146,vegetable market,Groceries,1823.94,2025-12-06,Net Banking
+TXN001040,U0143,snacks,Food,551.4,2025-04-04,Debit Card
+TXN001041,U0092,pizza order,Food,1136.94,2026-05-22,Net Banking
+TXN001042,U0015,auto rickshaw,Transportation,832.29,2025-12-30,Net Banking
+TXN001043,U0011,fashion accessories,Shopping,2987.48,2025-03-13,Net Banking
+TXN001044,U0138,restaurant meal,Food,1600.0,2026-03-07,Credit Card
+TXN001045,U0112,electronics store,Shopping,2545.49,2025-02-13,Cash
+TXN001046,U0040,supermarket groceries,Groceries,4321.22,2025-09-07,UPI
+TXN001047,U0051,electricity bill,Utilities,1665.16,2025-05-10,UPI
+TXN001048,U0047,miscellaneous payment,Other,2337.36,2026-04-25,UPI
+TXN001049,U0085,cab ride,Transportation,542.31,2025-04-17,Net Banking
+TXN001050,U0062,water bill,Utilities,2878.8,2025-05-04,Cash
+TXN001051,U0060,service payment,Other,3000.0,2025-01-23,Credit Card
+TXN001052,U0122,food delivery,Food,775.14,2025-05-01,Net Banking
+TXN001053,U0148,online class,Education,4988.37,2026-04-04,Net Banking
+TXN001054,U0064,doctor consultation,Healthcare,5000.0,2025-12-23,Cash
+TXN001055,U0091,hotel booking,Travel,30000.0,2025-01-15,Net Banking
+TXN001056,U0069,bus fare,Transportation,448.37,2025-04-15,Debit Card
+TXN001057,U0085,apartment rent,Rent,19275.92,2025-02-19,Debit Card
+TXN001058,U0110,service payment,Other,739.52,2025-07-15,Net Banking
+TXN001059,U0106,cab ride,Transportation,347.27,2026-07-26,Debit Card
+TXN001060,U0005,streaming subscription,Entertainment,1815.29,2026-07-25,Credit Card
+TXN001061,U0106,personal expense,Other,1028.24,2025-12-01,Net Banking
+TXN001062,U0141,fashion accessories,Shopping,4362.29,2025-01-30,Net Banking
+TXN001063,U0147,cab ride,Transportation,637.16,2026-05-06,Cash
+TXN001064,U0141,water bill,Utilities,2934.04,2025-04-01,UPI
+TXN001065,U0136,service payment,Other,3000.0,2025-06-01,Credit Card
+TXN001066,U0115,coffee shop,Food,483.75,2025-02-15,Debit Card
+TXN001067,U0027,hostel rent,Rent,6088.4,2025-10-10,Debit Card
+TXN001068,U0038,textbook purchase,Education,2059.39,2026-04-27,Credit Card
+TXN001069,U0031,miscellaneous payment,Other,1345.45,2025-09-03,UPI
+TXN001070,U0003,course fee,Education,5091.17,2025-08-29,Credit Card
+TXN001071,U0118,college supplies,Education,5715.95,2026-07-13,Net Banking
+TXN001072,U0123,pizza order,Food,1600.0,2026-03-10,Credit Card
+TXN001073,U0136,tour package,Travel,30000.0,2025-10-05,Debit Card
+TXN001074,U0134,internet bill,Utilities,1625.57,2025-02-11,Debit Card
+TXN001075,U0035,restaurant meal,Food,581.61,2026-06-04,Net Banking
+TXN001076,U0132,food delivery,Food,495.15,2026-10-20,Debit Card
+TXN001077,U0144,apartment rent,Rent,16784.26,2025-02-19,UPI
+TXN001078,U0003,online class,Education,6256.22,2026-07-23,UPI
+TXN001079,U0052,electricity bill,Utilities,1334.12,2025-06-14,Net Banking
+TXN001080,U0067,vegetable market,Groceries,2617.34,2026-09-07,Net Banking
+TXN001081,U0088,fashion accessories,Shopping,3128.69,2025-02-17,UPI
+TXN001082,U0078,train ticket,Travel,10034.67,2026-04-30,Cash
+TXN001083,U0114,clinic visit,Healthcare,5000.0,2026-06-04,Debit Card
+TXN001084,U0058,daily essentials,Groceries,1798.56,2026-11-17,Debit Card
+TXN001085,U0006,mobile recharge,Utilities,1530.14,2025-04-13,Cash
+TXN001086,U0142,pizza order,Food,417.47,2025-12-25,Debit Card
+TXN001087,U0109,shoes purchase,Shopping,4501.47,2026-05-22,Net Banking
+TXN001088,U0045,snacks,Food,682.22,2026-01-01,Cash
+TXN001089,U0076,pharmacy medicine,Healthcare,3954.74,2026-08-13,Cash
+TXN001090,U0081,lunch cafe,Food,567.15,2026-05-20,Cash
+TXN001091,U0008,vegetable market,Groceries,1823.39,2025-12-30,Cash
+TXN001092,U0051,clinic visit,Healthcare,2657.06,2025-05-07,UPI
+TXN001093,U0077,milk purchase,Groceries,4500.0,2026-07-13,UPI
+TXN001094,U0083,fuel payment,Transportation,410.0,2025-11-24,Net Banking
+TXN001095,U0074,streaming subscription,Entertainment,1499.53,2026-09-05,Cash
+TXN001096,U0095,lunch cafe,Food,1005.12,2026-06-04,Cash
+TXN001097,U0044,daily essentials,Groceries,2661.77,2026-01-10,UPI
+TXN001098,U0078,textbook purchase,Education,4564.49,2025-08-02,Credit Card
+TXN001099,U0082,online shopping,Shopping,3830.26,2026-02-19,UPI
+TXN001100,U0145,restaurant meal,Food,658.55,2025-06-15,Cash
+TXN001101,U0112,service payment,Other,585.14,2026-08-05,Debit Card
+TXN001102,U0047,water bill,Utilities,4165.54,2026-08-04,Cash
+TXN001103,U0024,cab ride,Transportation,470.81,2025-01-29,Net Banking
+TXN001104,U0103,personal expense,Other,2872.65,2025-03-18,Cash
+TXN001105,U0020,doctor consultation,Healthcare,3105.72,2026-01-24,Net Banking
+TXN001106,U0050,personal expense,Other,2062.18,2026-04-03,Debit Card
+TXN001107,U0047,fuel payment,Transportation,272.59,2025-04-15,UPI
+TXN001108,U0054,apartment rent,Rent,12287.89,2025-10-22,Cash
+TXN001109,U0090,personal expense,Other,1867.69,2025-05-03,UPI
+TXN001110,U0015,daily essentials,Groceries,3961.12,2026-11-26,Net Banking
+TXN001111,U0141,metro ticket,Transportation,914.46,2026-03-30,Debit Card
+TXN001112,U0097,vegetable market,Groceries,4500.0,2026-01-11,Net Banking
+TXN001113,U0131,personal expense,Other,1441.18,2025-11-18,Credit Card
+TXN001114,U0050,online shopping,Shopping,4304.89,2026-08-29,Credit Card
+TXN001115,U0150,lunch cafe,Food,681.41,2025-07-21,Debit Card
+TXN001116,U0001,train ticket,Travel,30000.0,2026-11-29,Cash
+TXN001117,U0033,auto rickshaw,Transportation,367.13,2025-12-02,Net Banking
+TXN001118,U0116,vegetable market,Groceries,1800.91,2025-01-14,Credit Card
+TXN001119,U0120,pharmacy medicine,Healthcare,1973.92,2025-04-02,Debit Card
+TXN001120,U0113,online shopping,Shopping,7000.0,2026-06-14,Debit Card
+TXN001121,U0089,college supplies,Education,2417.56,2026-09-07,UPI
+TXN001122,U0093,fuel payment,Transportation,403.37,2025-10-29,Credit Card
+TXN001123,U0144,electronics store,Shopping,4302.21,2025-03-01,Credit Card
+TXN001124,U0008,hotel booking,Travel,23612.55,2026-05-29,Credit Card
+TXN001125,U0102,daily essentials,Groceries,3468.99,2025-06-14,Credit Card
+TXN001126,U0076,fuel payment,Transportation,268.19,2026-04-03,Debit Card
+TXN001127,U0016,restaurant meal,Food,1034.09,2026-04-12,Cash
+TXN001128,U0103,coffee shop,Food,1317.3,2025-01-21,Debit Card
+TXN001129,U0031,cab ride,Transportation,186.13,2025-07-12,Cash
+TXN001130,U0072,vegetable market,Groceries,1285.27,2025-07-18,Credit Card
+TXN001131,U0024,pizza order,Food,843.12,2026-04-19,Credit Card
+TXN001132,U0056,milk purchase,Groceries,2906.92,2026-05-22,Credit Card
+TXN001133,U0132,service payment,Other,1337.72,2025-06-19,Net Banking
+TXN001134,U0032,shoes purchase,Shopping,3520.13,2026-04-08,UPI
+TXN001135,U0013,college supplies,Education,8269.93,2026-02-08,Net Banking
+TXN001136,U0127,electronics store,Shopping,2312.89,2025-09-12,UPI
+TXN001137,U0089,apartment rent,Rent,24429.82,2025-02-25,UPI
+TXN001138,U0112,milk purchase,Groceries,1749.93,2026-07-08,Net Banking
+TXN001139,U0064,milk purchase,Groceries,2272.01,2026-06-23,Net Banking
+TXN001140,U0131,electricity bill,Utilities,1669.36,2026-09-11,Debit Card
+TXN001141,U0020,supermarket groceries,Groceries,1949.53,2025-05-22,Net Banking
+TXN001142,U0002,pharmacy medicine,Healthcare,1495.85,2025-05-08,Cash
+TXN001143,U0056,mobile recharge,Utilities,727.02,2026-10-09,Credit Card
+TXN001144,U0135,milk purchase,Groceries,4224.1,2025-08-14,Cash
+TXN001145,U0065,restaurant meal,Food,1600.0,2026-11-13,Cash
+TXN001146,U0083,milk purchase,Groceries,3243.84,2025-11-23,Cash
+TXN001147,U0097,pizza order,Food,556.48,2026-01-20,Debit Card
+TXN001148,U0139,electronics store,Shopping,3320.34,2026-10-20,Net Banking
+TXN001149,U0131,food delivery,Food,1293.8,2026-03-12,Cash
+TXN001150,U0023,clothing store,Shopping,3777.51,2025-07-05,Debit Card
+TXN001151,U0145,cab ride,Transportation,676.71,2025-07-09,UPI
+TXN001152,U0147,metro ticket,Transportation,715.54,2026-04-28,Cash
+TXN001153,U0066,clothing store,Shopping,4434.17,2025-01-01,UPI
+TXN001154,U0029,cab ride,Transportation,891.82,2026-11-28,Cash
+TXN001155,U0083,auto rickshaw,Transportation,358.43,2025-11-21,Net Banking
+TXN001156,U0119,lunch cafe,Food,710.74,2025-03-29,Net Banking
+TXN001157,U0068,train ticket,Travel,26790.99,2025-03-17,UPI
+TXN001158,U0025,daily essentials,Groceries,4500.0,2026-10-04,UPI
+TXN001159,U0141,electricity bill,Utilities,3670.48,2025-10-13,Cash
+TXN001160,U0068,flight ticket,Travel,22089.92,2025-07-11,Cash
+TXN001161,U0102,snacks,Food,1106.62,2025-07-16,UPI
+TXN001162,U0119,pizza order,Food,1195.82,2025-04-03,Net Banking
+TXN001163,U0051,service payment,Other,1464.97,2025-02-02,Credit Card
+TXN001164,U0043,miscellaneous payment,Other,1839.53,2025-09-01,Debit Card
+TXN001165,U0110,tour package,Travel,9458.66,2026-05-26,Cash
+TXN001166,U0058,daily essentials,Groceries,1914.62,2026-08-22,Credit Card
+TXN001167,U0134,movie ticket,Entertainment,1105.17,2025-12-01,Credit Card
+TXN001168,U0132,service payment,Other,606.29,2025-11-08,Cash
+TXN001169,U0076,snacks,Food,1600.0,2025-07-27,Debit Card
+TXN001170,U0070,clothing store,Shopping,4427.4,2025-08-31,Cash
+TXN001171,U0010,mobile recharge,Utilities,2848.14,2026-09-23,UPI
+TXN001172,U0052,cab ride,Transportation,624.99,2026-02-18,UPI
+TXN001173,U0145,pharmacy medicine,Healthcare,2830.34,2026-01-16,Credit Card
+TXN001174,U0038,lunch cafe,Food,662.31,2025-08-24,Cash
+TXN001175,U0061,water bill,Utilities,1646.56,2025-10-15,Net Banking
+TXN001176,U0058,fuel payment,Transportation,351.41,2025-06-15,Credit Card
+TXN001177,U0044,supermarket groceries,Groceries,2272.01,2025-02-04,Credit Card
+TXN001178,U0055,clothing store,Shopping,4488.68,2025-06-07,Cash
+TXN001179,U0088,coffee shop,Food,475.83,2025-01-26,Credit Card
+TXN001180,U0038,tour package,Travel,8109.66,2025-03-19,Debit Card
+TXN001181,U0032,movie ticket,Entertainment,732.14,2025-12-04,Debit Card
+TXN001182,U0138,concert ticket,Entertainment,927.67,2026-11-24,Net Banking
+TXN001183,U0125,college supplies,Education,3884.49,2025-12-19,Debit Card
+TXN001184,U0013,clinic visit,Healthcare,2239.28,2025-07-10,Debit Card
+TXN001185,U0039,shoes purchase,Shopping,2833.24,2026-05-12,Cash
+TXN001186,U0119,restaurant meal,Food,873.21,2025-11-09,UPI
+TXN001187,U0116,doctor consultation,Healthcare,2093.55,2025-02-27,Credit Card
+TXN001188,U0033,fuel payment,Transportation,992.86,2026-11-30,Debit Card
+TXN001189,U0107,service payment,Other,1005.42,2026-08-31,Credit Card
+TXN001190,U0123,restaurant meal,Food,1141.87,2026-04-25,UPI
+TXN001191,U0035,auto rickshaw,Transportation,752.64,2026-10-31,UPI
+TXN001192,U0084,shoes purchase,Shopping,7000.0,2025-12-02,Credit Card
+TXN001193,U0048,pharmacy medicine,Healthcare,1784.39,2025-05-27,Debit Card
+TXN001194,U0110,apartment rent,Rent,13474.48,2026-05-26,Debit Card
+TXN001195,U0031,doctor consultation,Healthcare,2950.63,2026-02-10,Credit Card
+TXN001196,U0005,textbook purchase,Education,9119.0,2026-10-21,UPI
+TXN001197,U0136,electronics store,Shopping,5606.46,2025-12-17,Debit Card
+TXN001198,U0057,vegetable market,Groceries,3464.78,2025-07-12,Credit Card
+TXN001199,U0147,streaming subscription,Entertainment,834.15,2025-10-09,Debit Card
+TXN001200,U0015,apartment rent,Rent,25000.0,2026-09-29,Cash
+TXN001201,U0102,milk purchase,Groceries,3748.82,2026-06-03,Net Banking
+TXN001202,U0124,pizza order,Food,185.55,2025-01-08,UPI
+TXN001203,U0104,hotel booking,Travel,17756.41,2025-10-25,Debit Card
+TXN001204,U0018,movie ticket,Entertainment,1554.31,2025-07-31,Credit Card
+TXN001205,U0056,lunch cafe,Food,1600.0,2026-06-27,Credit Card
+TXN001206,U0020,monthly house rent,Rent,9761.26,2025-03-29,Net Banking
+TXN001207,U0083,clinic visit,Healthcare,2197.29,2026-03-18,Cash
+TXN001208,U0141,course fee,Education,5545.86,2026-09-13,Credit Card
+TXN001209,U0060,daily essentials,Groceries,1304.55,2025-03-22,Cash
+TXN001210,U0080,health checkup,Healthcare,3366.89,2026-03-21,Cash
+TXN001211,U0044,supermarket groceries,Groceries,2550.36,2026-02-14,Debit Card
+TXN001212,U0134,shoes purchase,Shopping,4000.42,2026-04-22,Cash
+TXN001213,U0054,snacks,Food,1600.0,2026-02-22,Cash
+TXN001214,U0017,train ticket,Travel,6799.71,2026-08-15,Credit Card
+TXN001215,U0149,concert ticket,Entertainment,2500.0,2026-12-01,Cash
+TXN001216,U0031,clinic visit,Healthcare,3778.57,2025-07-08,Debit Card
+TXN001217,U0108,fashion accessories,Shopping,3688.48,2025-12-21,Credit Card
+TXN001218,U0133,online class,Education,7305.98,2025-07-21,Net Banking
+TXN001219,U0077,daily essentials,Groceries,2340.28,2026-02-05,UPI
+TXN001220,U0033,vegetable market,Groceries,420.19,2025-06-01,Debit Card
+TXN001221,U0010,gaming purchase,Entertainment,800.89,2026-10-21,Net Banking
+TXN001222,U0016,supermarket groceries,Groceries,1817.78,2026-04-13,Debit Card
+TXN001223,U0086,concert ticket,Entertainment,1752.14,2025-04-23,Net Banking
+TXN001224,U0099,pharmacy medicine,Healthcare,1228.11,2025-08-27,Debit Card
+TXN001225,U0130,vegetable market,Groceries,2242.36,2025-07-20,Credit Card
+TXN001226,U0097,monthly house rent,Rent,14675.52,2025-06-25,UPI
+TXN001227,U0080,gaming purchase,Entertainment,1198.84,2026-05-23,UPI
+TXN001228,U0095,hotel booking,Travel,10708.8,2025-02-07,Net Banking
+TXN001229,U0072,online class,Education,4300.46,2026-07-15,Credit Card
+TXN001230,U0043,milk purchase,Groceries,822.26,2026-04-29,Credit Card
+TXN001231,U0141,fashion accessories,Shopping,2319.78,2026-11-18,Cash
+TXN001232,U0101,flight ticket,Travel,8854.68,2025-06-20,Credit Card
+TXN001233,U0086,lunch cafe,Food,483.9,2025-04-22,Cash
+TXN001234,U0003,online shopping,Shopping,5843.63,2025-01-07,Cash
+TXN001235,U0122,food delivery,Food,851.42,2026-03-11,UPI
+TXN001236,U0062,fuel payment,Transportation,231.45,2026-09-03,Debit Card
+TXN001237,U0046,clinic visit,Healthcare,1789.67,2025-05-26,Net Banking
+TXN001238,U0120,service payment,Other,2150.42,2025-06-06,UPI
+TXN001239,U0084,metro ticket,Transportation,639.73,2025-08-21,UPI
+TXN001240,U0052,miscellaneous payment,Other,1633.77,2025-03-14,Net Banking
+TXN001241,U0048,vegetable market,Groceries,1202.33,2025-09-06,Cash
+TXN001242,U0085,fashion accessories,Shopping,4982.71,2025-11-26,Credit Card
+TXN001243,U0096,shoes purchase,Shopping,4209.97,2026-04-10,UPI
+TXN001244,U0104,food delivery,Food,693.38,2025-11-04,Credit Card
+TXN001245,U0092,daily essentials,Groceries,4447.56,2025-10-09,Debit Card
+TXN001246,U0010,fashion accessories,Shopping,2291.89,2026-05-24,Cash
+TXN001247,U0144,college supplies,Education,12000.0,2025-12-07,Debit Card
+TXN001248,U0071,personal expense,Other,1611.36,2026-08-11,Credit Card
+TXN001249,U0065,mobile recharge,Utilities,4500.0,2026-03-03,Cash
+TXN001250,U0128,internet bill,Utilities,2254.29,2025-01-18,Net Banking
+TXN001251,U0036,lunch cafe,Food,461.66,2026-01-03,UPI
+TXN001252,U0143,tour package,Travel,15068.42,2025-05-14,Credit Card
+TXN001253,U0084,online shopping,Shopping,5715.72,2025-04-16,Cash
+TXN001254,U0122,clothing store,Shopping,6721.17,2026-12-01,Net Banking
+TXN001255,U0134,food delivery,Food,1501.98,2026-11-18,Debit Card
+TXN001256,U0083,college supplies,Education,8259.94,2025-03-26,Cash
+TXN001257,U0077,online class,Education,2453.14,2026-01-20,UPI
+TXN001258,U0066,electronics store,Shopping,2720.9,2025-04-23,UPI
+TXN001259,U0007,miscellaneous payment,Other,3000.0,2025-12-26,Cash
+TXN001260,U0062,bus fare,Transportation,970.46,2025-12-19,Cash
+TXN001261,U0093,health checkup,Healthcare,936.15,2025-12-21,Cash
+TXN001262,U0138,doctor consultation,Healthcare,792.42,2025-04-15,Credit Card
+TXN001263,U0054,shoes purchase,Shopping,5116.5,2026-02-11,UPI
+TXN001264,U0149,miscellaneous payment,Other,1661.07,2025-10-17,Debit Card
+TXN001265,U0003,service payment,Other,1868.3,2025-07-23,Credit Card
+TXN001266,U0004,cab ride,Transportation,135.25,2025-09-13,Debit Card
+TXN001267,U0147,daily essentials,Groceries,3166.52,2026-03-27,Net Banking
+TXN001268,U0132,water bill,Utilities,2645.07,2025-07-26,Credit Card
+TXN001269,U0124,monthly house rent,Rent,18892.66,2025-11-12,Cash
+TXN001270,U0064,online class,Education,9693.36,2026-08-09,Credit Card
+TXN001271,U0004,vegetable market,Groceries,1601.93,2026-10-18,Net Banking
+TXN001272,U0062,water bill,Utilities,3648.7,2026-06-21,Debit Card
+TXN001273,U0039,internet bill,Utilities,2014.32,2025-08-03,Debit Card
+TXN001274,U0019,online class,Education,2564.07,2025-01-30,Cash
+TXN001275,U0140,personal expense,Other,1830.11,2026-11-15,UPI
+TXN001276,U0079,online shopping,Shopping,7000.0,2025-12-01,UPI
+TXN001277,U0107,snacks,Food,634.39,2025-06-09,Credit Card
+TXN001278,U0039,internet bill,Utilities,4333.79,2025-08-12,Cash
+TXN001279,U0088,monthly house rent,Rent,5000.0,2026-09-20,Net Banking
+TXN001280,U0148,metro ticket,Transportation,216.15,2026-04-06,Debit Card
+TXN001281,U0064,clothing store,Shopping,3521.4,2025-02-13,Cash
+TXN001282,U0147,mobile recharge,Utilities,1554.04,2025-11-15,Net Banking
+TXN001283,U0092,personal expense,Other,985.0,2025-03-29,Credit Card
+TXN001284,U0038,milk purchase,Groceries,4500.0,2025-09-14,UPI
+TXN001285,U0107,fuel payment,Transportation,608.99,2026-05-17,Net Banking
+TXN001286,U0038,lunch cafe,Food,1534.16,2025-05-03,UPI
+TXN001287,U0067,restaurant meal,Food,722.98,2025-12-19,Credit Card
+TXN001288,U0052,concert ticket,Entertainment,730.32,2025-01-03,UPI
+TXN001289,U0068,hotel booking,Travel,13176.51,2025-01-16,Net Banking
+TXN001290,U0112,internet bill,Utilities,1636.65,2026-03-02,UPI
+TXN001291,U0101,supermarket groceries,Groceries,4500.0,2026-09-09,Debit Card
+TXN001292,U0149,fuel payment,Transportation,766.58,2026-06-12,Cash
+TXN001293,U0056,fashion accessories,Shopping,2109.87,2025-04-30,UPI
+TXN001294,U0024,snacks,Food,1241.47,2025-02-06,UPI
+TXN001295,U0022,snacks,Food,381.26,2025-11-12,Net Banking
+TXN001296,U0037,miscellaneous payment,Other,741.66,2025-10-11,Cash
+TXN001297,U0075,pizza order,Food,1517.83,2025-07-24,UPI
+TXN001298,U0065,water bill,Utilities,1465.55,2025-03-11,Debit Card
+TXN001299,U0054,health checkup,Healthcare,2601.79,2025-04-07,UPI
+TXN001300,U0031,fashion accessories,Shopping,3141.85,2026-07-15,Debit Card
+TXN001301,U0110,gaming purchase,Entertainment,1307.58,2026-05-14,UPI
+TXN001302,U0042,lunch cafe,Food,1306.65,2025-11-03,UPI
+TXN001303,U0149,metro ticket,Transportation,670.24,2025-08-03,Debit Card
+TXN001304,U0083,supermarket groceries,Groceries,1755.88,2025-12-23,UPI
+TXN001305,U0059,monthly house rent,Rent,17338.58,2025-12-02,Cash
+TXN001306,U0150,hostel rent,Rent,15108.08,2026-06-11,Credit Card
+TXN001307,U0149,gaming purchase,Entertainment,1631.95,2025-10-26,Credit Card
+TXN001308,U0126,mobile recharge,Utilities,2148.68,2025-04-19,Cash
+TXN001309,U0020,lunch cafe,Food,333.09,2025-08-18,Net Banking
+TXN001310,U0090,textbook purchase,Education,6157.27,2026-11-01,Net Banking
+TXN001311,U0138,hotel booking,Travel,15902.63,2025-09-25,Debit Card
+TXN001312,U0115,milk purchase,Groceries,1628.59,2025-05-05,Net Banking
+TXN001313,U0143,auto rickshaw,Transportation,592.4,2026-11-22,UPI
+TXN001314,U0129,coffee shop,Food,510.58,2026-07-04,Cash
+TXN001315,U0082,internet bill,Utilities,4153.6,2025-08-21,Net Banking
+TXN001316,U0043,daily essentials,Groceries,1833.35,2026-06-18,Net Banking
+TXN001317,U0111,online shopping,Shopping,7000.0,2025-07-03,Debit Card
+TXN001318,U0025,water bill,Utilities,1643.82,2026-05-24,UPI
+TXN001319,U0145,electricity bill,Utilities,2935.61,2026-12-01,UPI
+TXN001320,U0043,bus fare,Transportation,609.47,2025-10-25,Credit Card
+TXN001321,U0012,metro ticket,Transportation,808.13,2025-10-05,Net Banking
+TXN001322,U0120,gaming purchase,Entertainment,2176.45,2025-08-18,Credit Card
+TXN001323,U0080,hotel booking,Travel,13736.31,2025-01-29,UPI
+TXN001324,U0022,mobile recharge,Utilities,1235.52,2026-10-07,Cash
+TXN001325,U0068,vegetable market,Groceries,1341.02,2026-06-04,UPI
+TXN001326,U0109,bus fare,Transportation,916.52,2026-06-27,Credit Card
+TXN001327,U0105,monthly house rent,Rent,10128.5,2025-07-13,UPI
+TXN001328,U0057,flight ticket,Travel,21578.39,2026-02-12,UPI
+TXN001329,U0115,daily essentials,Groceries,2884.51,2026-06-09,Cash
+TXN001330,U0094,personal expense,Other,1332.2,2026-06-12,Credit Card
+TXN001331,U0050,miscellaneous payment,Other,647.72,2026-10-12,Debit Card
+TXN001332,U0005,streaming subscription,Entertainment,1140.07,2026-07-28,UPI
+TXN001333,U0065,lunch cafe,Food,758.48,2026-09-23,Net Banking
+TXN001334,U0004,streaming subscription,Entertainment,2043.35,2026-07-03,Cash
+TXN001335,U0089,pizza order,Food,739.97,2026-11-29,Debit Card
+TXN001336,U0111,milk purchase,Groceries,2204.14,2026-04-23,Credit Card
+TXN001337,U0122,shoes purchase,Shopping,5582.91,2026-08-04,Credit Card
+TXN001338,U0009,apartment rent,Rent,6618.98,2025-05-13,Credit Card
+TXN001339,U0044,coffee shop,Food,1104.15,2025-05-14,Net Banking
+TXN001340,U0001,mobile recharge,Utilities,1036.74,2025-09-29,Debit Card
+TXN001341,U0045,clinic visit,Healthcare,4120.47,2025-10-16,Cash
+TXN001342,U0039,supermarket groceries,Groceries,1616.21,2025-01-29,Cash
+TXN001343,U0059,concert ticket,Entertainment,1020.52,2025-04-13,Credit Card
+TXN001344,U0076,metro ticket,Transportation,352.95,2025-04-25,Net Banking
+TXN001345,U0090,metro ticket,Transportation,362.77,2026-06-27,UPI
+TXN001346,U0020,vegetable market,Groceries,3027.96,2025-11-24,Net Banking
+TXN001347,U0150,restaurant meal,Food,888.68,2025-09-05,Debit Card
+TXN001348,U0020,monthly house rent,Rent,21090.25,2025-01-05,Credit Card
+TXN001349,U0023,miscellaneous payment,Other,2669.29,2026-07-27,Credit Card
+TXN001350,U0048,metro ticket,Transportation,656.88,2025-11-07,Debit Card
+TXN001351,U0072,vegetable market,Groceries,1354.42,2025-03-06,Cash
+TXN001352,U0057,service payment,Other,1527.63,2025-04-19,Net Banking
+TXN001353,U0072,monthly house rent,Rent,5184.67,2026-06-02,Cash
+TXN001354,U0100,hostel rent,Rent,10463.13,2025-09-04,Debit Card
+TXN001355,U0135,restaurant meal,Food,1600.0,2026-02-07,UPI
+TXN001356,U0003,personal expense,Other,1918.32,2026-01-07,Credit Card
+TXN001357,U0095,clothing store,Shopping,6647.3,2025-02-14,UPI
+TXN001358,U0048,lunch cafe,Food,998.88,2026-06-02,Net Banking
+TXN001359,U0101,hostel rent,Rent,16034.34,2025-04-09,UPI
+TXN001360,U0118,internet bill,Utilities,1236.71,2025-02-14,Cash
+TXN001361,U0015,supermarket groceries,Groceries,1704.17,2025-03-31,Debit Card
+TXN001362,U0014,internet bill,Utilities,2128.14,2026-12-01,UPI
+TXN001363,U0040,auto rickshaw,Transportation,590.99,2025-09-14,Net Banking
+TXN001364,U0095,tour package,Travel,16718.8,2025-04-11,Credit Card
+TXN001365,U0126,auto rickshaw,Transportation,1200.0,2026-04-10,Cash
+TXN001366,U0047,hotel booking,Travel,30000.0,2025-06-25,Cash
+TXN001367,U0096,food delivery,Food,595.96,2025-06-28,Debit Card
+TXN001368,U0072,pizza order,Food,705.75,2026-03-15,Debit Card
+TXN001369,U0100,monthly house rent,Rent,10392.84,2026-02-19,Debit Card
+TXN001370,U0031,clinic visit,Healthcare,4789.32,2025-08-17,Net Banking
+TXN001371,U0093,shoes purchase,Shopping,3129.03,2025-05-15,Debit Card
+TXN001372,U0068,doctor consultation,Healthcare,1794.21,2025-06-24,Credit Card
+TXN001373,U0021,auto rickshaw,Transportation,775.92,2026-10-03,UPI
+TXN001374,U0072,service payment,Other,587.76,2026-07-22,Net Banking
+TXN001375,U0057,college supplies,Education,2970.02,2025-08-31,Credit Card
+TXN001376,U0112,bus fare,Transportation,255.08,2026-03-01,UPI
+TXN001377,U0066,personal expense,Other,2376.73,2026-01-20,Debit Card
+TXN001378,U0107,online class,Education,12000.0,2025-07-23,Credit Card
+TXN001379,U0146,supermarket groceries,Groceries,2016.62,2025-11-15,UPI
+TXN001380,U0043,fuel payment,Transportation,553.0,2025-05-04,Net Banking
+TXN001381,U0044,cab ride,Transportation,418.61,2025-08-22,UPI
+TXN001382,U0041,miscellaneous payment,Other,676.48,2025-09-12,UPI
+TXN001383,U0131,service payment,Other,925.02,2025-06-22,UPI
+TXN001384,U0122,shoes purchase,Shopping,4330.2,2026-09-08,UPI
+TXN001385,U0001,textbook purchase,Education,9177.31,2026-08-27,UPI
+TXN001386,U0109,personal expense,Other,642.11,2026-04-19,Credit Card
+TXN001387,U0143,milk purchase,Groceries,2083.19,2025-09-27,Credit Card
+TXN001388,U0011,vegetable market,Groceries,1560.11,2026-10-28,Cash
+TXN001389,U0092,health checkup,Healthcare,3594.48,2026-03-06,Credit Card
+TXN001390,U0037,internet bill,Utilities,1323.48,2025-01-07,Credit Card
+TXN001391,U0076,miscellaneous payment,Other,2415.69,2025-10-17,Debit Card
+TXN001392,U0068,textbook purchase,Education,5222.74,2025-02-17,Net Banking
+TXN001393,U0072,textbook purchase,Education,7131.38,2026-01-25,Debit Card
+TXN001394,U0068,streaming subscription,Entertainment,2117.09,2026-05-12,Credit Card
+TXN001395,U0131,auto rickshaw,Transportation,615.56,2026-04-02,Cash
+TXN001396,U0147,pharmacy medicine,Healthcare,5000.0,2026-08-08,UPI
+TXN001397,U0025,doctor consultation,Healthcare,2216.92,2025-08-07,Credit Card
+TXN001398,U0093,snacks,Food,1292.68,2026-03-02,Credit Card
+TXN001399,U0109,food delivery,Food,1250.37,2025-08-01,UPI
+TXN001400,U0063,movie ticket,Entertainment,713.55,2025-02-19,Credit Card
+TXN001401,U0028,metro ticket,Transportation,459.92,2026-05-13,Debit Card
+TXN001402,U0008,movie ticket,Entertainment,1622.01,2026-07-12,Cash
+TXN001403,U0124,water bill,Utilities,1017.56,2025-06-09,UPI
+TXN001404,U0020,doctor consultation,Healthcare,2657.36,2025-05-08,Debit Card
+TXN001405,U0145,electricity bill,Utilities,3449.12,2025-09-10,Cash
+TXN001406,U0118,service payment,Other,1419.14,2026-07-14,Credit Card
+TXN001407,U0019,concert ticket,Entertainment,1146.99,2025-01-11,UPI
+TXN001408,U0090,fashion accessories,Shopping,3539.4,2026-05-03,Net Banking
+TXN001409,U0088,milk purchase,Groceries,1421.72,2026-08-06,Net Banking
+TXN001410,U0094,concert ticket,Entertainment,1398.33,2026-01-20,Net Banking
+TXN001411,U0058,fashion accessories,Shopping,3497.38,2026-02-09,Cash
+TXN001412,U0113,flight ticket,Travel,18661.48,2025-09-19,Debit Card
+TXN001413,U0097,gaming purchase,Entertainment,1769.43,2025-01-11,UPI
+TXN001414,U0013,supermarket groceries,Groceries,2662.25,2026-09-17,UPI
+TXN001415,U0027,online class,Education,12000.0,2026-08-22,UPI
+TXN001416,U0052,service payment,Other,1013.08,2026-08-21,Net Banking
+TXN001417,U0100,snacks,Food,784.48,2025-02-14,Debit Card
+TXN001418,U0117,gaming purchase,Entertainment,550.06,2026-09-25,UPI
+TXN001419,U0049,internet bill,Utilities,2967.97,2026-06-25,Net Banking
+TXN001420,U0078,milk purchase,Groceries,2877.27,2025-03-14,Net Banking
+TXN001421,U0111,miscellaneous payment,Other,1144.13,2025-03-10,Credit Card
+TXN001422,U0150,coffee shop,Food,757.73,2025-02-17,Net Banking
+TXN001423,U0062,tour package,Travel,25917.42,2026-04-01,Net Banking
+TXN001424,U0021,metro ticket,Transportation,550.01,2025-07-12,Credit Card
+TXN001425,U0137,tour package,Travel,30000.0,2025-04-20,Credit Card
+TXN001426,U0036,supermarket groceries,Groceries,2215.2,2026-10-02,Credit Card
+TXN001427,U0055,water bill,Utilities,2694.46,2026-07-06,Credit Card
+TXN001428,U0062,restaurant meal,Food,576.92,2025-05-09,Net Banking
+TXN001429,U0044,miscellaneous payment,Other,1461.24,2025-01-26,Credit Card
+TXN001430,U0034,supermarket groceries,Groceries,4500.0,2025-03-02,UPI
+TXN001431,U0103,textbook purchase,Education,4710.33,2025-06-17,UPI
+TXN001432,U0124,personal expense,Other,2650.06,2026-06-06,Debit Card
+TXN001433,U0097,gaming purchase,Entertainment,433.71,2025-09-08,Cash
+TXN001434,U0127,daily essentials,Groceries,2313.97,2026-07-15,Cash
+TXN001435,U0104,textbook purchase,Education,7512.66,2025-06-06,Credit Card
+TXN001436,U0058,textbook purchase,Education,8997.77,2026-05-22,Net Banking
+TXN001437,U0078,miscellaneous payment,Other,673.72,2025-11-22,Cash
+TXN001438,U0118,daily essentials,Groceries,2886.66,2026-09-08,Net Banking
+TXN001439,U0051,health checkup,Healthcare,1886.28,2026-07-28,UPI
+TXN001440,U0100,snacks,Food,843.42,2026-06-25,Debit Card
+TXN001441,U0134,personal expense,Other,1340.26,2026-04-07,Debit Card
+TXN001442,U0093,internet bill,Utilities,2828.3,2026-06-17,Debit Card
+TXN001443,U0056,daily essentials,Groceries,1713.17,2026-05-09,UPI
+TXN001444,U0097,daily essentials,Groceries,1941.07,2025-12-26,Credit Card
+TXN001445,U0038,vegetable market,Groceries,2640.77,2026-01-02,Cash
+TXN001446,U0076,online shopping,Shopping,2941.73,2025-09-03,Credit Card
+TXN001447,U0069,hostel rent,Rent,25000.0,2026-05-20,Cash
+TXN001448,U0052,pizza order,Food,1600.0,2026-04-26,Debit Card
+TXN001449,U0124,hostel rent,Rent,21551.62,2026-04-15,Cash
+TXN001450,U0137,milk purchase,Groceries,1660.68,2026-01-20,Net Banking
+TXN001451,U0041,college supplies,Education,8548.97,2025-11-28,Cash
+TXN001452,U0023,fuel payment,Transportation,1064.76,2025-07-09,Debit Card
+TXN001453,U0107,flight ticket,Travel,24972.87,2026-10-21,UPI
+TXN001454,U0016,apartment rent,Rent,6543.32,2026-11-28,UPI
+TXN001455,U0127,shoes purchase,Shopping,6410.01,2025-01-31,Debit Card
+TXN001456,U0071,textbook purchase,Education,6206.92,2026-01-24,Credit Card
+TXN001457,U0149,coffee shop,Food,327.88,2026-03-29,Credit Card
+TXN001458,U0019,bus fare,Transportation,186.2,2026-08-02,UPI
+TXN001459,U0087,electronics store,Shopping,3013.15,2026-03-22,UPI
+TXN001460,U0082,restaurant meal,Food,315.28,2025-04-26,Credit Card
+TXN001461,U0031,clothing store,Shopping,4996.78,2026-05-14,Cash
+TXN001462,U0054,shoes purchase,Shopping,1333.14,2026-07-04,Debit Card
+TXN001463,U0112,pizza order,Food,1039.9,2025-07-02,Net Banking
+TXN001464,U0049,restaurant meal,Food,519.88,2026-11-08,Debit Card
+TXN001465,U0045,hostel rent,Rent,17904.2,2025-01-20,UPI
+TXN001466,U0031,hostel rent,Rent,10809.37,2026-01-06,Net Banking
+TXN001467,U0124,lunch cafe,Food,642.58,2025-04-07,Debit Card
+TXN001468,U0088,flight ticket,Travel,30000.0,2026-03-21,Cash
+TXN001469,U0083,lunch cafe,Food,1600.0,2026-11-04,Debit Card
+TXN001470,U0097,fuel payment,Transportation,1200.0,2025-07-04,Credit Card
+TXN001471,U0080,daily essentials,Groceries,1212.39,2026-09-01,Debit Card
+TXN001472,U0047,restaurant meal,Food,1128.0,2026-06-07,Debit Card
+TXN001473,U0097,shoes purchase,Shopping,6736.16,2026-07-28,Net Banking
+TXN001474,U0129,restaurant meal,Food,486.42,2026-11-26,Cash
+TXN001475,U0004,clothing store,Shopping,4058.45,2025-07-07,Cash
+TXN001476,U0035,concert ticket,Entertainment,603.87,2026-04-04,Credit Card
+TXN001477,U0134,water bill,Utilities,1930.0,2025-04-14,UPI
+TXN001478,U0080,metro ticket,Transportation,349.81,2025-02-09,Cash
+TXN001479,U0077,daily essentials,Groceries,3779.49,2025-08-31,Debit Card
+TXN001480,U0121,food delivery,Food,724.47,2025-10-29,Debit Card
+TXN001481,U0130,pizza order,Food,404.35,2026-04-13,UPI
+TXN001482,U0146,snacks,Food,1110.56,2025-12-15,Credit Card
+TXN001483,U0053,clothing store,Shopping,2695.44,2026-06-25,Credit Card
+TXN001484,U0111,monthly house rent,Rent,9600.71,2025-09-27,Debit Card
+TXN001485,U0102,miscellaneous payment,Other,1014.49,2026-11-10,Credit Card
+TXN001486,U0136,auto rickshaw,Transportation,523.05,2025-04-23,Debit Card
+TXN001487,U0094,textbook purchase,Education,9202.2,2026-08-03,Credit Card
+TXN001488,U0081,concert ticket,Entertainment,1274.02,2025-01-30,Net Banking
+TXN001489,U0103,clinic visit,Healthcare,1145.74,2025-03-17,Net Banking
+TXN001490,U0115,service payment,Other,1531.91,2026-02-05,Debit Card
+TXN001491,U0077,monthly house rent,Rent,25000.0,2026-08-26,Debit Card
+TXN001492,U0077,food delivery,Food,1095.37,2026-02-03,UPI
+TXN001493,U0057,online class,Education,12000.0,2026-04-04,Credit Card
+TXN001494,U0139,hotel booking,Travel,30000.0,2026-06-17,UPI
+TXN001495,U0149,internet bill,Utilities,4374.56,2025-03-26,UPI
+TXN001496,U0070,hostel rent,Rent,25000.0,2026-06-05,Net Banking
+TXN001497,U0020,flight ticket,Travel,14998.05,2025-04-04,Net Banking
+TXN001498,U0086,tour package,Travel,30000.0,2025-04-17,Net Banking
+TXN001499,U0039,shoes purchase,Shopping,7000.0,2025-09-16,UPI
+TXN001500,U0070,snacks,Food,851.95,2026-11-27,Net Banking
+TXN001501,U0061,fuel payment,Transportation,774.36,2025-06-04,Debit Card
+TXN001502,U0125,lunch cafe,Food,768.34,2026-06-30,Cash
+TXN001503,U0108,coffee shop,Food,864.66,2025-07-06,Debit Card
+TXN001504,U0040,course fee,Education,12000.0,2026-08-18,UPI
+TXN001505,U0036,snacks,Food,1123.06,2025-04-04,Net Banking
+TXN001506,U0043,flight ticket,Travel,19873.7,2026-03-21,UPI
+TXN001507,U0047,gaming purchase,Entertainment,2500.0,2025-08-21,Debit Card
+TXN001508,U0051,clothing store,Shopping,3424.81,2025-07-22,Net Banking
+TXN001509,U0016,pizza order,Food,1123.63,2025-01-09,Net Banking
+TXN001510,U0134,online class,Education,2573.16,2026-03-15,UPI
+TXN001511,U0018,train ticket,Travel,17739.35,2025-05-15,Debit Card
+TXN001512,U0079,snacks,Food,1209.75,2025-03-09,Debit Card
+TXN001513,U0103,fashion accessories,Shopping,5764.36,2025-09-02,UPI
+TXN001514,U0027,restaurant meal,Food,240.6,2026-03-08,Net Banking
+TXN001515,U0004,streaming subscription,Entertainment,1643.93,2025-02-15,Credit Card
+TXN001516,U0083,food delivery,Food,1290.39,2026-01-23,Net Banking
+TXN001517,U0036,apartment rent,Rent,6934.93,2025-10-28,Net Banking
+TXN001518,U0093,restaurant meal,Food,1600.0,2025-09-15,UPI
+TXN001519,U0084,streaming subscription,Entertainment,2500.0,2025-07-02,Debit Card
+TXN001520,U0080,vegetable market,Groceries,2261.24,2025-09-28,Net Banking
+TXN001521,U0020,coffee shop,Food,615.8,2025-02-09,Credit Card
+TXN001522,U0077,auto rickshaw,Transportation,1200.0,2025-02-16,Cash
+TXN001523,U0016,snacks,Food,214.88,2026-01-10,Cash
+TXN001524,U0042,mobile recharge,Utilities,2623.54,2026-05-23,Cash
+TXN001525,U0131,online shopping,Shopping,4143.39,2026-11-01,UPI
+TXN001526,U0118,clinic visit,Healthcare,2884.16,2025-05-13,UPI
+TXN001527,U0060,mobile recharge,Utilities,2688.04,2026-03-05,Credit Card
+TXN001528,U0115,fuel payment,Transportation,118.07,2026-10-05,Net Banking
+TXN001529,U0127,supermarket groceries,Groceries,2096.06,2025-09-08,Debit Card
+TXN001530,U0041,food delivery,Food,1278.24,2025-11-12,UPI
+TXN001531,U0139,miscellaneous payment,Other,2725.13,2026-04-28,Cash
+TXN001532,U0096,mobile recharge,Utilities,2253.06,2026-09-17,Credit Card
+TXN001533,U0100,health checkup,Healthcare,3573.57,2025-08-30,Net Banking
+TXN001534,U0118,concert ticket,Entertainment,912.38,2025-10-02,Debit Card
+TXN001535,U0146,personal expense,Other,3000.0,2026-05-10,Cash
+TXN001536,U0059,pharmacy medicine,Healthcare,1797.51,2025-01-26,Net Banking
+TXN001537,U0004,milk purchase,Groceries,3526.49,2025-05-19,Credit Card
+TXN001538,U0008,fuel payment,Transportation,291.15,2026-03-13,Net Banking
+TXN001539,U0116,snacks,Food,626.35,2025-05-17,UPI
+TXN001540,U0147,streaming subscription,Entertainment,1042.7,2026-07-06,Debit Card
+TXN001541,U0044,miscellaneous payment,Other,2209.44,2025-12-21,UPI
+TXN001542,U0139,vegetable market,Groceries,4260.45,2025-10-05,UPI
+TXN001543,U0136,hostel rent,Rent,19737.35,2025-01-23,Cash
+TXN001544,U0057,food delivery,Food,1247.63,2026-01-09,UPI
+TXN001545,U0042,doctor consultation,Healthcare,1225.58,2025-11-08,Debit Card
+TXN001546,U0129,food delivery,Food,201.83,2025-12-23,Debit Card
+TXN001547,U0070,bus fare,Transportation,274.89,2025-11-13,Net Banking
+TXN001548,U0066,health checkup,Healthcare,1391.53,2026-07-27,Cash
+TXN001549,U0013,food delivery,Food,1242.28,2025-10-22,Net Banking
+TXN001550,U0064,water bill,Utilities,1168.67,2026-03-25,UPI
+TXN001551,U0039,monthly house rent,Rent,25000.0,2025-04-27,Net Banking
+TXN001552,U0027,personal expense,Other,1512.87,2026-03-08,Net Banking
+TXN001553,U0045,shoes purchase,Shopping,7000.0,2025-10-28,Net Banking
+TXN001554,U0143,service payment,Other,3000.0,2026-04-01,Debit Card
+TXN001555,U0099,clothing store,Shopping,3222.06,2026-09-12,UPI
+TXN001556,U0028,milk purchase,Groceries,4500.0,2025-11-14,UPI
+TXN001557,U0123,hostel rent,Rent,11796.62,2025-01-27,Debit Card
+TXN001558,U0011,electronics store,Shopping,3134.45,2026-02-20,UPI
+TXN001559,U0029,milk purchase,Groceries,3045.91,2025-05-28,Credit Card
+TXN001560,U0114,pizza order,Food,776.99,2026-06-23,Cash
+TXN001561,U0118,snacks,Food,1259.2,2026-08-11,Debit Card
+TXN001562,U0076,miscellaneous payment,Other,1437.92,2025-08-23,Credit Card
+TXN001563,U0097,service payment,Other,3000.0,2026-09-28,UPI
+TXN001564,U0115,monthly house rent,Rent,11302.46,2026-07-18,Cash
+TXN001565,U0051,service payment,Other,1089.11,2025-05-24,Credit Card
+TXN001566,U0011,restaurant meal,Food,1600.0,2026-05-01,Cash
+TXN001567,U0007,daily essentials,Groceries,1316.3,2025-04-20,Net Banking
+TXN001568,U0010,restaurant meal,Food,874.21,2026-04-30,Debit Card
+TXN001569,U0148,daily essentials,Groceries,3360.61,2025-12-09,Cash
+TXN001570,U0092,concert ticket,Entertainment,2500.0,2026-08-29,Debit Card
+TXN001571,U0040,fashion accessories,Shopping,7000.0,2026-08-16,Debit Card
+TXN001572,U0041,shoes purchase,Shopping,2376.35,2025-11-02,Debit Card
+TXN001573,U0040,health checkup,Healthcare,2601.63,2026-06-07,Debit Card
+TXN001574,U0080,cab ride,Transportation,1062.93,2025-04-16,Net Banking
+TXN001575,U0062,miscellaneous payment,Other,3000.0,2026-09-09,Cash
+TXN001576,U0076,water bill,Utilities,1145.12,2026-10-31,Debit Card
+TXN001577,U0016,daily essentials,Groceries,1809.54,2026-06-25,Credit Card
+TXN001578,U0016,health checkup,Healthcare,1689.31,2025-07-11,Debit Card
+TXN001579,U0138,clinic visit,Healthcare,2761.94,2025-09-01,Debit Card
+TXN001580,U0094,snacks,Food,1600.0,2026-09-01,Debit Card
+TXN001581,U0047,online shopping,Shopping,2569.8,2026-01-23,Net Banking
+TXN001582,U0055,daily essentials,Groceries,3533.73,2025-07-19,Cash
+TXN001583,U0077,hotel booking,Travel,25484.64,2025-07-23,Credit Card
+TXN001584,U0092,hotel booking,Travel,15675.83,2026-04-06,UPI
+TXN001585,U0138,flight ticket,Travel,15246.15,2025-07-13,Net Banking
+TXN001586,U0148,shoes purchase,Shopping,3645.57,2025-04-06,Cash
+TXN001587,U0070,pizza order,Food,770.7,2026-02-25,Credit Card
+TXN001588,U0132,restaurant meal,Food,474.95,2026-01-25,UPI
+TXN001589,U0023,clothing store,Shopping,2776.8,2025-01-02,UPI
+TXN001590,U0069,milk purchase,Groceries,1454.29,2026-11-05,Credit Card
+TXN001591,U0079,shoes purchase,Shopping,3128.83,2025-01-13,Debit Card
+TXN001592,U0015,personal expense,Other,1748.83,2026-01-10,Debit Card
+TXN001593,U0018,clothing store,Shopping,1963.92,2026-09-07,Cash
+TXN001594,U0039,online class,Education,5151.77,2026-04-14,UPI
+TXN001595,U0020,coffee shop,Food,1063.42,2025-03-22,Debit Card
+TXN001596,U0048,snacks,Food,1031.53,2025-10-15,UPI
+TXN001597,U0019,personal expense,Other,1448.87,2026-02-24,Debit Card
+TXN001598,U0113,auto rickshaw,Transportation,1042.83,2026-08-22,Debit Card
+TXN001599,U0128,personal expense,Other,2182.78,2026-08-10,Cash
+TXN001600,U0002,coffee shop,Food,1600.0,2026-04-29,Credit Card
+TXN001601,U0139,supermarket groceries,Groceries,1721.46,2025-07-26,Debit Card
+TXN001602,U0111,bus fare,Transportation,324.92,2026-04-13,Debit Card
+TXN001603,U0139,daily essentials,Groceries,3986.24,2025-12-24,Cash
+TXN001604,U0007,vegetable market,Groceries,2039.72,2026-05-16,Debit Card
+TXN001605,U0093,hotel booking,Travel,6365.58,2025-06-24,Net Banking
+TXN001606,U0115,tour package,Travel,30000.0,2025-10-09,Net Banking
+TXN001607,U0040,internet bill,Utilities,2479.42,2025-03-22,Debit Card
+TXN001608,U0015,shoes purchase,Shopping,3503.53,2025-09-01,Debit Card
+TXN001609,U0111,tour package,Travel,7288.98,2026-05-30,Net Banking
+TXN001610,U0041,clothing store,Shopping,4228.11,2026-04-07,Net Banking
+TXN001611,U0088,fuel payment,Transportation,1066.24,2026-04-11,UPI
+TXN001612,U0038,monthly house rent,Rent,13084.36,2025-01-09,Debit Card
+TXN001613,U0011,movie ticket,Entertainment,1601.6,2026-02-15,Cash
+TXN001614,U0030,internet bill,Utilities,2076.52,2026-09-07,UPI
+TXN001615,U0134,miscellaneous payment,Other,901.49,2025-02-02,Debit Card
+TXN001616,U0031,monthly house rent,Rent,21345.44,2025-04-14,Credit Card
+TXN001617,U0136,restaurant meal,Food,1600.0,2025-11-25,Credit Card
+TXN001618,U0037,online shopping,Shopping,5650.58,2025-08-01,Debit Card
+TXN001619,U0022,snacks,Food,1517.78,2025-06-03,Net Banking
+TXN001620,U0035,bus fare,Transportation,621.76,2025-01-19,UPI
+TXN001621,U0116,cab ride,Transportation,351.12,2026-11-26,UPI
+TXN001622,U0142,clinic visit,Healthcare,5000.0,2025-05-01,Debit Card
+TXN001623,U0028,college supplies,Education,6654.33,2026-06-05,Cash
+TXN001624,U0011,service payment,Other,1501.7,2025-12-29,Net Banking
+TXN001625,U0142,restaurant meal,Food,441.11,2026-01-27,Cash
+TXN001626,U0139,hotel booking,Travel,6773.51,2025-06-18,UPI
+TXN001627,U0105,restaurant meal,Food,389.06,2025-09-24,UPI
+TXN001628,U0071,flight ticket,Travel,13484.81,2025-06-10,Cash
+TXN001629,U0140,food delivery,Food,1249.27,2026-10-24,Credit Card
+TXN001630,U0113,water bill,Utilities,1110.85,2025-12-18,Net Banking
+TXN001631,U0041,supermarket groceries,Groceries,2027.39,2026-01-08,Credit Card
+TXN001632,U0141,pharmacy medicine,Healthcare,4189.54,2026-03-14,Credit Card
+TXN001633,U0143,miscellaneous payment,Other,643.82,2026-11-03,Credit Card
+TXN001634,U0112,supermarket groceries,Groceries,4500.0,2025-05-05,Cash
+TXN001635,U0050,restaurant meal,Food,193.15,2026-11-08,Debit Card
+TXN001636,U0047,electronics store,Shopping,6162.16,2026-05-01,Net Banking
+TXN001637,U0135,service payment,Other,3000.0,2025-09-02,Cash
+TXN001638,U0127,restaurant meal,Food,751.36,2025-10-03,UPI
+TXN001639,U0012,bus fare,Transportation,1001.06,2025-04-22,UPI
+TXN001640,U0046,train ticket,Travel,21663.21,2025-06-04,UPI
+TXN001641,U0025,vegetable market,Groceries,2367.91,2025-06-29,UPI
+TXN001642,U0028,service payment,Other,1207.8,2025-03-29,Net Banking
+TXN001643,U0051,clothing store,Shopping,3036.86,2025-07-06,Cash
+TXN001644,U0031,restaurant meal,Food,901.78,2025-10-27,Net Banking
+TXN001645,U0057,internet bill,Utilities,4500.0,2026-02-13,Credit Card
+TXN001646,U0098,milk purchase,Groceries,2426.86,2025-02-12,Debit Card
+TXN001647,U0139,hostel rent,Rent,25000.0,2025-07-04,Credit Card
+TXN001648,U0107,monthly house rent,Rent,16413.39,2025-09-28,Net Banking
+TXN001649,U0015,electronics store,Shopping,3531.1,2025-08-26,UPI
+TXN001650,U0026,coffee shop,Food,746.14,2025-01-18,Cash
+TXN001651,U0076,milk purchase,Groceries,3346.45,2026-11-24,Debit Card
+TXN001652,U0118,college supplies,Education,4031.25,2025-09-21,Net Banking
+TXN001653,U0108,monthly house rent,Rent,8215.04,2025-10-24,Net Banking
+TXN001654,U0108,lunch cafe,Food,821.38,2026-08-18,Credit Card
+TXN001655,U0133,apartment rent,Rent,25000.0,2025-11-30,Net Banking
+TXN001656,U0073,movie ticket,Entertainment,1421.98,2025-08-13,Debit Card
+TXN001657,U0150,supermarket groceries,Groceries,1628.19,2025-04-07,Net Banking
+TXN001658,U0022,restaurant meal,Food,1054.49,2025-11-17,Net Banking
+TXN001659,U0048,electricity bill,Utilities,1263.65,2026-08-01,Cash
+TXN001660,U0069,service payment,Other,2784.75,2026-09-13,Debit Card
+TXN001661,U0133,health checkup,Healthcare,2861.7,2025-02-11,Net Banking
+TXN001662,U0073,pharmacy medicine,Healthcare,5000.0,2025-07-15,UPI
+TXN001663,U0045,milk purchase,Groceries,4382.83,2026-01-25,Credit Card
+TXN001664,U0134,miscellaneous payment,Other,813.8,2025-03-27,Debit Card
+TXN001665,U0065,shoes purchase,Shopping,1538.37,2026-01-08,UPI
+TXN001666,U0012,food delivery,Food,661.83,2026-08-23,Credit Card
+TXN001667,U0061,mobile recharge,Utilities,499.66,2026-08-11,Net Banking
+TXN001668,U0004,mobile recharge,Utilities,2060.44,2025-11-11,Cash
+TXN001669,U0005,movie ticket,Entertainment,1836.47,2025-04-01,Cash
+TXN001670,U0011,coffee shop,Food,836.57,2025-07-12,Debit Card
+TXN001671,U0032,hostel rent,Rent,25000.0,2026-01-15,Credit Card
+TXN001672,U0138,food delivery,Food,684.81,2026-11-15,Debit Card
+TXN001673,U0021,hostel rent,Rent,25000.0,2025-08-21,Cash
+TXN001674,U0054,lunch cafe,Food,1159.2,2025-01-06,UPI
+TXN001675,U0017,electricity bill,Utilities,813.04,2026-01-04,Credit Card
+TXN001676,U0090,pizza order,Food,777.01,2025-07-09,Net Banking
+TXN001677,U0044,health checkup,Healthcare,1786.46,2025-02-27,Net Banking
+TXN001678,U0040,gaming purchase,Entertainment,2003.39,2025-06-20,Debit Card
+TXN001679,U0121,service payment,Other,1361.78,2026-04-20,Credit Card
+TXN001680,U0041,hostel rent,Rent,24383.18,2025-11-30,Cash
+TXN001681,U0137,metro ticket,Transportation,906.29,2026-02-13,Net Banking
+TXN001682,U0009,online class,Education,8666.42,2025-09-27,Debit Card
+TXN001683,U0011,cab ride,Transportation,589.86,2026-05-22,Cash
+TXN001684,U0013,mobile recharge,Utilities,2483.92,2025-02-12,Debit Card
+TXN001685,U0037,clinic visit,Healthcare,2360.65,2026-05-19,Net Banking
+TXN001686,U0100,gaming purchase,Entertainment,1613.23,2025-08-17,Debit Card
+TXN001687,U0147,electricity bill,Utilities,2069.08,2026-01-24,UPI
+TXN001688,U0048,college supplies,Education,5050.68,2025-04-21,Credit Card
+TXN001689,U0042,college supplies,Education,5566.57,2025-09-23,Credit Card
+TXN001690,U0129,course fee,Education,9045.91,2026-10-28,Credit Card
+TXN001691,U0016,electronics store,Shopping,2041.53,2025-07-20,UPI
+TXN001692,U0088,textbook purchase,Education,6483.65,2025-05-15,UPI
+TXN001693,U0148,restaurant meal,Food,647.08,2026-11-10,Net Banking
+TXN001694,U0056,doctor consultation,Healthcare,5000.0,2025-01-24,Debit Card
+TXN001695,U0014,food delivery,Food,310.34,2026-08-26,Credit Card
+TXN001696,U0119,online class,Education,5828.88,2026-03-09,Net Banking
+TXN001697,U0036,gaming purchase,Entertainment,2031.62,2025-04-24,Credit Card
+TXN001698,U0077,service payment,Other,2057.28,2026-09-20,Net Banking
+TXN001699,U0119,supermarket groceries,Groceries,1632.95,2025-08-26,UPI
+TXN001700,U0059,clothing store,Shopping,4900.33,2025-10-20,Net Banking
+TXN001701,U0070,service payment,Other,723.96,2025-09-17,Debit Card
+TXN001702,U0027,restaurant meal,Food,1318.22,2025-08-24,Cash
+TXN001703,U0125,online shopping,Shopping,3162.35,2025-03-20,Net Banking
+TXN001704,U0046,restaurant meal,Food,638.68,2025-08-16,Cash
+TXN001705,U0101,online class,Education,5142.89,2025-01-31,Debit Card
+TXN001706,U0019,vegetable market,Groceries,1121.8,2026-02-02,Cash
+TXN001707,U0135,shoes purchase,Shopping,2768.34,2025-12-17,Cash
+TXN001708,U0132,daily essentials,Groceries,4475.01,2025-03-18,Credit Card
+TXN001709,U0110,movie ticket,Entertainment,753.53,2026-07-16,Net Banking
+TXN001710,U0067,concert ticket,Entertainment,454.24,2025-07-05,Credit Card
+TXN001711,U0114,mobile recharge,Utilities,1721.41,2025-08-14,Cash
+TXN001712,U0088,restaurant meal,Food,1546.87,2025-03-28,UPI
+TXN001713,U0117,internet bill,Utilities,3935.26,2026-10-26,Debit Card
+TXN001714,U0098,daily essentials,Groceries,3226.45,2025-08-11,Net Banking
+TXN001715,U0100,daily essentials,Groceries,1677.12,2026-07-20,Cash
+TXN001716,U0064,supermarket groceries,Groceries,1515.47,2026-02-26,Credit Card
+TXN001717,U0007,daily essentials,Groceries,3103.44,2026-09-13,Credit Card
+TXN001718,U0025,fuel payment,Transportation,604.83,2026-02-21,Credit Card
+TXN001719,U0034,streaming subscription,Entertainment,838.01,2025-12-23,UPI
+TXN001720,U0008,cab ride,Transportation,475.25,2026-10-01,Net Banking
+TXN001721,U0041,shoes purchase,Shopping,5894.01,2026-05-22,Credit Card
+TXN001722,U0133,electricity bill,Utilities,1955.0,2026-05-10,Debit Card
+TXN001723,U0141,snacks,Food,1600.0,2025-07-09,Debit Card
+TXN001724,U0116,textbook purchase,Education,6251.46,2026-02-22,Credit Card
+TXN001725,U0126,daily essentials,Groceries,1522.19,2026-05-16,Net Banking
+TXN001726,U0133,internet bill,Utilities,4482.52,2026-11-08,Credit Card
+TXN001727,U0146,supermarket groceries,Groceries,1901.15,2025-12-01,Debit Card
+TXN001728,U0051,movie ticket,Entertainment,584.1,2026-09-29,UPI
+TXN001729,U0140,mobile recharge,Utilities,2888.19,2025-10-05,Debit Card
+TXN001730,U0122,college supplies,Education,12000.0,2025-05-02,Debit Card
+TXN001731,U0127,daily essentials,Groceries,4500.0,2025-09-11,Net Banking
+TXN001732,U0131,water bill,Utilities,3324.66,2025-01-19,UPI
+TXN001733,U0007,monthly house rent,Rent,9880.95,2026-05-09,Net Banking
+TXN001734,U0148,bus fare,Transportation,473.13,2026-06-21,Credit Card
+TXN001735,U0086,water bill,Utilities,2433.43,2025-02-08,UPI
+TXN001736,U0038,restaurant meal,Food,598.49,2025-06-30,Debit Card
+TXN001737,U0080,monthly house rent,Rent,25000.0,2026-08-10,Cash
+TXN001738,U0014,flight ticket,Travel,3796.64,2026-06-04,Net Banking
+TXN001739,U0113,electricity bill,Utilities,2659.42,2026-01-06,Debit Card
+TXN001740,U0086,monthly house rent,Rent,15119.19,2025-02-07,Debit Card
+TXN001741,U0060,snacks,Food,793.51,2026-11-15,Credit Card
+TXN001742,U0079,fashion accessories,Shopping,3507.97,2026-11-09,UPI
+TXN001743,U0077,restaurant meal,Food,194.28,2026-01-23,Net Banking
+TXN001744,U0012,auto rickshaw,Transportation,1200.0,2025-12-04,Cash
+TXN001745,U0091,water bill,Utilities,2389.97,2026-09-22,Cash
+TXN001746,U0076,shoes purchase,Shopping,4715.75,2025-03-28,Credit Card
+TXN001747,U0034,lunch cafe,Food,876.0,2026-06-01,Net Banking
+TXN001748,U0015,supermarket groceries,Groceries,2520.61,2025-05-19,Net Banking
+TXN001749,U0063,miscellaneous payment,Other,2931.74,2025-09-25,Debit Card
+TXN001750,U0080,auto rickshaw,Transportation,926.42,2026-11-17,Cash
+TXN001751,U0048,movie ticket,Entertainment,1389.63,2025-03-29,Net Banking
+TXN001752,U0067,snacks,Food,682.2,2026-02-13,UPI
+TXN001753,U0058,restaurant meal,Food,476.57,2025-07-11,Cash
+TXN001754,U0053,apartment rent,Rent,12207.92,2026-05-19,Debit Card
+TXN001755,U0092,supermarket groceries,Groceries,1456.61,2026-04-11,Cash
+TXN001756,U0123,course fee,Education,3483.47,2026-07-12,Cash
+TXN001757,U0114,personal expense,Other,1035.66,2025-03-22,Net Banking
+TXN001758,U0141,hostel rent,Rent,8530.99,2026-07-11,Credit Card
+TXN001759,U0018,supermarket groceries,Groceries,3288.57,2026-06-06,UPI
+TXN001760,U0081,bus fare,Transportation,248.93,2025-12-02,Net Banking
+TXN001761,U0093,daily essentials,Groceries,1936.15,2026-04-19,Debit Card
+TXN001762,U0126,metro ticket,Transportation,546.39,2025-06-14,Cash
+TXN001763,U0120,fashion accessories,Shopping,1726.48,2026-02-05,Cash
+TXN001764,U0024,snacks,Food,388.62,2026-03-25,Cash
+TXN001765,U0106,snacks,Food,1600.0,2026-11-02,Credit Card
+TXN001766,U0088,college supplies,Education,5532.07,2026-07-19,Cash
+TXN001767,U0115,daily essentials,Groceries,1707.81,2025-06-10,Cash
+TXN001768,U0033,coffee shop,Food,1600.0,2026-10-31,Cash
+TXN001769,U0127,service payment,Other,3000.0,2025-08-10,Net Banking
+TXN001770,U0141,auto rickshaw,Transportation,544.89,2025-11-12,UPI
+TXN001771,U0085,movie ticket,Entertainment,874.74,2025-08-05,UPI
+TXN001772,U0091,online shopping,Shopping,3211.03,2026-05-13,Debit Card
+TXN001773,U0119,supermarket groceries,Groceries,4500.0,2026-06-20,Net Banking
+TXN001774,U0053,supermarket groceries,Groceries,2608.52,2025-08-26,Credit Card
+TXN001775,U0005,electricity bill,Utilities,4500.0,2026-01-26,Net Banking
+TXN001776,U0057,water bill,Utilities,4500.0,2026-07-21,Net Banking
+TXN001777,U0149,personal expense,Other,1212.15,2025-05-16,Debit Card
+TXN001778,U0004,pharmacy medicine,Healthcare,1383.08,2026-02-04,Net Banking
+TXN001779,U0074,streaming subscription,Entertainment,972.46,2026-05-18,Debit Card
+TXN001780,U0025,coffee shop,Food,1231.9,2025-12-19,Credit Card
+TXN001781,U0055,water bill,Utilities,2476.51,2025-09-08,UPI
+TXN001782,U0067,service payment,Other,1043.63,2026-10-08,Cash
+TXN001783,U0035,doctor consultation,Healthcare,1054.71,2026-04-28,UPI
+TXN001784,U0046,gaming purchase,Entertainment,584.1,2025-07-02,UPI
+TXN001785,U0104,vegetable market,Groceries,2527.56,2026-01-04,Debit Card
+TXN001786,U0093,textbook purchase,Education,3945.36,2026-07-12,UPI
+TXN001787,U0014,hotel booking,Travel,11140.97,2026-05-09,Cash
+TXN001788,U0132,auto rickshaw,Transportation,1200.0,2025-01-04,Credit Card
+TXN001789,U0135,concert ticket,Entertainment,1717.72,2026-01-16,UPI
+TXN001790,U0142,internet bill,Utilities,1900.08,2025-12-26,Credit Card
+TXN001791,U0137,internet bill,Utilities,1512.84,2026-07-25,Credit Card
+TXN001792,U0038,daily essentials,Groceries,4376.91,2025-07-12,Cash
+TXN001793,U0077,clothing store,Shopping,3917.51,2026-01-02,Credit Card
+TXN001794,U0128,lunch cafe,Food,1453.84,2025-01-19,UPI
+TXN001795,U0116,service payment,Other,3000.0,2025-08-01,UPI
+TXN001796,U0144,gaming purchase,Entertainment,947.88,2026-03-01,Cash
+TXN001797,U0143,water bill,Utilities,1626.34,2025-12-04,Debit Card
+TXN001798,U0005,cab ride,Transportation,776.45,2026-05-08,Debit Card
+TXN001799,U0128,miscellaneous payment,Other,1942.66,2026-09-08,Credit Card
+TXN001800,U0044,internet bill,Utilities,2439.59,2026-01-10,Net Banking
+TXN001801,U0048,internet bill,Utilities,1976.57,2026-01-12,Debit Card
+TXN001802,U0114,service payment,Other,2745.01,2026-05-14,Net Banking
+TXN001803,U0114,apartment rent,Rent,14296.23,2026-01-18,Debit Card
+TXN001804,U0055,snacks,Food,820.75,2025-08-13,Net Banking
+TXN001805,U0052,bus fare,Transportation,451.57,2026-08-26,UPI
+TXN001806,U0013,fashion accessories,Shopping,3536.12,2026-05-12,Cash
+TXN001807,U0025,milk purchase,Groceries,1119.1,2026-03-05,Credit Card
+TXN001808,U0023,lunch cafe,Food,778.84,2025-04-21,Net Banking
+TXN001809,U0050,personal expense,Other,2110.57,2026-07-13,Debit Card
+TXN001810,U0020,clothing store,Shopping,4015.65,2025-09-15,Net Banking
+TXN001811,U0097,food delivery,Food,447.59,2026-03-29,Credit Card
+TXN001812,U0032,food delivery,Food,920.28,2026-09-28,Debit Card
+TXN001813,U0052,supermarket groceries,Groceries,3088.69,2026-09-08,Debit Card
+TXN001814,U0116,pharmacy medicine,Healthcare,1896.67,2025-02-20,UPI
+TXN001815,U0019,movie ticket,Entertainment,1029.98,2025-09-28,Debit Card
+TXN001816,U0126,mobile recharge,Utilities,1747.37,2025-08-06,Net Banking
+TXN001817,U0031,miscellaneous payment,Other,2463.87,2025-11-18,UPI
+TXN001818,U0123,pizza order,Food,659.52,2025-10-03,Credit Card
+TXN001819,U0022,metro ticket,Transportation,774.85,2026-11-09,Cash
+TXN001820,U0065,concert ticket,Entertainment,1400.0,2025-05-29,Cash
+TXN001821,U0030,milk purchase,Groceries,2669.89,2025-09-30,Credit Card
+TXN001822,U0020,pharmacy medicine,Healthcare,2879.87,2025-04-03,Debit Card
+TXN001823,U0054,fuel payment,Transportation,933.55,2026-09-07,Cash
+TXN001824,U0085,course fee,Education,12000.0,2025-08-26,Cash
+TXN001825,U0087,restaurant meal,Food,642.12,2025-01-26,Net Banking
+TXN001826,U0124,electricity bill,Utilities,2238.65,2025-12-09,Credit Card
+TXN001827,U0086,restaurant meal,Food,1011.67,2025-07-13,Debit Card
+TXN001828,U0064,milk purchase,Groceries,3239.23,2026-09-20,UPI
+TXN001829,U0066,snacks,Food,613.08,2025-04-29,Net Banking
+TXN001830,U0131,personal expense,Other,909.62,2025-07-28,Debit Card
+TXN001831,U0010,monthly house rent,Rent,13525.43,2026-01-19,UPI
+TXN001832,U0082,personal expense,Other,2327.22,2025-10-26,Cash
+TXN001833,U0079,concert ticket,Entertainment,830.38,2026-10-24,UPI
+TXN001834,U0072,hostel rent,Rent,15332.24,2026-01-20,UPI
+TXN001835,U0020,fashion accessories,Shopping,2884.45,2025-07-02,Cash
+TXN001836,U0069,daily essentials,Groceries,1895.41,2026-08-22,Cash
+TXN001837,U0141,fuel payment,Transportation,653.19,2026-12-01,Debit Card
+TXN001838,U0034,clothing store,Shopping,3278.07,2025-08-13,Debit Card
+TXN001839,U0136,restaurant meal,Food,1130.14,2026-11-03,Debit Card
+TXN001840,U0110,fashion accessories,Shopping,6502.9,2026-06-20,UPI
+TXN001841,U0067,internet bill,Utilities,4500.0,2026-04-06,Cash
+TXN001842,U0023,flight ticket,Travel,13217.27,2025-11-20,UPI
+TXN001843,U0024,clothing store,Shopping,999.92,2025-07-17,Credit Card
+TXN001844,U0047,electronics store,Shopping,4584.48,2026-11-26,Debit Card
+TXN001845,U0111,service payment,Other,1194.17,2026-08-06,Credit Card
+TXN001846,U0150,snacks,Food,709.88,2025-01-07,UPI
+TXN001847,U0059,metro ticket,Transportation,344.05,2025-06-06,Net Banking
+TXN001848,U0108,apartment rent,Rent,11904.4,2026-05-15,UPI
+TXN001849,U0081,daily essentials,Groceries,3262.5,2026-03-26,Cash
+TXN001850,U0111,bus fare,Transportation,882.84,2025-10-20,Net Banking
+TXN001851,U0128,online class,Education,4446.04,2026-05-27,UPI
+TXN001852,U0112,milk purchase,Groceries,4382.59,2025-12-04,UPI
+TXN001853,U0103,personal expense,Other,1586.89,2026-10-29,Cash
+TXN001854,U0051,fashion accessories,Shopping,7000.0,2026-07-01,UPI
+TXN001855,U0057,hostel rent,Rent,9393.63,2025-09-05,Cash
+TXN001856,U0054,course fee,Education,7135.73,2025-12-03,Debit Card
+TXN001857,U0026,personal expense,Other,1611.96,2025-12-19,Credit Card
+TXN001858,U0127,metro ticket,Transportation,571.48,2026-07-08,UPI
+TXN001859,U0067,clothing store,Shopping,1336.07,2025-01-16,Net Banking
+TXN001860,U0101,supermarket groceries,Groceries,1993.24,2025-03-17,Credit Card
+TXN001861,U0071,fuel payment,Transportation,672.28,2025-12-18,UPI
+TXN001862,U0056,online class,Education,5601.6,2026-05-28,Debit Card
+TXN001863,U0102,online class,Education,3307.03,2026-05-30,Net Banking
+TXN001864,U0106,electricity bill,Utilities,4500.0,2026-02-13,Debit Card
+TXN001865,U0117,lunch cafe,Food,1578.31,2026-05-04,Debit Card
+TXN001866,U0094,hotel booking,Travel,30000.0,2026-04-16,UPI
+TXN001867,U0141,food delivery,Food,478.56,2025-09-04,UPI
+TXN001868,U0104,clothing store,Shopping,5231.73,2025-06-11,Credit Card
+TXN001869,U0115,gaming purchase,Entertainment,468.04,2025-05-01,UPI
+TXN001870,U0110,concert ticket,Entertainment,1828.98,2025-02-01,Net Banking
+TXN001871,U0031,textbook purchase,Education,6346.3,2026-07-30,Cash
+TXN001872,U0038,personal expense,Other,1270.86,2025-09-26,Net Banking
+TXN001873,U0041,college supplies,Education,4918.2,2025-08-02,UPI
+TXN001874,U0086,lunch cafe,Food,877.35,2025-01-06,Credit Card
+TXN001875,U0132,fuel payment,Transportation,871.12,2025-06-04,Net Banking
+TXN001876,U0039,cab ride,Transportation,376.75,2025-08-14,Net Banking
+TXN001877,U0008,miscellaneous payment,Other,553.53,2025-07-25,Debit Card
+TXN001878,U0100,auto rickshaw,Transportation,394.37,2026-09-11,Credit Card
+TXN001879,U0020,personal expense,Other,1418.16,2026-11-15,Net Banking
+TXN001880,U0139,coffee shop,Food,799.14,2025-09-09,Net Banking
+TXN001881,U0123,personal expense,Other,1912.35,2025-01-20,Cash
+TXN001882,U0136,electronics store,Shopping,4966.34,2026-08-16,Credit Card
+TXN001883,U0091,college supplies,Education,6805.51,2025-09-22,Net Banking
+TXN001884,U0094,mobile recharge,Utilities,4500.0,2025-11-04,Net Banking
+TXN001885,U0142,monthly house rent,Rent,5000.0,2026-07-22,Net Banking
+TXN001886,U0061,cab ride,Transportation,470.86,2026-05-08,Debit Card
+TXN001887,U0063,miscellaneous payment,Other,1367.24,2026-11-21,Debit Card
+TXN001888,U0021,train ticket,Travel,17439.06,2026-11-21,UPI
+TXN001889,U0009,fuel payment,Transportation,683.44,2026-09-20,Credit Card
+TXN001890,U0132,vegetable market,Groceries,2121.43,2025-10-18,Net Banking
+TXN001891,U0143,cab ride,Transportation,1200.0,2026-04-25,Net Banking
+TXN001892,U0102,bus fare,Transportation,1104.14,2026-06-04,UPI
+TXN001893,U0081,streaming subscription,Entertainment,809.37,2025-02-08,Net Banking
+TXN001894,U0086,pizza order,Food,790.91,2026-08-10,Credit Card
+TXN001895,U0107,flight ticket,Travel,28913.87,2026-02-08,UPI
+TXN001896,U0074,college supplies,Education,9358.51,2026-10-27,Cash
+TXN001897,U0092,lunch cafe,Food,1600.0,2026-10-03,Credit Card
+TXN001898,U0052,supermarket groceries,Groceries,2819.96,2025-06-27,Cash
+TXN001899,U0064,auto rickshaw,Transportation,651.68,2026-05-06,Debit Card
+TXN001900,U0031,pizza order,Food,911.72,2025-05-30,Credit Card
+TXN001901,U0117,supermarket groceries,Groceries,1641.98,2025-04-10,Debit Card
+TXN001902,U0072,service payment,Other,883.05,2026-04-03,UPI
+TXN001903,U0064,health checkup,Healthcare,4326.07,2026-06-25,Credit Card
+TXN001904,U0120,online class,Education,4956.56,2026-11-26,Net Banking
+TXN001905,U0041,streaming subscription,Entertainment,1158.03,2025-11-24,Cash
+TXN001906,U0058,miscellaneous payment,Other,774.44,2026-10-01,Net Banking
+TXN001907,U0119,milk purchase,Groceries,2003.53,2025-11-13,UPI
+TXN001908,U0100,apartment rent,Rent,25000.0,2025-12-15,Cash
+TXN001909,U0077,movie ticket,Entertainment,929.53,2025-01-23,Debit Card
+TXN001910,U0047,online shopping,Shopping,2333.23,2025-06-23,Cash
+TXN001911,U0144,monthly house rent,Rent,7694.98,2025-03-19,UPI
+TXN001912,U0005,college supplies,Education,5715.77,2026-01-22,Debit Card
+TXN001913,U0087,course fee,Education,2690.79,2025-05-07,Cash
+TXN001914,U0110,supermarket groceries,Groceries,3019.97,2025-11-01,Debit Card
+TXN001915,U0004,online shopping,Shopping,4569.2,2025-07-11,Debit Card
+TXN001916,U0064,apartment rent,Rent,10472.93,2026-06-23,UPI
+TXN001917,U0120,hotel booking,Travel,19886.15,2025-02-09,Net Banking
+TXN001918,U0139,gaming purchase,Entertainment,1167.21,2025-03-24,Credit Card
+TXN001919,U0023,lunch cafe,Food,608.22,2026-04-04,Cash
+TXN001920,U0083,clothing store,Shopping,3202.22,2026-07-31,Credit Card
+TXN001921,U0082,doctor consultation,Healthcare,3716.72,2025-03-06,Debit Card
+TXN001922,U0034,clinic visit,Healthcare,2788.74,2026-07-26,Credit Card
+TXN001923,U0001,electricity bill,Utilities,2945.33,2026-01-15,Cash
+TXN001924,U0030,hostel rent,Rent,12347.23,2026-08-23,Net Banking
+TXN001925,U0088,apartment rent,Rent,17365.28,2025-10-25,UPI
+TXN001926,U0126,coffee shop,Food,1195.26,2025-09-01,Cash
+TXN001927,U0072,service payment,Other,1394.14,2025-06-28,Credit Card
+TXN001928,U0040,snacks,Food,830.97,2026-05-25,Net Banking
+TXN001929,U0119,vegetable market,Groceries,870.3,2025-02-06,UPI
+TXN001930,U0068,miscellaneous payment,Other,907.88,2026-04-24,Cash
+TXN001931,U0012,flight ticket,Travel,29113.4,2025-05-22,Credit Card
+TXN001932,U0039,cab ride,Transportation,298.23,2025-12-20,Cash
+TXN001933,U0103,personal expense,Other,2578.4,2026-05-01,Debit Card
+TXN001934,U0129,online shopping,Shopping,3610.87,2026-05-15,UPI
+TXN001935,U0009,gaming purchase,Entertainment,684.72,2026-03-21,Cash
+TXN001936,U0146,train ticket,Travel,12404.16,2025-09-23,UPI
+TXN001937,U0017,apartment rent,Rent,10327.16,2025-09-05,Cash
+TXN001938,U0045,milk purchase,Groceries,4500.0,2026-07-01,Net Banking
+TXN001939,U0104,lunch cafe,Food,1006.79,2025-04-04,Credit Card
+TXN001940,U0002,fashion accessories,Shopping,1433.36,2026-01-23,Debit Card
+TXN001941,U0107,vegetable market,Groceries,843.03,2026-11-12,Credit Card
+TXN001942,U0086,water bill,Utilities,2318.79,2025-08-11,Net Banking
+TXN001943,U0061,fashion accessories,Shopping,4135.74,2026-07-08,Net Banking
+TXN001944,U0055,clothing store,Shopping,2304.4,2026-11-09,UPI
+TXN001945,U0039,vegetable market,Groceries,4500.0,2026-02-27,Cash
+TXN001946,U0139,vegetable market,Groceries,1002.56,2026-06-03,Net Banking
+TXN001947,U0102,fuel payment,Transportation,450.9,2025-02-18,UPI
+TXN001948,U0069,metro ticket,Transportation,692.55,2025-12-22,Cash
+TXN001949,U0028,vegetable market,Groceries,1441.06,2026-01-18,Debit Card
+TXN001950,U0048,pharmacy medicine,Healthcare,1740.39,2025-07-02,UPI
+TXN001951,U0113,electronics store,Shopping,7000.0,2026-08-13,Credit Card
+TXN001952,U0047,lunch cafe,Food,414.89,2025-03-31,UPI
+TXN001953,U0129,fashion accessories,Shopping,2399.86,2026-02-17,UPI
+TXN001954,U0070,snacks,Food,301.27,2025-07-02,Debit Card
+TXN001955,U0006,restaurant meal,Food,1107.91,2026-03-30,Net Banking
+TXN001956,U0016,miscellaneous payment,Other,1196.85,2025-07-11,Cash
+TXN001957,U0119,supermarket groceries,Groceries,3918.12,2025-02-11,Cash
+TXN001958,U0012,online shopping,Shopping,5192.84,2026-05-10,Debit Card
+TXN001959,U0137,personal expense,Other,1312.85,2025-03-14,Cash
+TXN001960,U0115,vegetable market,Groceries,1226.74,2026-02-13,Net Banking
+TXN001961,U0120,bus fare,Transportation,1075.71,2025-09-09,Net Banking
+TXN001962,U0057,milk purchase,Groceries,1230.35,2026-10-31,Credit Card
+TXN001963,U0142,monthly house rent,Rent,6960.11,2025-12-23,Net Banking
+TXN001964,U0139,lunch cafe,Food,269.62,2025-10-15,Net Banking
+TXN001965,U0123,service payment,Other,3000.0,2026-09-12,Net Banking
+TXN001966,U0129,concert ticket,Entertainment,1211.16,2026-04-02,Net Banking
+TXN001967,U0043,electricity bill,Utilities,1387.42,2026-08-15,UPI
+TXN001968,U0120,pharmacy medicine,Healthcare,3473.31,2025-01-04,Cash
+TXN001969,U0039,college supplies,Education,7832.57,2025-02-19,Credit Card
+TXN001970,U0007,metro ticket,Transportation,858.96,2025-05-31,Cash
+TXN001971,U0077,water bill,Utilities,2631.14,2025-04-28,Debit Card
+TXN001972,U0133,electronics store,Shopping,3102.42,2026-10-15,Cash
+TXN001973,U0043,service payment,Other,534.38,2026-04-04,Net Banking
+TXN001974,U0057,food delivery,Food,1093.26,2026-08-10,Cash
+TXN001975,U0107,shoes purchase,Shopping,1637.86,2025-03-15,UPI
+TXN001976,U0074,online shopping,Shopping,2692.86,2026-04-29,UPI
+TXN001977,U0123,apartment rent,Rent,8151.38,2025-12-24,UPI
+TXN001978,U0074,pizza order,Food,1016.46,2026-03-22,Debit Card
+TXN001979,U0123,coffee shop,Food,738.18,2026-06-30,Net Banking
+TXN001980,U0103,personal expense,Other,2152.36,2026-09-25,Cash
+TXN001981,U0091,hotel booking,Travel,6608.95,2026-10-11,Credit Card
+TXN001982,U0127,fashion accessories,Shopping,1876.99,2026-10-24,Credit Card
+TXN001983,U0041,train ticket,Travel,9456.46,2026-01-28,UPI
+TXN001984,U0052,flight ticket,Travel,26428.13,2025-02-08,UPI
+TXN001985,U0150,pharmacy medicine,Healthcare,4091.71,2025-06-12,Debit Card
+TXN001986,U0121,tour package,Travel,19072.79,2025-07-14,Credit Card
+TXN001987,U0061,vegetable market,Groceries,3445.02,2026-01-17,Net Banking
+TXN001988,U0013,mobile recharge,Utilities,1343.2,2026-11-08,Credit Card
+TXN001989,U0077,movie ticket,Entertainment,2247.99,2025-01-02,Credit Card
+TXN001990,U0099,vegetable market,Groceries,2314.52,2025-08-20,UPI
+TXN001991,U0066,bus fare,Transportation,480.99,2026-10-26,Cash
+TXN001992,U0050,clinic visit,Healthcare,3455.7,2025-09-28,Net Banking
+TXN001993,U0022,electricity bill,Utilities,4500.0,2026-02-18,Debit Card
+TXN001994,U0117,cab ride,Transportation,164.21,2025-01-01,Debit Card
+TXN001995,U0086,college supplies,Education,10630.41,2025-02-28,UPI
+TXN001996,U0064,concert ticket,Entertainment,1798.98,2026-08-12,Net Banking
+TXN001997,U0045,electronics store,Shopping,1428.96,2026-05-16,Debit Card
+TXN001998,U0143,daily essentials,Groceries,2342.2,2025-10-03,Net Banking
+TXN001999,U0006,daily essentials,Groceries,1311.41,2026-10-18,Debit Card
+TXN002000,U0015,auto rickshaw,Transportation,593.92,2026-05-12,Credit Card
+TXN002001,U0067,clothing store,Shopping,3508.29,2026-01-16,Net Banking
+TXN002002,U0129,restaurant meal,Food,616.38,2025-03-31,UPI
+TXN002003,U0147,miscellaneous payment,Other,2061.39,2025-10-25,Cash
+TXN002004,U0113,health checkup,Healthcare,4073.56,2026-11-21,UPI
+TXN002005,U0091,shoes purchase,Shopping,1609.55,2026-11-16,Cash
+TXN002006,U0117,mobile recharge,Utilities,3342.94,2025-02-23,UPI
+TXN002007,U0087,apartment rent,Rent,10800.25,2026-10-20,Debit Card
+TXN002008,U0016,restaurant meal,Food,1301.44,2025-08-26,Cash
+TXN002009,U0067,personal expense,Other,2468.34,2025-02-01,UPI
+TXN002010,U0119,textbook purchase,Education,9246.12,2025-11-13,UPI
+TXN002011,U0034,shoes purchase,Shopping,898.36,2026-06-09,Credit Card
+TXN002012,U0029,lunch cafe,Food,331.33,2025-07-01,Credit Card
+TXN002013,U0137,internet bill,Utilities,2534.02,2025-07-27,Net Banking
+TXN002014,U0034,daily essentials,Groceries,4293.88,2025-03-30,Debit Card
+TXN002015,U0056,bus fare,Transportation,253.33,2025-10-05,Cash
+TXN002016,U0141,water bill,Utilities,4500.0,2026-05-13,Net Banking
+TXN002017,U0032,cab ride,Transportation,408.59,2025-10-21,Credit Card
+TXN002018,U0003,health checkup,Healthcare,3082.53,2026-03-31,Net Banking
+TXN002019,U0046,apartment rent,Rent,20061.24,2025-06-30,Debit Card
+TXN002020,U0025,pizza order,Food,379.36,2026-06-23,Cash
+TXN002021,U0114,online shopping,Shopping,7000.0,2025-07-18,Credit Card
+TXN002022,U0021,water bill,Utilities,2828.18,2025-06-28,Net Banking
+TXN002023,U0103,food delivery,Food,1009.8,2025-12-25,Debit Card
+TXN002024,U0038,train ticket,Travel,6638.77,2026-03-13,Net Banking
+TXN002025,U0103,electronics store,Shopping,2168.65,2025-06-18,Cash
+TXN002026,U0138,course fee,Education,12000.0,2025-06-12,Cash
+TXN002027,U0135,daily essentials,Groceries,3340.15,2026-04-27,Cash
+TXN002028,U0036,gaming purchase,Entertainment,928.66,2026-11-07,Debit Card
+TXN002029,U0103,course fee,Education,6917.45,2025-02-22,Credit Card
+TXN002030,U0127,internet bill,Utilities,2573.99,2026-01-13,Cash
+TXN002031,U0081,daily essentials,Groceries,1899.3,2025-12-23,Cash
+TXN002032,U0075,service payment,Other,1844.81,2025-09-19,Credit Card
+TXN002033,U0007,monthly house rent,Rent,25000.0,2026-04-13,UPI
+TXN002034,U0109,service payment,Other,1862.16,2026-09-25,Credit Card
+TXN002035,U0049,shoes purchase,Shopping,2828.73,2025-11-10,UPI
+TXN002036,U0136,service payment,Other,1001.56,2025-07-01,Cash
+TXN002037,U0127,concert ticket,Entertainment,511.33,2025-10-06,Credit Card
+TXN002038,U0114,service payment,Other,2925.18,2025-10-28,Credit Card
+TXN002039,U0110,electricity bill,Utilities,1552.61,2025-06-15,Net Banking
+TXN002040,U0143,electricity bill,Utilities,1810.61,2025-10-18,Cash
+TXN002041,U0031,hostel rent,Rent,24814.99,2025-08-18,Cash
+TXN002042,U0004,lunch cafe,Food,992.74,2026-05-04,Net Banking
+TXN002043,U0092,supermarket groceries,Groceries,950.05,2025-06-11,Net Banking
+TXN002044,U0148,water bill,Utilities,4500.0,2026-09-18,Net Banking
+TXN002045,U0134,online class,Education,1972.31,2026-04-13,UPI
+TXN002046,U0005,miscellaneous payment,Other,905.75,2026-11-28,Net Banking
+TXN002047,U0075,shoes purchase,Shopping,5888.86,2025-04-19,Cash
+TXN002048,U0121,food delivery,Food,895.25,2025-10-04,Credit Card
+TXN002049,U0081,monthly house rent,Rent,25000.0,2026-04-27,Credit Card
+TXN002050,U0076,electronics store,Shopping,2145.3,2026-06-16,Cash
+TXN002051,U0140,lunch cafe,Food,592.83,2026-08-03,Credit Card
+TXN002052,U0100,personal expense,Other,3000.0,2026-10-16,Credit Card
+TXN002053,U0049,auto rickshaw,Transportation,679.93,2025-12-08,Net Banking
+TXN002054,U0128,daily essentials,Groceries,4500.0,2025-07-06,Debit Card
+TXN002055,U0079,daily essentials,Groceries,1348.99,2026-10-10,Debit Card
+TXN002056,U0087,mobile recharge,Utilities,2290.78,2025-10-03,UPI
+TXN002057,U0011,clothing store,Shopping,2905.24,2025-10-08,Cash
+TXN002058,U0017,fashion accessories,Shopping,5270.37,2026-06-05,Debit Card
+TXN002059,U0130,pizza order,Food,591.57,2026-04-27,Credit Card
+TXN002060,U0150,auto rickshaw,Transportation,1200.0,2025-01-02,Credit Card
+TXN002061,U0115,gaming purchase,Entertainment,2500.0,2025-06-03,Credit Card
+TXN002062,U0096,pizza order,Food,1476.65,2026-04-30,Cash
+TXN002063,U0049,service payment,Other,2321.55,2026-09-19,UPI
+TXN002064,U0054,auto rickshaw,Transportation,471.48,2025-05-24,Net Banking
+TXN002065,U0146,flight ticket,Travel,23482.09,2025-08-03,UPI
+TXN002066,U0073,college supplies,Education,3971.5,2025-02-14,Net Banking
+TXN002067,U0099,fashion accessories,Shopping,7000.0,2026-05-05,Net Banking
+TXN002068,U0144,doctor consultation,Healthcare,2271.78,2025-05-15,UPI
+TXN002069,U0045,electricity bill,Utilities,3394.44,2025-05-29,Net Banking
+TXN002070,U0072,restaurant meal,Food,1600.0,2025-10-08,UPI
+TXN002071,U0083,mobile recharge,Utilities,4071.28,2026-04-16,Net Banking
+TXN002072,U0029,textbook purchase,Education,5378.39,2026-03-15,UPI
+TXN002073,U0110,lunch cafe,Food,762.1,2026-09-25,Net Banking
+TXN002074,U0017,shoes purchase,Shopping,2070.14,2026-01-03,Credit Card
+TXN002075,U0121,pizza order,Food,1110.22,2026-09-19,UPI
+TXN002076,U0058,personal expense,Other,820.67,2025-12-06,Debit Card
+TXN002077,U0082,service payment,Other,1523.35,2025-03-25,Cash
+TXN002078,U0041,coffee shop,Food,575.68,2025-10-23,Cash
+TXN002079,U0034,streaming subscription,Entertainment,1697.63,2026-03-21,Credit Card
+TXN002080,U0100,hostel rent,Rent,13470.92,2025-10-14,Debit Card
+TXN002081,U0090,mobile recharge,Utilities,2989.17,2025-03-17,UPI
+TXN002082,U0085,movie ticket,Entertainment,2500.0,2026-11-13,Debit Card
+TXN002083,U0055,electricity bill,Utilities,3305.02,2026-04-14,Debit Card
+TXN002084,U0100,vegetable market,Groceries,4271.72,2025-02-12,Debit Card
+TXN002085,U0065,daily essentials,Groceries,1317.08,2026-11-19,Debit Card
+TXN002086,U0104,electronics store,Shopping,4765.31,2026-02-16,Net Banking
+TXN002087,U0130,monthly house rent,Rent,8085.38,2025-05-13,Net Banking
+TXN002088,U0054,daily essentials,Groceries,2325.68,2026-04-26,Credit Card
+TXN002089,U0099,bus fare,Transportation,300.19,2025-03-04,Net Banking
+TXN002090,U0035,train ticket,Travel,24558.45,2025-08-22,Cash
+TXN002091,U0023,hostel rent,Rent,9124.82,2026-04-05,Cash
+TXN002092,U0085,online class,Education,8443.18,2026-07-08,Net Banking
+TXN002093,U0068,electricity bill,Utilities,3045.68,2025-01-06,Net Banking
+TXN002094,U0043,water bill,Utilities,2170.66,2026-06-19,Debit Card
+TXN002095,U0108,hostel rent,Rent,18802.67,2026-10-19,Credit Card
+TXN002096,U0139,metro ticket,Transportation,759.64,2025-08-14,Net Banking
+TXN002097,U0045,restaurant meal,Food,950.31,2025-10-31,UPI
+TXN002098,U0146,apartment rent,Rent,25000.0,2026-10-22,UPI
+TXN002099,U0048,personal expense,Other,1159.96,2025-05-19,Net Banking
+TXN002100,U0006,flight ticket,Travel,21250.69,2026-04-05,Net Banking
+TXN002101,U0034,milk purchase,Groceries,989.04,2026-04-06,Credit Card
+TXN002102,U0104,course fee,Education,6271.71,2025-09-30,Debit Card
+TXN002103,U0122,streaming subscription,Entertainment,1077.0,2025-11-10,Debit Card
+TXN002104,U0077,restaurant meal,Food,1600.0,2025-07-18,Credit Card
+TXN002105,U0016,pharmacy medicine,Healthcare,1476.97,2025-07-16,UPI
+TXN002106,U0057,shoes purchase,Shopping,4525.11,2026-08-02,Credit Card
+TXN002107,U0045,hostel rent,Rent,22342.97,2026-10-22,Credit Card
+TXN002108,U0135,vegetable market,Groceries,1625.51,2025-05-25,Debit Card
+TXN002109,U0002,tour package,Travel,12316.0,2026-02-28,UPI
+TXN002110,U0138,miscellaneous payment,Other,1489.12,2026-01-25,UPI
+TXN002111,U0061,daily essentials,Groceries,4285.89,2025-04-24,Credit Card
+TXN002112,U0037,bus fare,Transportation,282.91,2026-02-03,Net Banking
+TXN002113,U0117,hotel booking,Travel,11726.89,2025-07-21,Debit Card
+TXN002114,U0094,personal expense,Other,2580.74,2025-10-03,Net Banking
+TXN002115,U0072,fashion accessories,Shopping,4719.22,2026-01-21,Credit Card
+TXN002116,U0055,concert ticket,Entertainment,1907.26,2026-11-09,UPI
+TXN002117,U0143,monthly house rent,Rent,10992.32,2026-07-29,Credit Card
+TXN002118,U0137,cab ride,Transportation,695.33,2026-03-26,UPI
+TXN002119,U0122,miscellaneous payment,Other,3000.0,2026-06-02,UPI
+TXN002120,U0011,service payment,Other,1479.57,2025-03-20,UPI
+TXN002121,U0127,coffee shop,Food,1600.0,2025-08-08,Cash
+TXN002122,U0138,college supplies,Education,4455.07,2026-06-07,Credit Card
+TXN002123,U0039,vegetable market,Groceries,2722.3,2026-03-02,Credit Card
+TXN002124,U0053,supermarket groceries,Groceries,1935.04,2026-07-09,Credit Card
+TXN002125,U0066,vegetable market,Groceries,625.33,2025-07-29,Cash
+TXN002126,U0069,train ticket,Travel,16311.0,2025-06-22,Cash
+TXN002127,U0030,tour package,Travel,11680.56,2025-11-15,Credit Card
+TXN002128,U0076,internet bill,Utilities,1778.18,2026-10-23,Debit Card
+TXN002129,U0096,miscellaneous payment,Other,1195.89,2026-01-03,Cash
+TXN002130,U0017,electricity bill,Utilities,3938.85,2025-04-20,Cash
+TXN002131,U0088,textbook purchase,Education,12000.0,2025-01-02,Cash
+TXN002132,U0145,coffee shop,Food,545.47,2025-11-03,Credit Card
+TXN002133,U0054,online class,Education,12000.0,2025-01-31,Debit Card
+TXN002134,U0125,coffee shop,Food,558.98,2026-06-25,Credit Card
+TXN002135,U0115,movie ticket,Entertainment,1051.41,2025-10-15,UPI
+TXN002136,U0097,bus fare,Transportation,931.91,2026-11-23,Debit Card
+TXN002137,U0131,clothing store,Shopping,3929.97,2026-06-06,UPI
+TXN002138,U0130,coffee shop,Food,892.36,2026-05-26,UPI
+TXN002139,U0058,snacks,Food,1296.78,2026-03-20,Credit Card
+TXN002140,U0028,fashion accessories,Shopping,5198.13,2026-05-24,Credit Card
+TXN002141,U0124,electronics store,Shopping,6364.46,2026-04-21,UPI
+TXN002142,U0125,fuel payment,Transportation,693.18,2026-09-26,Net Banking
+TXN002143,U0139,textbook purchase,Education,6308.83,2025-12-28,Credit Card
+TXN002144,U0112,restaurant meal,Food,877.5,2025-12-02,Cash
+TXN002145,U0078,course fee,Education,7290.86,2025-01-11,Net Banking
+TXN002146,U0146,coffee shop,Food,1437.62,2025-08-12,Cash
+TXN002147,U0002,supermarket groceries,Groceries,4500.0,2025-06-23,Credit Card
+TXN002148,U0063,fuel payment,Transportation,1200.0,2026-10-27,UPI
+TXN002149,U0099,bus fare,Transportation,1096.16,2025-05-26,Debit Card
+TXN002150,U0057,water bill,Utilities,2037.97,2025-10-25,Cash
+TXN002151,U0074,personal expense,Other,838.95,2026-10-09,Credit Card
+TXN002152,U0037,doctor consultation,Healthcare,1218.07,2026-04-28,Net Banking
+TXN002153,U0069,restaurant meal,Food,544.47,2025-09-02,UPI
+TXN002154,U0035,pizza order,Food,1049.69,2026-05-26,Credit Card
+TXN002155,U0058,milk purchase,Groceries,2602.7,2026-05-01,Credit Card
+TXN002156,U0111,vegetable market,Groceries,1145.29,2026-08-29,UPI
+TXN002157,U0014,apartment rent,Rent,16691.32,2025-06-29,Net Banking
+TXN002158,U0101,online class,Education,5764.63,2025-08-17,UPI
+TXN002159,U0070,hostel rent,Rent,17456.81,2025-12-09,Cash
+TXN002160,U0034,online shopping,Shopping,2888.35,2025-03-21,Debit Card
+TXN002161,U0021,electronics store,Shopping,7000.0,2025-08-29,Debit Card
+TXN002162,U0027,food delivery,Food,555.0,2025-01-28,Cash
+TXN002163,U0014,vegetable market,Groceries,1980.05,2025-04-02,Credit Card
+TXN002164,U0088,lunch cafe,Food,440.69,2025-01-19,UPI
+TXN002165,U0044,college supplies,Education,10238.15,2025-01-28,Debit Card
+TXN002166,U0067,vegetable market,Groceries,2451.23,2026-06-10,Net Banking
+TXN002167,U0143,service payment,Other,1543.78,2025-09-09,Cash
+TXN002168,U0112,clothing store,Shopping,3520.5,2026-01-07,Debit Card
+TXN002169,U0113,supermarket groceries,Groceries,3317.43,2025-07-11,Cash
+TXN002170,U0110,apartment rent,Rent,15851.02,2026-03-24,Credit Card
+TXN002171,U0110,electronics store,Shopping,7000.0,2026-05-23,Debit Card
+TXN002172,U0119,daily essentials,Groceries,2014.64,2026-08-23,Debit Card
+TXN002173,U0032,vegetable market,Groceries,1782.02,2025-10-17,Net Banking
+TXN002174,U0074,snacks,Food,941.22,2025-06-16,UPI
+TXN002175,U0003,movie ticket,Entertainment,2500.0,2025-05-16,UPI
+TXN002176,U0112,metro ticket,Transportation,568.05,2026-04-11,Debit Card
+TXN002177,U0094,apartment rent,Rent,11713.56,2026-11-21,UPI
+TXN002178,U0075,coffee shop,Food,899.37,2026-11-09,Credit Card
+TXN002179,U0023,supermarket groceries,Groceries,1294.27,2025-05-06,Credit Card
+TXN002180,U0061,train ticket,Travel,5563.47,2025-06-16,UPI
+TXN002181,U0021,miscellaneous payment,Other,3000.0,2025-06-26,Cash
+TXN002182,U0130,electricity bill,Utilities,1378.59,2026-04-07,Net Banking
+TXN002183,U0084,train ticket,Travel,21555.96,2026-08-22,Credit Card
+TXN002184,U0088,textbook purchase,Education,4064.67,2026-02-19,Credit Card
+TXN002185,U0143,coffee shop,Food,777.12,2025-10-14,Cash
+TXN002186,U0031,snacks,Food,911.9,2025-05-29,Debit Card
+TXN002187,U0140,restaurant meal,Food,618.68,2026-07-06,Net Banking
+TXN002188,U0001,hostel rent,Rent,25000.0,2026-11-26,Net Banking
+TXN002189,U0083,personal expense,Other,3000.0,2025-08-08,Credit Card
+TXN002190,U0014,milk purchase,Groceries,2450.52,2026-09-20,Debit Card
+TXN002191,U0088,water bill,Utilities,2450.85,2026-06-01,Net Banking
+TXN002192,U0109,milk purchase,Groceries,2096.94,2026-11-01,Net Banking
+TXN002193,U0086,food delivery,Food,613.11,2026-01-24,Debit Card
+TXN002194,U0043,streaming subscription,Entertainment,1436.08,2025-02-27,Credit Card
+TXN002195,U0060,shoes purchase,Shopping,2532.4,2026-05-02,UPI
+TXN002196,U0003,snacks,Food,964.21,2026-02-24,Debit Card
+TXN002197,U0027,monthly house rent,Rent,10880.35,2026-02-19,Net Banking
+TXN002198,U0110,movie ticket,Entertainment,1209.56,2025-04-15,Debit Card
+TXN002199,U0002,online class,Education,5820.5,2025-05-09,Net Banking
+TXN002200,U0119,online shopping,Shopping,1877.84,2025-05-25,Cash
+TXN002201,U0076,hotel booking,Travel,21985.54,2026-02-22,Debit Card
+TXN002202,U0075,snacks,Food,931.57,2025-10-12,Credit Card
+TXN002203,U0006,course fee,Education,5838.67,2026-09-05,Credit Card
+TXN002204,U0008,lunch cafe,Food,856.89,2025-08-02,Credit Card
+TXN002205,U0042,online shopping,Shopping,7000.0,2025-12-10,Net Banking
+TXN002206,U0107,electricity bill,Utilities,495.26,2025-01-18,UPI
+TXN002207,U0045,water bill,Utilities,2583.32,2026-06-28,Credit Card
+TXN002208,U0030,milk purchase,Groceries,4500.0,2026-06-11,Cash
+TXN002209,U0144,food delivery,Food,684.3,2025-06-17,Cash
+TXN002210,U0027,clothing store,Shopping,3317.73,2025-05-13,Credit Card
+TXN002211,U0137,bus fare,Transportation,1158.72,2026-10-26,Debit Card
+TXN002212,U0128,apartment rent,Rent,6989.71,2025-11-07,Cash
+TXN002213,U0118,textbook purchase,Education,4416.18,2026-03-11,Debit Card
+TXN002214,U0030,fuel payment,Transportation,469.08,2026-01-10,Net Banking
+TXN002215,U0042,vegetable market,Groceries,4442.97,2025-10-15,UPI
+TXN002216,U0038,fuel payment,Transportation,442.12,2025-11-05,Credit Card
+TXN002217,U0131,service payment,Other,679.81,2025-09-23,Credit Card
+TXN002218,U0095,metro ticket,Transportation,1032.08,2025-04-09,Net Banking
+TXN002219,U0089,service payment,Other,1846.73,2025-06-02,Debit Card
+TXN002220,U0046,personal expense,Other,2621.65,2025-04-07,UPI
+TXN002221,U0142,daily essentials,Groceries,1442.23,2026-07-05,UPI
+TXN002222,U0035,vegetable market,Groceries,3152.41,2025-11-11,Cash
+TXN002223,U0102,textbook purchase,Education,3005.89,2025-08-19,Debit Card
+TXN002224,U0085,movie ticket,Entertainment,1591.38,2026-04-17,UPI
+TXN002225,U0041,mobile recharge,Utilities,2371.94,2025-06-20,Credit Card
+TXN002226,U0141,online class,Education,4723.29,2025-09-16,Debit Card
+TXN002227,U0072,fuel payment,Transportation,417.34,2026-10-02,Net Banking
+TXN002228,U0020,gaming purchase,Entertainment,891.79,2026-08-03,Cash
+TXN002229,U0109,restaurant meal,Food,903.07,2025-01-23,Credit Card
+TXN002230,U0049,water bill,Utilities,4025.9,2026-01-08,Credit Card
+TXN002231,U0076,hostel rent,Rent,5802.89,2026-02-22,Cash
+TXN002232,U0024,miscellaneous payment,Other,1670.91,2025-01-23,Net Banking
+TXN002233,U0007,fashion accessories,Shopping,816.69,2025-04-09,Debit Card
+TXN002234,U0017,miscellaneous payment,Other,3000.0,2026-08-09,Net Banking
+TXN002235,U0006,internet bill,Utilities,4500.0,2026-09-04,Debit Card
+TXN002236,U0123,food delivery,Food,1600.0,2025-01-07,UPI
+TXN002237,U0104,college supplies,Education,5075.25,2026-05-03,Debit Card
+TXN002238,U0033,supermarket groceries,Groceries,1916.56,2026-09-15,Net Banking
+TXN002239,U0094,monthly house rent,Rent,12977.19,2026-04-01,Credit Card
+TXN002240,U0092,hostel rent,Rent,25000.0,2025-08-01,Net Banking
+TXN002241,U0033,health checkup,Healthcare,1991.94,2026-05-21,Credit Card
+TXN002242,U0055,apartment rent,Rent,6613.68,2025-01-17,Cash
+TXN002243,U0048,personal expense,Other,1466.71,2025-10-06,Debit Card
+TXN002244,U0132,cab ride,Transportation,896.22,2026-09-23,Cash
+TXN002245,U0107,snacks,Food,787.39,2025-03-19,Cash
+TXN002246,U0071,electricity bill,Utilities,958.29,2025-08-04,Cash
+TXN002247,U0071,streaming subscription,Entertainment,1735.96,2026-11-26,UPI
+TXN002248,U0042,electricity bill,Utilities,3692.19,2026-10-06,Net Banking
+TXN002249,U0029,personal expense,Other,407.89,2026-03-22,UPI
+TXN002250,U0074,apartment rent,Rent,19349.61,2026-08-23,Debit Card
+TXN002251,U0041,monthly house rent,Rent,6881.58,2025-05-17,Cash
+TXN002252,U0098,internet bill,Utilities,1239.9,2026-04-18,Cash
+TXN002253,U0030,fuel payment,Transportation,324.82,2026-04-10,Credit Card
+TXN002254,U0113,pizza order,Food,1373.2,2026-07-27,UPI
+TXN002255,U0128,fuel payment,Transportation,1200.0,2025-11-23,UPI
+TXN002256,U0083,fashion accessories,Shopping,2053.46,2025-01-18,Cash
+TXN002257,U0139,monthly house rent,Rent,9668.66,2026-01-04,Credit Card
+TXN002258,U0013,textbook purchase,Education,3517.99,2025-04-03,Cash
+TXN002259,U0030,water bill,Utilities,2174.84,2025-11-20,Debit Card
+TXN002260,U0026,personal expense,Other,1405.22,2025-08-08,Debit Card
+TXN002261,U0052,milk purchase,Groceries,3204.52,2026-05-27,Cash
+TXN002262,U0103,doctor consultation,Healthcare,2399.74,2026-07-22,Net Banking
+TXN002263,U0010,concert ticket,Entertainment,593.2,2025-12-15,Debit Card
+TXN002264,U0150,monthly house rent,Rent,25000.0,2025-04-19,Credit Card
+TXN002265,U0119,flight ticket,Travel,23809.06,2026-03-03,Net Banking
+TXN002266,U0105,metro ticket,Transportation,1093.85,2026-08-25,Cash
+TXN002267,U0006,mobile recharge,Utilities,2109.63,2025-07-17,UPI
+TXN002268,U0006,supermarket groceries,Groceries,3801.64,2025-10-21,UPI
+TXN002269,U0113,supermarket groceries,Groceries,2323.23,2025-12-14,Cash
+TXN002270,U0106,food delivery,Food,1369.59,2025-11-01,Cash
+TXN002271,U0070,milk purchase,Groceries,4500.0,2025-02-04,Cash
+TXN002272,U0019,pharmacy medicine,Healthcare,5000.0,2025-09-15,Cash
+TXN002273,U0110,fuel payment,Transportation,1130.93,2026-01-01,Debit Card
+TXN002274,U0044,service payment,Other,455.16,2025-11-20,Cash
+TXN002275,U0002,movie ticket,Entertainment,2500.0,2025-08-16,Credit Card
+TXN002276,U0141,mobile recharge,Utilities,3142.35,2025-12-10,Credit Card
+TXN002277,U0042,snacks,Food,1486.67,2025-04-24,UPI
+TXN002278,U0061,vegetable market,Groceries,2840.39,2025-01-18,Net Banking
+TXN002279,U0087,miscellaneous payment,Other,2692.78,2025-12-08,Credit Card
+TXN002280,U0092,pizza order,Food,451.29,2025-10-26,Debit Card
+TXN002281,U0073,miscellaneous payment,Other,815.09,2026-06-12,Credit Card
+TXN002282,U0092,mobile recharge,Utilities,2661.98,2026-06-12,Debit Card
+TXN002283,U0106,auto rickshaw,Transportation,678.74,2025-12-31,Debit Card
+TXN002284,U0041,pizza order,Food,1600.0,2026-01-31,Cash
+TXN002285,U0112,textbook purchase,Education,3363.78,2025-04-24,Debit Card
+TXN002286,U0146,metro ticket,Transportation,1200.0,2025-01-21,Credit Card
+TXN002287,U0002,streaming subscription,Entertainment,538.63,2025-06-21,Net Banking
+TXN002288,U0017,concert ticket,Entertainment,702.84,2025-04-05,UPI
+TXN002289,U0003,daily essentials,Groceries,4500.0,2026-11-18,Credit Card
+TXN002290,U0012,clothing store,Shopping,1435.34,2026-11-16,Cash
+TXN002291,U0136,vegetable market,Groceries,3333.92,2025-02-04,Net Banking
+TXN002292,U0140,daily essentials,Groceries,2418.41,2026-07-02,UPI
+TXN002293,U0115,apartment rent,Rent,16609.26,2026-02-23,UPI
+TXN002294,U0017,bus fare,Transportation,338.41,2025-09-10,Credit Card
+TXN002295,U0085,miscellaneous payment,Other,2263.56,2025-07-26,UPI
+TXN002296,U0072,fashion accessories,Shopping,7000.0,2025-09-19,Debit Card
+TXN002297,U0035,streaming subscription,Entertainment,589.8,2026-03-13,Cash
+TXN002298,U0049,cab ride,Transportation,830.66,2026-05-09,Net Banking
+TXN002299,U0041,online shopping,Shopping,3824.76,2026-01-13,Cash
+TXN002300,U0110,streaming subscription,Entertainment,1637.21,2026-11-21,Credit Card
+TXN002301,U0033,hotel booking,Travel,9241.48,2025-04-16,Debit Card
+TXN002302,U0038,hotel booking,Travel,30000.0,2026-09-28,UPI
+TXN002303,U0106,daily essentials,Groceries,3797.53,2026-10-08,Credit Card
+TXN002304,U0061,lunch cafe,Food,582.65,2026-08-23,Cash
+TXN002305,U0068,personal expense,Other,619.16,2026-10-27,Debit Card
+TXN002306,U0091,clothing store,Shopping,4751.49,2025-12-08,Net Banking
+TXN002307,U0141,water bill,Utilities,1315.51,2025-10-11,Debit Card
+TXN002308,U0033,tour package,Travel,10330.67,2026-05-08,UPI
+TXN002309,U0020,gaming purchase,Entertainment,1046.62,2025-03-12,Credit Card
+TXN002310,U0016,coffee shop,Food,328.98,2026-07-06,Cash
+TXN002311,U0082,mobile recharge,Utilities,4292.6,2025-01-10,Net Banking
+TXN002312,U0115,personal expense,Other,1340.31,2025-08-28,Cash
+TXN002313,U0117,electricity bill,Utilities,4500.0,2025-06-27,UPI
+TXN002314,U0143,personal expense,Other,983.24,2026-09-13,Credit Card
+TXN002315,U0066,restaurant meal,Food,924.94,2026-06-03,UPI
+TXN002316,U0070,daily essentials,Groceries,3023.2,2025-11-25,Debit Card
+TXN002317,U0008,food delivery,Food,406.31,2025-02-05,Credit Card
+TXN002318,U0057,snacks,Food,534.62,2025-09-22,Credit Card
+TXN002319,U0001,hostel rent,Rent,19427.68,2025-10-22,Debit Card
+TXN002320,U0088,metro ticket,Transportation,599.09,2025-02-07,Net Banking
+TXN002321,U0001,electronics store,Shopping,2316.71,2026-03-18,Cash
+TXN002322,U0010,apartment rent,Rent,13600.6,2026-05-04,Credit Card
+TXN002323,U0037,online class,Education,2220.83,2025-08-31,Credit Card
+TXN002324,U0086,fuel payment,Transportation,747.23,2026-11-20,Credit Card
+TXN002325,U0005,lunch cafe,Food,499.94,2025-07-15,Credit Card
+TXN002326,U0060,course fee,Education,5569.91,2026-06-19,Credit Card
+TXN002327,U0031,apartment rent,Rent,16751.74,2026-06-20,Net Banking
+TXN002328,U0082,restaurant meal,Food,1600.0,2026-05-04,Debit Card
+TXN002329,U0022,shoes purchase,Shopping,3085.38,2026-12-01,Cash
+TXN002330,U0146,fashion accessories,Shopping,2950.78,2025-11-22,Debit Card
+TXN002331,U0131,miscellaneous payment,Other,1435.72,2025-12-01,Net Banking
+TXN002332,U0053,monthly house rent,Rent,17057.08,2025-06-17,Credit Card
+TXN002333,U0027,monthly house rent,Rent,25000.0,2026-01-22,Credit Card
+TXN002334,U0002,vegetable market,Groceries,4500.0,2026-01-31,Credit Card
+TXN002335,U0065,supermarket groceries,Groceries,1650.46,2026-04-11,Debit Card
+TXN002336,U0114,health checkup,Healthcare,865.12,2026-05-12,Debit Card
+TXN002337,U0100,pizza order,Food,713.34,2026-05-07,Cash
+TXN002338,U0121,metro ticket,Transportation,340.85,2025-06-22,Debit Card
+TXN002339,U0010,milk purchase,Groceries,4500.0,2026-01-05,UPI
+TXN002340,U0043,pizza order,Food,1577.83,2026-02-03,Credit Card
+TXN002341,U0038,hostel rent,Rent,10427.62,2025-04-07,Credit Card
+TXN002342,U0115,monthly house rent,Rent,25000.0,2025-12-14,Debit Card
+TXN002343,U0136,health checkup,Healthcare,1932.97,2026-06-25,Cash
+TXN002344,U0027,vegetable market,Groceries,1401.63,2025-12-29,Debit Card
+TXN002345,U0073,personal expense,Other,988.8,2026-05-09,Credit Card
+TXN002346,U0039,metro ticket,Transportation,651.87,2026-01-15,Cash
+TXN002347,U0091,bus fare,Transportation,612.16,2026-10-22,Net Banking
+TXN002348,U0089,supermarket groceries,Groceries,2556.6,2026-01-08,Cash
+TXN002349,U0058,electronics store,Shopping,5557.28,2026-02-15,Net Banking
+TXN002350,U0058,restaurant meal,Food,769.58,2025-07-11,Net Banking
+TXN002351,U0140,fashion accessories,Shopping,2656.28,2025-05-21,Debit Card
+TXN002352,U0024,shoes purchase,Shopping,1811.97,2026-04-15,UPI
+TXN002353,U0109,snacks,Food,565.05,2025-09-13,Debit Card
+TXN002354,U0142,milk purchase,Groceries,1069.8,2025-08-14,Net Banking
+TXN002355,U0091,auto rickshaw,Transportation,590.55,2026-12-01,Credit Card
+TXN002356,U0021,fashion accessories,Shopping,3254.96,2026-03-27,Net Banking
+TXN002357,U0023,personal expense,Other,2844.17,2025-10-05,Net Banking
+TXN002358,U0117,internet bill,Utilities,2160.49,2025-02-27,UPI
+TXN002359,U0067,lunch cafe,Food,315.98,2026-11-15,Credit Card
+TXN002360,U0140,internet bill,Utilities,1344.3,2026-03-18,Debit Card
+TXN002361,U0070,mobile recharge,Utilities,2650.9,2026-02-04,Credit Card
+TXN002362,U0021,restaurant meal,Food,1018.05,2026-02-18,Cash
+TXN002363,U0124,hostel rent,Rent,20575.84,2025-05-04,Net Banking
+TXN002364,U0128,streaming subscription,Entertainment,1253.65,2025-08-02,Net Banking
+TXN002365,U0144,water bill,Utilities,2182.5,2025-01-23,UPI
+TXN002366,U0080,electricity bill,Utilities,1527.3,2025-12-23,Net Banking
+TXN002367,U0075,bus fare,Transportation,675.56,2026-01-15,Net Banking
+TXN002368,U0070,course fee,Education,1645.83,2026-10-05,Net Banking
+TXN002369,U0025,online shopping,Shopping,2731.93,2026-05-11,Net Banking
+TXN002370,U0005,miscellaneous payment,Other,1885.8,2025-11-06,Debit Card
+TXN002371,U0066,bus fare,Transportation,389.28,2026-04-18,Debit Card
+TXN002372,U0025,snacks,Food,289.64,2026-10-06,Credit Card
+TXN002373,U0106,food delivery,Food,993.21,2025-04-13,Cash
+TXN002374,U0094,electricity bill,Utilities,1651.48,2026-01-01,Credit Card
+TXN002375,U0124,food delivery,Food,843.28,2025-02-10,Credit Card
+TXN002376,U0049,textbook purchase,Education,7727.88,2025-06-22,UPI
+TXN002377,U0060,internet bill,Utilities,1867.82,2025-03-26,Debit Card
+TXN002378,U0091,milk purchase,Groceries,1760.56,2025-02-06,UPI
+TXN002379,U0035,vegetable market,Groceries,1614.91,2025-03-25,Credit Card
+TXN002380,U0149,snacks,Food,1600.0,2025-06-07,Net Banking
+TXN002381,U0134,train ticket,Travel,13966.0,2025-08-17,Credit Card
+TXN002382,U0016,lunch cafe,Food,1045.15,2026-05-23,Net Banking
+TXN002383,U0122,water bill,Utilities,2726.9,2025-12-12,Cash
+TXN002384,U0113,milk purchase,Groceries,2468.24,2026-01-14,UPI
+TXN002385,U0086,daily essentials,Groceries,1587.48,2025-10-02,Net Banking
+TXN002386,U0031,course fee,Education,12000.0,2026-01-05,Cash
+TXN002387,U0065,miscellaneous payment,Other,1665.98,2026-05-02,Cash
+TXN002388,U0022,restaurant meal,Food,831.95,2025-11-03,Debit Card
+TXN002389,U0059,supermarket groceries,Groceries,3331.51,2025-04-28,Net Banking
+TXN002390,U0141,milk purchase,Groceries,981.22,2026-07-04,Cash
+TXN002391,U0148,streaming subscription,Entertainment,1632.08,2026-10-27,Credit Card
+TXN002392,U0050,service payment,Other,893.47,2025-06-12,Credit Card
+TXN002393,U0096,snacks,Food,1505.54,2026-02-04,Credit Card
+TXN002394,U0132,auto rickshaw,Transportation,509.92,2026-05-22,Net Banking
+TXN002395,U0077,snacks,Food,1600.0,2026-08-28,Debit Card
+TXN002396,U0008,course fee,Education,3011.58,2025-05-21,Net Banking
+TXN002397,U0012,monthly house rent,Rent,8754.95,2025-04-25,Debit Card
+TXN002398,U0096,lunch cafe,Food,676.73,2026-10-14,Cash
+TXN002399,U0080,milk purchase,Groceries,1057.12,2025-07-04,UPI
+TXN002400,U0121,vegetable market,Groceries,3112.82,2026-11-08,Net Banking
