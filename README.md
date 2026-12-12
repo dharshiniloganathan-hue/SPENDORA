@@ -115,7 +115,7 @@ The trained model is stored in:
 
 ## Project Details
 
-**Project Name:** Spendora
+**Project Name:** SPENDORA
 
 **Project Type:** Smart Expense Tracker
 
@@ -129,4 +129,4 @@ The trained model is stored in:
 
 ## Conclusion
 
-Spendora provides a simple and effective way to manage personal finances. It helps users track expenses, control budgets, monitor savings, and gain insights into their spending habits through an interactive dashboard and Machine Learning-based categorization.
+SPENDORA provides a simple and effective way to manage personal finances. It helps users track expenses, control budgets, monitor savings, and gain insights into their spending habits through an interactive dashboard and Machine Learning-based categorization.
