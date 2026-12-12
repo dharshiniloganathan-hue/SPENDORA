@@ -42,7 +42,6 @@ Spendora/
 ├── .gitignore
 │
 ├── database/
-│   └── spendora.db
 ├── backend/
 ├── models/
 ├── assets/
