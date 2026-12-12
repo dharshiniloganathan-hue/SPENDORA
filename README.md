@@ -31,7 +31,8 @@ SPENDORA - Smart Expense Tracker developed using Python, Streamlit and SQLite. I
  Matplotlib - Data Visualization 
 
 ## Project Structure
-
+ 
+```text
 Spendora/
 │
 ├── app.py
@@ -46,6 +47,7 @@ Spendora/
 ├── models/
 ├── assets/
 └── .venv/
+```
 
 ## Installation and Setup
 
@@ -129,4 +131,4 @@ The trained model is stored in:
 
 ## Conclusion
 
-SPENDORA provides a simple and effective way to manage personal finances. It helps users track expenses, control budgets, monitor savings, and gain insights into their spending habits through an interactive dashboard and Machine Learning-based categorization.
+SPENDORA provides a simple and effective way to manage personal finances. It helps users track expenses, control budgets, monitor savings and gain insights into their spending habits through an interactive dashboard and Machine Learning-based categorization.
